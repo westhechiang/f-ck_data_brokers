@@ -416,9 +416,6 @@ def import_registry(state, text=None):
 
 def take(state, found):
     added = sum(1 for key in found if key not in state['brokers'])
-    for key, broker in state['brokers'].items():
-        if key not in found:
-            broker.pop('deletion_requests', None)  # a broker no longer on the list stops deciding the order
     for key, broker in found.items():
         old = {k: v for k, v in state['brokers'].get(key, {}).items() if k != 'deletion_requests'}  # a figure the registry dropped goes too
         state['brokers'][key] = {**old, **broker}

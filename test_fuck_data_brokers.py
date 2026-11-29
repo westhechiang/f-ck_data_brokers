@@ -113,10 +113,8 @@ class Case(unittest.TestCase):
     def test_a_figure_the_registry_drops_stops_deciding_the_order(self):
         self.person()
         self.state['brokers']['ca-1']['deletion_requests'] = 999
-        self.state['brokers']['ca-999'] = {'name': 'Gone Broker', 'email': 'p@gone.example.com', 'website': '', 'rights_url': '', 'source': 'test', 'deletion_requests': 999}
         fdb.import_registry(self.state, REGISTRY)
         self.assertNotIn('deletion_requests', self.state['brokers']['ca-1'])
-        self.assertNotIn('deletion_requests', self.state['brokers']['ca-999'], 'a broker no longer on the list stops deciding the order')
 
     def test_a_correction_fixes_a_registry_mistake_only_while_the_registry_still_shows_it(self):
         fixes = {'ca-3': {'registry_email': 'privacy@broker3.example.com', 'email': 'privacy@right3.example.com'},
