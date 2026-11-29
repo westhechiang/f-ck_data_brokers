@@ -119,7 +119,9 @@ def load():
     file = home() / 'state.json'
     if not file.exists():
         return {'profile': None, 'brokers': {}, 'requests': {}}
-    return json.loads(file.read_text(encoding='utf-8'))
+    state = json.loads(file.read_text(encoding='utf-8'))
+    correct(state['brokers'])  # a list saved before a correction was known
+    return state
 
 
 def save(state):
@@ -228,7 +230,7 @@ def cell(row, index):
 def count(value):
     """A whole number as a registry prints it ("1,234"), or None when the cell holds anything else."""
     value = value.strip()
-    return int(value.replace(',', '')) if re.fullmatch(r'[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+', value) else None
+    return int(value.replace(',', '')) if re.fullmatch(r'[0-9]{1,3}(?:,[0-9]{3}){1,5}|[0-9]{1,18}', value) else None
 
 
 def reader(prefix, source, good, columns, rights_of, counts=None):
@@ -320,10 +322,21 @@ def read_more():
     return brokers
 
 
-def corrections():
-    """Registry entries with a mistake in them, fixed with evidence. A correction applies only while the registry still
-    shows the mistake, so a registry that fixes it, or a broker that changes its address, wins."""
-    return json.loads(MORE_LIST.read_text(encoding='utf-8')).get('corrections', {}) if MORE_LIST.exists() else {}
+# Registry entries with a mistake in them, fixed with evidence. Kept in this file so the one-file install has them too.
+# A correction applies only while the registry still shows the mistake, so a registry that fixes it, or a broker that
+# changes its address, wins.
+CORRECTIONS = {
+    'ca-1239': {'name': 'Adttribution Inc', 'registry_email': 'hello@adttrbution.com', 'email': 'hello@adttribution.com', 'checked': '2026-11-29',
+                'why': 'The registry address is on adttrbution.com, which has no mail server or name servers. The same registry entry gives '
+                       'the broker\'s website and privacy page on adttribution.com, which receives mail.', 'evidence': 'https://cppa.ca.gov/data_broker_registry/'},
+}
+
+
+def correct(brokers):
+    for key, fix in CORRECTIONS.items():
+        if key in brokers and brokers[key].get('email') == fix['registry_email']:
+            brokers[key]['email'] = fix['email']
+    return brokers
 
 
 def gather(old=None, fetcher=None, conditional=True, files=None):
@@ -351,10 +364,7 @@ def gather(old=None, fetcher=None, conditional=True, files=None):
         except Exception as problem:
             problems.append(source['name'] + ': ' + (str(problem) or type(problem).__name__)[:160])
             found, seen, captured = kept, known, known.get('captured', '')
-        for broker_key, fix in corrections().items():
-            if broker_key in found and found[broker_key]['email'] == clean_email(fix.get('registry_email')):
-                found[broker_key]['email'] = clean_email(fix.get('email'))
-        brokers.update(found)
+        brokers.update(correct(found))
         sources[key] = {'name': source['name'], 'page': source['page'], 'url': source['url'], 'brokers': len(found),
                         'etag': (seen or {}).get('etag', ''), 'last_modified': (seen or {}).get('last_modified', ''), 'captured': captured}
     brokers.update(read_more())
@@ -406,6 +416,9 @@ def import_registry(state, text=None):
 
 def take(state, found):
     added = sum(1 for key in found if key not in state['brokers'])
+    for key, broker in state['brokers'].items():
+        if key not in found:
+            broker.pop('deletion_requests', None)  # a broker no longer on the list stops deciding the order
     for key, broker in found.items():
         old = {k: v for k, v in state['brokers'].get(key, {}).items() if k != 'deletion_requests'}  # a figure the registry dropped goes too
         state['brokers'][key] = {**old, **broker}

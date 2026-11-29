@@ -108,27 +108,32 @@ class Case(unittest.TestCase):
         found = fdb.read_registry(text)
         self.assertEqual({key: broker.get('deletion_requests') for key, broker in found.items()}, {'ca-1': 1234, 'ca-2': None, 'ca-3': None, 'ca-4': 0})
         self.assertNotIn('deletion_requests', found['ca-2'], 'a blank cell is left out, never written as zero')
-        self.assertEqual([fdb.count(cell) for cell in (' 12 ', '1,234,567', '2 3', '1,23', '\u00b2', '12a', '-5')], [12, 1234567, None, None, None, None, None])
+        self.assertEqual([fdb.count(cell) for cell in (' 12 ', '1,234,567', '2 3', '1,23', '\u00b2', '12a', '-5', '9' * 4301)], [12, 1234567, None, None, None, None, None, None])
 
     def test_a_figure_the_registry_drops_stops_deciding_the_order(self):
         self.person()
         self.state['brokers']['ca-1']['deletion_requests'] = 999
+        self.state['brokers']['ca-999'] = {'name': 'Gone Broker', 'email': 'p@gone.example.com', 'website': '', 'rights_url': '', 'source': 'test', 'deletion_requests': 999}
         fdb.import_registry(self.state, REGISTRY)
         self.assertNotIn('deletion_requests', self.state['brokers']['ca-1'])
+        self.assertNotIn('deletion_requests', self.state['brokers']['ca-999'], 'a broker no longer on the list stops deciding the order')
 
     def test_a_correction_fixes_a_registry_mistake_only_while_the_registry_still_shows_it(self):
-        more = Path(self.folder.name, 'more.json')
-        more.write_text(json.dumps({'brokers': [], 'corrections': {'ca-3': {'registry_email': 'privacy@broker3.example.com', 'email': 'privacy@right3.example.com'},
-                                                                   'ca-4': {'registry_email': 'old@broker4.example.com', 'email': 'privacy@right4.example.com'}}}), encoding='utf-8')
-        with mock.patch.object(fdb, 'MORE_LIST', more), mock.patch.dict(fdb.SOURCES[0], least=1):
+        fixes = {'ca-3': {'registry_email': 'privacy@broker3.example.com', 'email': 'privacy@right3.example.com'},
+                 'ca-4': {'registry_email': 'old@broker4.example.com', 'email': 'privacy@right4.example.com'}}
+        with mock.patch.object(fdb, 'CORRECTIONS', fixes), mock.patch.dict(fdb.SOURCES[0], least=1):
             brokers = fdb.gather(None, lambda url, known=None: (REGISTRY, {}))[0]['brokers']
-        self.assertEqual(brokers['ca-3']['email'], 'privacy@right3.example.com')
-        self.assertEqual(brokers['ca-4']['email'], 'privacy@broker4.example.com', 'the registry no longer shows the mistake, so it wins')
+            self.assertEqual(brokers['ca-3']['email'], 'privacy@right3.example.com')
+            self.assertEqual(brokers['ca-4']['email'], 'privacy@broker4.example.com', 'the registry no longer shows the mistake, so it wins')
+            self.person()
+            self.state['brokers']['ca-3']['email'] = 'privacy@broker3.example.com'  # saved before the correction was known
+            fdb.save(self.state)
+            self.assertEqual(fdb.load()['brokers']['ca-3']['email'], 'privacy@right3.example.com')
 
     def test_the_shipped_corrections_are_complete(self):
-        for key, fix in json.loads(self.more.read_text(encoding='utf-8')).get('corrections', {}).items():
-            self.assertTrue(key.startswith('ca-') or key.startswith(('or-', 'tx-')), key)
-            self.assertTrue(fdb.clean_email(fix['registry_email']) and fdb.clean_email(fix['email']) and fix['why'] and fdb.web_address(fix['evidence']), key)
+        for key, fix in fdb.CORRECTIONS.items():
+            self.assertRegex(key, r'^(ca-\d+|or-[a-z]+-\d+|tx-\d+)$')
+            self.assertTrue(fdb.clean_email(fix['registry_email']) == fix['registry_email'] and fdb.clean_email(fix['email']) == fix['email'] and fix['why'] and fdb.web_address(fix['evidence']), key)
 
     def test_letters_go_first_where_they_count_most(self):
         brokers = {'ca-1': ('Alpha', 10), 'ca-2': ('Beta', 5000), 'ca-3': ('Gamma', None), 'ca-4': ('Zeta', 0), 'tx-1': ('Delta', None), 'or-x-1': ('Epsilon', None)}
@@ -1100,6 +1105,7 @@ class Case(unittest.TestCase):
         }
         allowed_mail = re.compile(r'@(?:[a-z0-9-]+\.)*example(?:\.(?:com|org|net))?$|@users\.noreply\.github\.com$')
         known_mail = {'cai.communications@cai.gouv.qc.ca', 'oaicintake@oaic.gov.au', 'someone@gmail.com', 'avery@gmail.com'}
+        known_mail |= {fix[field] for fix in fdb.CORRECTIONS.values() for field in ('registry_email', 'email')}  # brokers' own registry contacts, as in brokers.json
         found = []
         for name in names:
             if name.endswith(('.png', '.jpg', '.ico', '.gif')):
