@@ -687,5 +687,15 @@
   "illion": "Read 2026-11-29. Now part of Experian; its privacy pages redirect to Experian Australia, which is listed.",
   "Australia Post data services": "Read 2026-11-29. Its movers data is de-identified and aggregated.",
   "Thryv Australia Pty Ltd (Thryv Data, formerly Sensis Data Solutions)": "Read 2026-11-29. Its pages describe a database of over 19 million consumer records, but the evidence page given returned not found and the privacy address could not be read on its own pages. Add it once both are confirmed."
+ },
+ "corrections": {
+  "ca-1239": {
+   "name": "Adttribution Inc",
+   "registry_email": "hello@adttrbution.com",
+   "email": "hello@adttribution.com",
+   "why": "The registry address is on adttrbution.com, which has no mail server or name servers. The same registry entry gives the broker's website and privacy page on adttribution.com, which receives mail.",
+   "evidence": "https://cppa.ca.gov/data_broker_registry/",
+   "checked": "2026-11-29"
+  }
  }
 }

@@ -108,16 +108,42 @@ class Case(unittest.TestCase):
         found = fdb.read_registry(text)
         self.assertEqual({key: broker.get('deletion_requests') for key, broker in found.items()}, {'ca-1': 1234, 'ca-2': None, 'ca-3': None, 'ca-4': 0})
         self.assertNotIn('deletion_requests', found['ca-2'], 'a blank cell is left out, never written as zero')
+        self.assertEqual([fdb.count(cell) for cell in (' 12 ', '1,234,567', '2 3', '1,23', '\u00b2', '12a', '-5')], [12, 1234567, None, None, None, None, None])
+
+    def test_a_figure_the_registry_drops_stops_deciding_the_order(self):
+        self.person()
+        self.state['brokers']['ca-1']['deletion_requests'] = 999
+        fdb.import_registry(self.state, REGISTRY)
+        self.assertNotIn('deletion_requests', self.state['brokers']['ca-1'])
+
+    def test_a_correction_fixes_a_registry_mistake_only_while_the_registry_still_shows_it(self):
+        more = Path(self.folder.name, 'more.json')
+        more.write_text(json.dumps({'brokers': [], 'corrections': {'ca-3': {'registry_email': 'privacy@broker3.example.com', 'email': 'privacy@right3.example.com'},
+                                                                   'ca-4': {'registry_email': 'old@broker4.example.com', 'email': 'privacy@right4.example.com'}}}), encoding='utf-8')
+        with mock.patch.object(fdb, 'MORE_LIST', more), mock.patch.dict(fdb.SOURCES[0], least=1):
+            brokers = fdb.gather(None, lambda url, known=None: (REGISTRY, {}))[0]['brokers']
+        self.assertEqual(brokers['ca-3']['email'], 'privacy@right3.example.com')
+        self.assertEqual(brokers['ca-4']['email'], 'privacy@broker4.example.com', 'the registry no longer shows the mistake, so it wins')
+
+    def test_the_shipped_corrections_are_complete(self):
+        for key, fix in json.loads(self.more.read_text(encoding='utf-8')).get('corrections', {}).items():
+            self.assertTrue(key.startswith('ca-') or key.startswith(('or-', 'tx-')), key)
+            self.assertTrue(fdb.clean_email(fix['registry_email']) and fdb.clean_email(fix['email']) and fix['why'] and fdb.web_address(fix['evidence']), key)
 
     def test_letters_go_first_where_they_count_most(self):
-        brokers = {'ca-1': ('Alpha', 10), 'ca-2': ('Beta', 5000), 'ca-3': ('Gamma', None), 'tx-1': ('Delta', None), 'or-x-1': ('Epsilon', None)}
-        for place, order in (('california', ['Delta', 'Epsilon', 'Beta', 'Alpha', 'Gamma']), ('eu', ['Beta', 'Alpha', 'Delta', 'Epsilon', 'Gamma'])):
+        brokers = {'ca-1': ('Alpha', 10), 'ca-2': ('Beta', 5000), 'ca-3': ('Gamma', None), 'ca-4': ('Zeta', 0), 'tx-1': ('Delta', None), 'or-x-1': ('Epsilon', None)}
+        for place, order in (('california', ['Delta', 'Epsilon', 'Beta', 'Alpha', 'Zeta', 'Gamma']), ('eu', ['Beta', 'Alpha', 'Zeta', 'Delta', 'Epsilon', 'Gamma'])):
             state = {'profile': None, 'brokers': {}, 'requests': {}}
             fdb.set_profile(state, 'Avery Exampleton', 'avery@example.com', 'Sampleville', '', '', place)
             for key, (name, figure) in brokers.items():
                 state['brokers'][key] = {'name': name, 'email': 'p@' + name.lower() + '.example.com', 'website': '', 'rights_url': '', 'source': 'test',
                                          **({'deletion_requests': figure} if figure is not None else {})}
             self.assertEqual([state['brokers'][r['broker']]['name'] for r in fdb.prepare(state, 99)], order, place)
+        # A broker asked long ago comes back for a second letter only after everyone else has had a first one.
+        for request in state['requests'].values():
+            request.update(state='done', sent_at=fdb.now() - (fdb.AGAIN_DAYS + 1) * fdb.DAY)
+        state['brokers']['ca-9'] = {'name': 'Newcomer', 'email': 'p@new.example.com', 'website': '', 'rights_url': '', 'source': 'test', 'deletion_requests': 1}
+        self.assertEqual(state['brokers'][fdb.prepare(state, 1)[0]['broker']]['name'], 'Newcomer')
 
     def test_the_list_update_says_when_the_california_figure_disappears(self):
         file = Path(self.folder.name, 'brokers.json')
@@ -766,7 +792,6 @@ class Case(unittest.TestCase):
             if 'same_as' in broker:
                 self.assertIn(broker['same_as'], bundled['brokers'])
                 self.assertNotIn('same_as', bundled['brokers'][broker['same_as']], 'a duplicate points at a real entry, never at another duplicate')
-        self.assertTrue(any('deletion_requests' in broker for key, broker in bundled['brokers'].items() if key.startswith('ca-')), 'the bundled list carries the figure letters are ordered by')
 
     def test_only_a_registry_whose_website_allows_it_is_fetched_by_the_program(self):
         allowed = [source['key'] for source in fdb.SOURCES if source['url']]

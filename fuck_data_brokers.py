@@ -227,8 +227,8 @@ def cell(row, index):
 
 def count(value):
     """A whole number as a registry prints it ("1,234"), or None when the cell holds anything else."""
-    digits = re.sub(r'[,\s]', '', value)
-    return int(digits) if digits.isdigit() else None
+    value = value.strip()
+    return int(value.replace(',', '')) if re.fullmatch(r'[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+', value) else None
 
 
 def reader(prefix, source, good, columns, rights_of, counts=None):
@@ -320,6 +320,12 @@ def read_more():
     return brokers
 
 
+def corrections():
+    """Registry entries with a mistake in them, fixed with evidence. A correction applies only while the registry still
+    shows the mistake, so a registry that fixes it, or a broker that changes its address, wins."""
+    return json.loads(MORE_LIST.read_text(encoding='utf-8')).get('corrections', {}) if MORE_LIST.exists() else {}
+
+
 def gather(old=None, fetcher=None, conditional=True, files=None):
     """Build the list from every source. A source that fails, or comes back nearly empty, keeps what it had
     last time, so one broken registry never empties the list. `files` gives a downloaded file for a source
@@ -345,6 +351,9 @@ def gather(old=None, fetcher=None, conditional=True, files=None):
         except Exception as problem:
             problems.append(source['name'] + ': ' + (str(problem) or type(problem).__name__)[:160])
             found, seen, captured = kept, known, known.get('captured', '')
+        for broker_key, fix in corrections().items():
+            if broker_key in found and found[broker_key]['email'] == clean_email(fix.get('registry_email')):
+                found[broker_key]['email'] = clean_email(fix.get('email'))
         brokers.update(found)
         sources[key] = {'name': source['name'], 'page': source['page'], 'url': source['url'], 'brokers': len(found),
                         'etag': (seen or {}).get('etag', ''), 'last_modified': (seen or {}).get('last_modified', ''), 'captured': captured}
@@ -398,7 +407,8 @@ def import_registry(state, text=None):
 def take(state, found):
     added = sum(1 for key in found if key not in state['brokers'])
     for key, broker in found.items():
-        state['brokers'][key] = {**state['brokers'].get(key, {}), **broker}
+        old = {k: v for k, v in state['brokers'].get(key, {}).items() if k != 'deletion_requests'}  # a figure the registry dropped goes too
+        state['brokers'][key] = {**old, **broker}
     return {'in_registry': len(found), 'new': added, 'with_email': sum(1 for b in found.values() if b['email'])}
 
 
@@ -661,7 +671,8 @@ def prepare(state, limit=20, match='', forms=False, everything=False):
     # A broker that said "done" or "nothing here" is asked again after AGAIN_DAYS: they buy the same data again. No law sets the number.
     asked = {r['broker'] for r in state['requests'].values() if forms or r['state'] not in ('done', 'no_record') or r['sent_at'] > now() - AGAIN_DAYS * DAY}
     skipped, want, made = set(state.get('skip', [])), str(match or '').strip().lower(), []
-    for key, broker in sorted(state['brokers'].items(), key=lambda item: first(profile, *item)):
+    before = {r['broker'] for r in state['requests'].values()}
+    for key, broker in sorted(state['brokers'].items(), key=lambda item: (item[0] in before, first(profile, *item))):
         if len(made) >= limit:
             break
         if key in asked or key in skipped or want not in broker['name'].lower() or key.startswith('app-') and not want or profile['place'] not in broker.get('only', PLACES) or (broker.get('email') or not form_url(broker) if forms else not broker.get('email')):
@@ -679,8 +690,10 @@ def prepare(state, limit=20, match='', forms=False, everything=False):
 def first(profile, key, broker):
     """Who is written to first. Someone in California has DROP, which reaches every broker on California's registry,
     so brokers on other registries come first for them. Then the brokers that told California they got the most
-    deletion requests: a figure each broker reported itself, so the list is ordered by a public record, not a guess."""
-    return (profile['place'] == 'california' and key.startswith('ca-'), -(broker.get('deletion_requests') or 0), broker['name'].lower())
+    deletion requests: a figure each broker reported itself, so the list is ordered by a public record, not a guess.
+    A broker that reported no figure comes after one that reported zero."""
+    figure = broker.get('deletion_requests')
+    return (profile['place'] == 'california' and key.startswith('ca-'), -figure if figure is not None else 1, broker['name'].lower())
 
 
 def web_address(value):

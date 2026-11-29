@@ -96,7 +96,7 @@ python fuck_data_brokers.py auto
 
 It refreshes the broker list, writes the next 20 letters, writes reminders for brokers that are late, and rebuilds your send page. Run it as often as you like; it never writes to the same broker twice. Add `--send` and it also sends, using the app password in the `FDB_SMTP_PASS` environment variable.
 
-Run it once a week and it works through the list without you thinking about it. At 20 letters a week, the roughly 760 brokers with an email address take about 38 weeks. Add `--limit 50` and it takes about 16. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that runs the same command.
+Run it once a week and it works through the list without you thinking about it. At 20 letters a week, the roughly 760 brokers with an email address each get a first letter in about 38 weeks. Add `--limit 50` and it takes about 16. A broker that answered gets a second letter after 180 days, once every broker has had a first one. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that runs the same command.
 
 ```
 0 9 * * 1  python3 /path/to/fuck_data_brokers.py auto
@@ -248,7 +248,7 @@ The tool also fetches California's live registry when you ask for the list. A co
 
 ### Who gets a letter first
 
-California's registry asks every broker how many deletion requests it received. The tool reads that number and writes first to the brokers that received the most. It is the best public sign of which brokers hold the most people. It is not proof that one holds you. Brokers with no number follow in name order.
+California's registry asks every broker how many deletion requests it received. The tool reads that number and writes first to the brokers that received the most. It is the best public sign of which brokers hold the most people. It is not proof that one holds you. Brokers that reported no number follow, in name order.
 
 If you live in California, brokers on the other registries come first. DROP already reaches every broker on California's registry, so file there too, and let your letters go first where DROP does not reach.
 
