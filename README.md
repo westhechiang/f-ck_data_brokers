@@ -69,7 +69,7 @@ You get a menu. Go down the list:
 
 1. **Tell it who you are.** Name, email, city, and where you live. No street address, no birthday, no ID. Brokers get the minimum.
 2. **Get the list of data brokers.**
-3. **Write the deletion letters.** It writes 20 at a time.
+3. **Write the deletion letters.** It writes 20 at a time, starting with the brokers most likely to hold you. See [Who gets a letter first](#who-gets-a-letter-first).
 4. **Send them.** See below.
 5. Come back when a broker answers, and pick **A broker answered. What now?** Paste the reply. It tells you what they are up to and writes your answer.
 6. Now and then, pick **Chase the quiet ones**. They will be quiet. They are counting on you giving up.
@@ -96,7 +96,7 @@ python fuck_data_brokers.py auto
 
 It refreshes the broker list, writes the next 20 letters, writes reminders for brokers that are late, and rebuilds your send page. Run it as often as you like; it never writes to the same broker twice. Add `--send` and it also sends, using the app password in the `FDB_SMTP_PASS` environment variable.
 
-Run it once a week and the whole list is covered in a few months without you thinking about it. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that runs the same command.
+Run it once a week and it works through the list without you thinking about it. At 20 letters a week, the roughly 760 brokers with an email address each get a first letter in about 38 weeks. Add `--limit 50` and it takes about 16. A broker that said it deleted you, or found nothing, gets a second letter 180 days after the first, once every broker has had a first one. On Linux or macOS, add a line to your crontab. On Windows, create a weekly task in Task Scheduler that runs the same command.
 
 ```
 0 9 * * 1  python3 /path/to/fuck_data_brokers.py auto
@@ -245,6 +245,14 @@ Together that is more than 750 companies. You do not have to live in any of thos
 A job in this repository checks California's registry every hour. When a new broker registers there, it is on the list within the hour, and the commit says who it was. Oregon and Texas do not allow programs to fetch their lists, so those are downloaded by hand from the official pages and added with `update-list --from`.
 
 The tool also fetches California's live registry when you ask for the list. A copy of everything, `brokers.json`, ships with the tool.
+
+### Who gets a letter first
+
+California's registry asks every broker how many deletion requests it received. The tool reads that number and writes first to the brokers that received the most. It is the best public sign of which brokers hold the most people. It is not proof that one holds you. Brokers that reported no number follow, in name order.
+
+If you live in California, brokers on the other registries come first. DROP already reaches every broker on California's registry, so file there too, and let your letters go first where DROP does not reach.
+
+`--match` still writes only to the brokers you name.
 
 **Know a broker that is on no registry?** Open an issue with its name, its privacy page or privacy email, and a link showing that it sells or shares personal information. Reviewed reports go into `more_brokers.json`. Nothing gets on the list because a program guessed.
 

@@ -119,7 +119,9 @@ def load():
     file = home() / 'state.json'
     if not file.exists():
         return {'profile': None, 'brokers': {}, 'requests': {}}
-    return json.loads(file.read_text(encoding='utf-8'))
+    state = json.loads(file.read_text(encoding='utf-8'))
+    correct(state['brokers'])  # a list saved before a correction was known
+    return state
 
 
 def save(state):
@@ -225,16 +227,31 @@ def cell(row, index):
     return row[index].strip() if index < len(row) else ''
 
 
-def reader(prefix, source, good, columns, rights_of):
+def count(value):
+    """A whole number as a registry prints it ("1,234"), or None when the cell holds anything else."""
+    value = value.strip()
+    return int(value.replace(',', '')) if re.fullmatch(r'[0-9]{1,3}(?:,[0-9]{3}){1,5}|[0-9]{1,18}', value) else None
+
+
+def reader(prefix, source, good, columns, rights_of, counts=None):
     """One reader for every registry. Nothing is invented: a row without a proper number and a name is skipped.
-    `columns` finds the number, name, email, website and rights headings, in that order."""
+    `columns` finds the number, name, email, website and rights headings, in that order. `counts` names figures
+    a registry may also publish; a missing column or a blank cell leaves that figure out and imports the rest."""
     def read(text):
         rows, column = rows_of(text)
         at, brokers = [column(test) for test in columns], {}
+        extra = {}
+        for field, heading in (counts or {}).items():
+            try:
+                extra[field] = column(heading.__eq__)
+            except Oops:
+                pass
         for row in rows:
             number, name, mail, site, rights = (cell(row, index) for index in at)
             if good(number) and name.split():
-                brokers[prefix + number.lower()] = {'name': ' '.join(name.split())[:200], 'email': clean_email(mail), 'website': site[:300], 'rights_url': rights_of(rights, site[:300]), 'source': source}
+                figures = {field: count(cell(row, index)) for field, index in extra.items()}
+                brokers[prefix + number.lower()] = {'name': ' '.join(name.split())[:200], 'email': clean_email(mail), 'website': site[:300], 'rights_url': rights_of(rights, site[:300]), 'source': source,
+                                                    **{field: figure for field, figure in figures.items() if figure is not None}}
         return brokers
     return read
 
@@ -244,7 +261,8 @@ def page_or_site(rights, site):
 
 
 read_registry = reader('ca-', 'california registry', str.isdigit, [lambda h: h.startswith('broker id'), lambda h: h.startswith('data broker name'), lambda h: 'primary contact email' in h,
-                       lambda h: h.startswith('data broker primary website') and 'exercise' not in h, lambda h: 'how consumers can exercise' in h], lambda rights, site: rights.split()[0][:300] if rights else '')
+                       lambda h: h.startswith('data broker primary website') and 'exercise' not in h, lambda h: 'how consumers can exercise' in h], lambda rights, site: rights.split()[0][:300] if rights else '',
+                       {'deletion_requests': 'requests to delete - total requests received'})
 read_oregon = reader('or-', 'oregon registry', re.compile(r'[A-Za-z]+-\d+').fullmatch, ['license no.'.__eq__, 'facility name'.__eq__, 'opt out email'.__eq__, 'opt out website'.__eq__, 'opt out other methods'.__eq__], page_or_site)
 read_texas = reader('tx-', 'texas registry', str.isdigit, ['registration number'.__eq__, 'full legal name'.__eq__, 'data broker email address'.__eq__, 'website'.__eq__, 'consumer rights link'.__eq__], page_or_site)
 
@@ -304,6 +322,23 @@ def read_more():
     return brokers
 
 
+# Registry entries with a mistake in them, fixed with evidence. Kept in this file so the one-file install has them too.
+# A correction applies only while the registry still shows the mistake, so a registry that fixes it, or a broker that
+# changes its address, wins.
+CORRECTIONS = {
+    'ca-1239': {'name': 'Adttribution Inc', 'registry_email': 'hello@adttrbution.com', 'email': 'hello@adttribution.com', 'checked': '2026-11-29',
+                'why': 'The registry address is on adttrbution.com, which has no mail server or name servers. The same registry entry gives '
+                       'the broker\'s website and privacy page on adttribution.com, which receives mail.', 'evidence': 'https://cppa.ca.gov/data_broker_registry/'},
+}
+
+
+def correct(brokers):
+    for key, fix in CORRECTIONS.items():
+        if key in brokers and brokers[key].get('email') == fix['registry_email']:
+            brokers[key]['email'] = fix['email']
+    return brokers
+
+
 def gather(old=None, fetcher=None, conditional=True, files=None):
     """Build the list from every source. A source that fails, or comes back nearly empty, keeps what it had
     last time, so one broken registry never empties the list. `files` gives a downloaded file for a source
@@ -329,7 +364,7 @@ def gather(old=None, fetcher=None, conditional=True, files=None):
         except Exception as problem:
             problems.append(source['name'] + ': ' + (str(problem) or type(problem).__name__)[:160])
             found, seen, captured = kept, known, known.get('captured', '')
-        brokers.update(found)
+        brokers.update(correct(found))
         sources[key] = {'name': source['name'], 'page': source['page'], 'url': source['url'], 'brokers': len(found),
                         'etag': (seen or {}).get('etag', ''), 'last_modified': (seen or {}).get('last_modified', ''), 'captured': captured}
     brokers.update(read_more())
@@ -356,6 +391,9 @@ def write_list(file, files=None):
     if not new['brokers']:
         raise Oops('No source could be reached and there is no earlier list. Nothing was written.')
     before, after = usable(old.get('brokers') or {}), usable(new['brokers'])
+    california = [broker for key, broker in after.items() if key.startswith('ca-')]
+    if california and not any('deletion_requests' in broker for broker in california):
+        problems.append('California registry: no broker carries a deletion request count, so letters go out in name order. Check the column heading.')
     added, gone = (sorted(b[key]['name'] + ' (a platform, not a broker)' * key.startswith('app-') for key in b if key not in a) for a, b in ((before, after), (after, before)))
     with open(target, 'w', encoding='utf-8', newline='\n') as out:  # the same bytes on every system, so the file only changes when a registry does
         out.write(json.dumps({'credit': REGISTRY_CREDIT, **new}, indent=1, ensure_ascii=False, sort_keys=True) + '\n')
@@ -379,7 +417,8 @@ def import_registry(state, text=None):
 def take(state, found):
     added = sum(1 for key in found if key not in state['brokers'])
     for key, broker in found.items():
-        state['brokers'][key] = {**state['brokers'].get(key, {}), **broker}
+        old = {k: v for k, v in state['brokers'].get(key, {}).items() if k != 'deletion_requests'}  # a figure the registry dropped goes too
+        state['brokers'][key] = {**old, **broker}
     return {'in_registry': len(found), 'new': added, 'with_email': sum(1 for b in found.values() if b['email'])}
 
 
@@ -642,7 +681,8 @@ def prepare(state, limit=20, match='', forms=False, everything=False):
     # A broker that said "done" or "nothing here" is asked again after AGAIN_DAYS: they buy the same data again. No law sets the number.
     asked = {r['broker'] for r in state['requests'].values() if forms or r['state'] not in ('done', 'no_record') or r['sent_at'] > now() - AGAIN_DAYS * DAY}
     skipped, want, made = set(state.get('skip', [])), str(match or '').strip().lower(), []
-    for key, broker in sorted(state['brokers'].items(), key=lambda item: item[1]['name'].lower()):
+    before = {r['broker'] for r in state['requests'].values()}
+    for key, broker in sorted(state['brokers'].items(), key=lambda item: (item[0] in before, first(profile, *item))):
         if len(made) >= limit:
             break
         if key in asked or key in skipped or want not in broker['name'].lower() or key.startswith('app-') and not want or profile['place'] not in broker.get('only', PLACES) or (broker.get('email') or not form_url(broker) if forms else not broker.get('email')):
@@ -655,6 +695,15 @@ def prepare(state, limit=20, match='', forms=False, everything=False):
         state['requests'][ref] = request
         made.append(request)
     return made
+
+
+def first(profile, key, broker):
+    """Who is written to first. Someone in California has DROP, which reaches every broker on California's registry,
+    so brokers on other registries come first for them. Then the brokers that told California they got the most
+    deletion requests: a figure each broker reported itself, so the list is ordered by a public record, not a guess.
+    A broker that reported no figure comes after one that reported zero."""
+    figure = broker.get('deletion_requests')
+    return (profile['place'] == 'california' and key.startswith('ca-'), -figure if figure is not None else 1, broker['name'].lower())
 
 
 def web_address(value):

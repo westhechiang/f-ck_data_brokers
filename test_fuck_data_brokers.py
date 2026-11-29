@@ -98,6 +98,64 @@ class Case(unittest.TestCase):
         with self.assertRaises(fdb.Oops):
             fdb.import_registry(self.state, REGISTRY.split('\n')[0] + '\n' + '\n'.join(REGISTRY.split('\n')[2:5]) + '\n')
 
+    def test_the_california_figure_is_read_when_published_and_left_out_when_not(self):
+        self.assertTrue(all('deletion_requests' not in broker for broker in fdb.read_registry(REGISTRY).values()), 'a registry without the column still imports')
+        text = ('Broker ID,Data broker name:,Data broker primary website:,Data broker primary contact email address:,'
+                '"Data broker\'s primary website that contains details on how consumers can exercise their CA Consumer Privacy rights:",'
+                'Requests to delete - Total requests received,Requests to delete - Total requests received - Complied in whole\n'
+                '1,One,one.example.com,p@one.example.com,,"1,234",1\n2,Two,two.example.com,p@two.example.com,,,5\n'
+                '3,Three,three.example.com,p@three.example.com,,n/a,5\n4,Four,four.example.com,p@four.example.com,,0,0\n')
+        found = fdb.read_registry(text)
+        self.assertEqual({key: broker.get('deletion_requests') for key, broker in found.items()}, {'ca-1': 1234, 'ca-2': None, 'ca-3': None, 'ca-4': 0})
+        self.assertNotIn('deletion_requests', found['ca-2'], 'a blank cell is left out, never written as zero')
+        self.assertEqual([fdb.count(cell) for cell in (' 12 ', '1,234,567', '2 3', '1,23', '\u00b2', '12a', '-5', '9' * 4301)], [12, 1234567, None, None, None, None, None, None])
+
+    def test_a_figure_the_registry_drops_stops_deciding_the_order(self):
+        self.person()
+        self.state['brokers']['ca-1']['deletion_requests'] = 999
+        self.state['brokers']['ca-999'] = {'name': 'Missing Broker', 'email': 'p@missing.example.com', 'website': '', 'rights_url': '', 'source': 'test', 'deletion_requests': 999}
+        fdb.import_registry(self.state, REGISTRY)
+        self.assertNotIn('deletion_requests', self.state['brokers']['ca-1'])
+        self.assertEqual(self.state['brokers']['ca-999']['deletion_requests'], 999, 'a refresh that falls back to an older list must not wipe a count')
+
+    def test_a_correction_fixes_a_registry_mistake_only_while_the_registry_still_shows_it(self):
+        fixes = {'ca-3': {'registry_email': 'privacy@broker3.example.com', 'email': 'privacy@right3.example.com'},
+                 'ca-4': {'registry_email': 'old@broker4.example.com', 'email': 'privacy@right4.example.com'}}
+        with mock.patch.object(fdb, 'CORRECTIONS', fixes), mock.patch.dict(fdb.SOURCES[0], least=1):
+            brokers = fdb.gather(None, lambda url, known=None: (REGISTRY, {}))[0]['brokers']
+            self.assertEqual(brokers['ca-3']['email'], 'privacy@right3.example.com')
+            self.assertEqual(brokers['ca-4']['email'], 'privacy@broker4.example.com', 'the registry no longer shows the mistake, so it wins')
+            self.person()
+            self.state['brokers']['ca-3']['email'] = 'privacy@broker3.example.com'  # saved before the correction was known
+            fdb.save(self.state)
+            self.assertEqual(fdb.load()['brokers']['ca-3']['email'], 'privacy@right3.example.com')
+
+    def test_the_shipped_corrections_are_complete(self):
+        for key, fix in fdb.CORRECTIONS.items():
+            self.assertRegex(key, r'^(ca-\d+|or-[a-z]+-\d+|tx-\d+)$')
+            self.assertTrue(fdb.clean_email(fix['registry_email']) == fix['registry_email'] and fdb.clean_email(fix['email']) == fix['email'] and fix['why'] and fdb.web_address(fix['evidence']), key)
+
+    def test_letters_go_first_where_they_count_most(self):
+        brokers = {'ca-1': ('Alpha', 10), 'ca-2': ('Beta', 5000), 'ca-3': ('Gamma', None), 'ca-4': ('Zeta', 0), 'tx-1': ('Delta', None), 'or-x-1': ('Epsilon', None)}
+        for place, order in (('california', ['Delta', 'Epsilon', 'Beta', 'Alpha', 'Zeta', 'Gamma']), ('eu', ['Beta', 'Alpha', 'Zeta', 'Delta', 'Epsilon', 'Gamma'])):
+            state = {'profile': None, 'brokers': {}, 'requests': {}}
+            fdb.set_profile(state, 'Avery Exampleton', 'avery@example.com', 'Sampleville', '', '', place)
+            for key, (name, figure) in brokers.items():
+                state['brokers'][key] = {'name': name, 'email': 'p@' + name.lower() + '.example.com', 'website': '', 'rights_url': '', 'source': 'test',
+                                         **({'deletion_requests': figure} if figure is not None else {})}
+            self.assertEqual([state['brokers'][r['broker']]['name'] for r in fdb.prepare(state, 99)], order, place)
+        # A broker asked long ago comes back for a second letter only after everyone else has had a first one.
+        for request in state['requests'].values():
+            request.update(state='done', sent_at=fdb.now() - (fdb.AGAIN_DAYS + 1) * fdb.DAY)
+        state['brokers']['ca-9'] = {'name': 'Newcomer', 'email': 'p@new.example.com', 'website': '', 'rights_url': '', 'source': 'test', 'deletion_requests': 1}
+        self.assertEqual(state['brokers'][fdb.prepare(state, 1)[0]['broker']]['name'], 'Newcomer')
+
+    def test_the_list_update_says_when_the_california_figure_disappears(self):
+        file = Path(self.folder.name, 'brokers.json')
+        with mock.patch.object(fdb, 'fetch', return_value=(REGISTRY, {})), mock.patch.dict(fdb.SOURCES[0], least=1):
+            report = fdb.write_list(file)
+        self.assertTrue(any('deletion request count' in problem for problem in report['problems']))
+
     def test_each_place_gets_its_own_law_and_the_letter_carries_no_street_address(self):
         cites = {'california': '1798.105', 'us_other': 'my state of residence', 'quebec': 'section 28.1', 'canada_other': 'Principle 4.3.8', 'eu': 'Article 17(1) of the General Data Protection Regulation',
                  'uk': 'UK General Data Protection Regulation', 'brazil': 'Law No. 13,709/2018', 'australia': 'Australian Privacy Principle 7.6', 'other': 'your privacy policy'}
@@ -732,7 +790,10 @@ class Case(unittest.TestCase):
         self.assertGreater(len(fdb.usable(bundled['brokers'])), 100)
         for key, broker in bundled['brokers'].items():
             self.assertRegex(key, r'^(ca-\d+|or-[a-z]+-\d+|tx-\d+|more-[a-z0-9-]+|app-[a-z0-9-]+)$')
-            self.assertEqual(sorted(k for k in broker if k not in ('same_as', 'delete_url', 'export_url', 'only')), ['email', 'name', 'rights_url', 'source', 'website'])
+            self.assertEqual(sorted(k for k in broker if k not in ('same_as', 'delete_url', 'export_url', 'only', 'deletion_requests')), ['email', 'name', 'rights_url', 'source', 'website'])
+            if 'deletion_requests' in broker:
+                self.assertTrue(key.startswith('ca-'), 'only California publishes the figure')
+                self.assertIsInstance(broker['deletion_requests'], int)
             if 'same_as' in broker:
                 self.assertIn(broker['same_as'], bundled['brokers'])
                 self.assertNotIn('same_as', bundled['brokers'][broker['same_as']], 'a duplicate points at a real entry, never at another duplicate')
@@ -1044,6 +1105,7 @@ class Case(unittest.TestCase):
         }
         allowed_mail = re.compile(r'@(?:[a-z0-9-]+\.)*example(?:\.(?:com|org|net))?$|@users\.noreply\.github\.com$')
         known_mail = {'cai.communications@cai.gouv.qc.ca', 'oaicintake@oaic.gov.au', 'someone@gmail.com', 'avery@gmail.com'}
+        known_mail |= {fix[field] for fix in fdb.CORRECTIONS.values() for field in ('registry_email', 'email')}  # brokers' own registry contacts, as in brokers.json
         found = []
         for name in names:
             if name.endswith(('.png', '.jpg', '.ico', '.gif')):

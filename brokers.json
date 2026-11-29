@@ -476,6 +476,7 @@
    "website": "https://www.zoom.com"
   },
   "ca-1000": {
+   "deletion_requests": 0,
    "email": "privacy@01advertising.com",
    "name": "01Advertising Inc.",
    "rights_url": "https://www.01advertising.com/legal/dsar/",
@@ -483,6 +484,7 @@
    "website": "https://www.01advertising.com"
   },
   "ca-1001": {
+   "deletion_requests": 18,
    "email": "privcy@theswarm.com",
    "name": "Swarm Holdings, Inc.",
    "rights_url": "https://www.theswarm.com/privacy",
@@ -490,6 +492,7 @@
    "website": "www.theswarm.com"
   },
   "ca-1002": {
+   "deletion_requests": 0,
    "email": "privacy@acronymix.com",
    "name": "Acronymix LLC",
    "rights_url": "Acronymix.com",
@@ -497,6 +500,7 @@
    "website": "acronymix.com"
   },
   "ca-1003": {
+   "deletion_requests": 68593,
    "email": "privacy@brooksim.com",
    "name": "Brooks Integrated Marketing, LLC",
    "rights_url": "https://www.brooksim.com/privacy-policy",
@@ -504,6 +508,7 @@
    "website": "www.brooksim.com"
   },
   "ca-1004": {
+   "deletion_requests": 5,
    "email": "privacy@aviato.co",
    "name": "Bachmanity, Inc.",
    "rights_url": "https://www.aviato.co/legal/privacy",
@@ -511,6 +516,7 @@
    "website": "aviato.co"
   },
   "ca-1005": {
+   "deletion_requests": 0,
    "email": "privacy@aggknowledge.ai",
    "name": "AggKnowledge Inc.",
    "rights_url": "https://www.aggknowledge.ai/privacypolicy",
@@ -518,6 +524,7 @@
    "website": "aggknowledge.ai"
   },
   "ca-1006": {
+   "deletion_requests": 0,
    "email": "privacy@gsdsi.com",
    "name": "Global Source Data Solutions Inc",
    "rights_url": "https://gsdsi.com/privacy",
@@ -525,6 +532,7 @@
    "website": "gsdsi.com"
   },
   "ca-1007": {
+   "deletion_requests": 16,
    "email": "legal@eab.com",
    "name": "EAB Global, Inc.",
    "rights_url": "https://eab.com/privacy-policy/",
@@ -532,6 +540,7 @@
    "website": "www.eab.com"
   },
   "ca-1008": {
+   "deletion_requests": 98275,
    "email": "privacy@healthwisedata.com",
    "name": "HealthWise Data",
    "rights_url": "https://www.healthwisedata.com",
@@ -539,6 +548,7 @@
    "website": "https://www.healthwisedata.com"
   },
   "ca-1009": {
+   "deletion_requests": 279,
    "email": "privacy.compliance@deepsync.com",
    "name": "Compact Information Systems, LLC",
    "rights_url": "https://privacy.deepsync.com;",
@@ -546,6 +556,7 @@
    "website": "https://deepsync.com"
   },
   "ca-1010": {
+   "deletion_requests": 137,
    "email": "dprivacy@forddirect.com",
    "name": "DealerDirect LLC",
    "rights_url": "www.forddirectprivacy.com",
@@ -553,6 +564,7 @@
    "website": "www.forddirect.com"
   },
   "ca-1011": {
+   "deletion_requests": 178,
    "email": "privacy@medprosystems.com",
    "name": "MedPro Systems, LLC",
    "rights_url": "https://www.medprosystems.com/privacy-policy/;",
@@ -560,6 +572,7 @@
    "website": "https://www.medprosystems.com"
   },
   "ca-1012": {
+   "deletion_requests": 786044,
    "email": "support@salesintel.io",
    "name": "SalesIntel Research, Inc.",
    "rights_url": "www.salesintel.io",
@@ -567,6 +580,7 @@
    "website": "www.salesintel.io"
   },
   "ca-1013": {
+   "deletion_requests": 0,
    "email": "privacy@vistarmedia.com",
    "name": "Vistar Media Inc.",
    "rights_url": "https://www.vistarmedia.com",
@@ -574,6 +588,7 @@
    "website": "https://www.vistarmedia.com"
   },
   "ca-1014": {
+   "deletion_requests": 270044,
    "email": "privacy@trueblueanalytics.org",
    "name": "True Blue Analytics LLC",
    "rights_url": "https://trueblueanalytics.org/",
@@ -581,6 +596,7 @@
    "website": "trueblueanalytics.org"
   },
   "ca-1015": {
+   "deletion_requests": 0,
    "email": "privacy@thebridgecorp.com",
    "name": "OWMN, LTD.",
    "rights_url": "https://www.thebridgecorp.com/our-approach-to-data-privacy/;",
@@ -588,6 +604,7 @@
    "website": "www.thebridgecorp.com"
   },
   "ca-1016": {
+   "deletion_requests": 0,
    "email": "privacy@becausal.com",
    "name": "BECAUSAL, INC.",
    "rights_url": "https://www.becausal.com/personal-information",
@@ -595,6 +612,7 @@
    "website": "https://www.becausal.com"
   },
   "ca-1017": {
+   "deletion_requests": 95319,
    "email": "privacy@aidentified.com",
    "name": "Aidentified, Inc.",
    "rights_url": "https://www.aidentified.com/privacy--policy",
@@ -602,6 +620,7 @@
    "website": "https://www.aidentified.com"
   },
   "ca-1018": {
+   "deletion_requests": 2530,
    "email": "support@lookify.io",
    "name": "Lookify.io",
    "rights_url": "https://lookify.io/ccpa-privacy-statement;",
@@ -609,6 +628,7 @@
    "website": "https://lookify.io"
   },
   "ca-1020": {
+   "deletion_requests": 18145,
    "email": "compliance@infopay.com",
    "name": "InfoPay, Inc",
    "rights_url": "https://www.infopay.com/privacy;",
@@ -616,6 +636,7 @@
    "website": "infopay.com; infotracer.com; propertychecker.com; goodcar.com; statecourts.org; courtcasefinder.com; thepublicindex.org; entitycheck.com; sentinex.org; idstrong.com; courtrecords.us; staterecords.org; recordsfinder.com"
   },
   "ca-1021": {
+   "deletion_requests": 136120,
    "email": "privacy@monitorbase.com",
    "name": "Ownco, LLC",
    "rights_url": "https://my.monitorbase.com/privacypolicy",
@@ -623,6 +644,7 @@
    "website": "https://www.monitorbase.com"
   },
   "ca-1022": {
+   "deletion_requests": 2297,
    "email": "lbridson@keymarketingadvantage.com",
    "name": "Key Marketing Advantage",
    "rights_url": "https://keymarketingadvantage.com/do_not_use_my_personal_information;",
@@ -630,6 +652,7 @@
    "website": "www.keymarketingadvantage.com"
   },
   "ca-1023": {
+   "deletion_requests": 0,
    "email": "privacy@messagedigital.com",
    "name": "Message Digital LLC",
    "rights_url": "https://messagedigital.com/my-data",
@@ -637,6 +660,7 @@
    "website": "https://messagedigital.com"
   },
   "ca-1024": {
+   "deletion_requests": 37141,
    "email": "privacyteam@data-axle.com",
    "name": "Data Axle Inc.",
    "rights_url": "https://www.data-axle.com",
@@ -644,6 +668,7 @@
    "website": "https://www.data-axle.com"
   },
   "ca-1025": {
+   "deletion_requests": 37141,
    "email": "privacy@exactdata.com",
    "name": "Consumerbase, LLC",
    "rights_url": "https://www.exactdata.com",
@@ -651,6 +676,7 @@
    "website": "https://www.exactdata.com"
   },
   "ca-1026": {
+   "deletion_requests": 4985,
    "email": "privacy@epsilon.com",
    "name": "Epsilon Data Management, LLC",
    "rights_url": "https://legal.epsilon.com/dsr/",
@@ -658,6 +684,7 @@
    "website": "www.epsilon.com"
   },
   "ca-1027": {
+   "deletion_requests": 28,
    "email": "legal@buyerlink.com",
    "name": "Buyerlink Inc.",
    "rights_url": "www.buyerlink.co",
@@ -665,6 +692,7 @@
    "website": "www.buyerlink.co"
   },
   "ca-1028": {
+   "deletion_requests": 218788,
    "email": "privacy@peopledatalabs.com",
    "name": "People Data Labs",
    "rights_url": "https://privacy.peopledatalabs.com/policies?name=privacy-policy",
@@ -672,6 +700,7 @@
    "website": "peopledatalabs.com"
   },
   "ca-1029": {
+   "deletion_requests": 37141,
    "email": "doba_privacy@donorbase.com",
    "name": "DonorBase, Inc.",
    "rights_url": "https://donorbase.com;",
@@ -679,6 +708,7 @@
    "website": "www.donorbase.com"
   },
   "ca-1030": {
+   "deletion_requests": 62,
    "email": "autolegal@autoweb.com",
    "name": "AutoWeb, Inc.",
    "rights_url": "www.autoweb.com",
@@ -686,6 +716,7 @@
    "website": "www.autoweb.com"
   },
   "ca-1031": {
+   "deletion_requests": 67433,
    "email": "valassisprivacy.request@rrd.com",
    "name": "Valassis Communications, Inc.",
    "rights_url": "https://www.rrd.com/privacy-policy/valassis",
@@ -693,6 +724,7 @@
    "website": "rrd.com"
   },
   "ca-1032": {
+   "deletion_requests": 20,
    "email": "privacy@veeva.com",
    "name": "Veeva Systems Inc.",
    "rights_url": "veeva.com/privacy",
@@ -700,6 +732,7 @@
    "website": "veeva.com"
   },
   "ca-1033": {
+   "deletion_requests": 12336,
    "email": "privacy@unearthcampaigns.com",
    "name": "Unearth Campaigns LLC",
    "rights_url": "https://www.unearthcampaigns.com/privacy-policy/#ca",
@@ -707,6 +740,7 @@
    "website": "www.unearthcampaigns.com; www.atlasinfluence.com"
   },
   "ca-1034": {
+   "deletion_requests": 21,
    "email": "privacy@demandbase.com",
    "name": "Demandbase, Inc.",
    "rights_url": "https://www.demandbase.com/privacy-center.html?ketch_preferences_tab=rightsTab",
@@ -714,6 +748,7 @@
    "website": "www.demandbase.com"
   },
   "ca-1035": {
+   "deletion_requests": 4203,
    "email": "compliance+ccpa@melissa.com",
    "name": "Melissa Data Corporation",
    "rights_url": "https://www.melissa.com/privacy;",
@@ -721,6 +756,7 @@
    "website": "www.melissa.com"
   },
   "ca-1036": {
+   "deletion_requests": 19529,
    "email": "support@censia.com",
    "name": "Censia, Inc.",
    "rights_url": "www.censia.com",
@@ -728,6 +764,7 @@
    "website": "www.censia.com"
   },
   "ca-1037": {
+   "deletion_requests": 1266,
    "email": "privacy@adsquare.com",
    "name": "adsquare GmbH",
    "rights_url": "https://adsquare.com/",
@@ -735,6 +772,7 @@
    "website": "www.adsquare.com"
   },
   "ca-1038": {
+   "deletion_requests": 46,
    "email": "privacy@sovrn.com",
    "name": "Sovrn, Inc.",
    "rights_url": "https://www.sovrn.com/privacy-policy/policy-center/;",
@@ -742,6 +780,7 @@
    "website": "https://www.sovrn.com"
   },
   "ca-1039": {
+   "deletion_requests": 46,
    "email": "kleclaire@modigie.com",
    "name": "Modigie Inc",
    "rights_url": "https://modigie.com/privacy-policy/",
@@ -749,6 +788,7 @@
    "website": "www.modigie.com"
   },
   "ca-1040": {
+   "deletion_requests": 50602,
    "email": "privacy@realintent.co",
    "name": "REAL INTENT INC",
    "rights_url": "https://www.realintent.co/privacy-policy;",
@@ -756,6 +796,7 @@
    "website": "https://realintent.co"
   },
   "ca-1041": {
+   "deletion_requests": 70,
    "email": "privacy@precisely.com",
    "name": "Precisely Software Incorporated",
    "rights_url": "https://www.precisely.com/legal/california-notice-at-collection-and-privacy-notice",
@@ -763,6 +804,7 @@
    "website": "www.precisely.com; www.cloud.precisely.com; www.cloudnative.precisely.com; www.data.precisely.com; www.developer.precisely.com; www.geotax.com; www.mapinfomarketplace.precisely.com; www.portal.spectrum.precisely.com"
   },
   "ca-1042": {
+   "deletion_requests": 0,
    "email": "support@nuwber.com",
    "name": "Nuwber Inc",
    "rights_url": "https://nuwber.com/policy",
@@ -770,6 +812,7 @@
    "website": "nuwber.com"
   },
   "ca-1043": {
+   "deletion_requests": 47,
    "email": "contact@explorium.ai",
    "name": "Explorium Inc.",
    "rights_url": "https://www.explorium.ai/do-not-sell-my-personal-info/;",
@@ -777,6 +820,7 @@
    "website": "www.explorium.ai"
   },
   "ca-1044": {
+   "deletion_requests": 8419,
    "email": "jagdip.sekhon@samba.tv",
    "name": "Samba TV, Inc.",
    "rights_url": "https://www.samba.tv/users/privacy-policy?lang=en;",
@@ -784,6 +828,7 @@
    "website": "https://www.samba.tv"
   },
   "ca-1045": {
+   "deletion_requests": 5,
    "email": "privacy@juicebox.work",
    "name": "Juicebox App, Inc.",
    "rights_url": "https://juicebox.ai/",
@@ -791,6 +836,7 @@
    "website": "https://juicebox.ai"
   },
   "ca-1046": {
+   "deletion_requests": 5042679,
    "email": "privacy@azira.com",
    "name": "Azira, LLC",
    "rights_url": "https://azira.com/privacy-policy",
@@ -798,6 +844,7 @@
    "website": "www.azira.com"
   },
   "ca-1047": {
+   "deletion_requests": 8,
    "email": "guy.hamawi@lsmapps.com",
    "name": "L.S Mobile Apps Holdings LTD",
    "rights_url": "https://www.lsmapps.com/ccpa",
@@ -805,6 +852,7 @@
    "website": "www.lsmapps.com"
   },
   "ca-1048": {
+   "deletion_requests": 89,
    "email": "dpo@cision.com",
    "name": "Cision",
    "rights_url": "https://portals.dporganizer.com/fa778b0e-817f-4c96-b13d-e2b614470033",
@@ -812,6 +860,7 @@
    "website": "https://www.cision.com"
   },
   "ca-1049": {
+   "deletion_requests": 0,
    "email": "dpo@cision.com",
    "name": "Crimson Hexagon",
    "rights_url": "https://portals.dporganizer.com/fa778b0e-817f-4c96-b13d-e2b614470033",
@@ -819,6 +868,7 @@
    "website": "www.brandwatch.com"
   },
   "ca-1050": {
+   "deletion_requests": 3898,
    "email": "data@bookyourdata.com",
    "name": "A Direct Marketing Inc",
    "rights_url": "https://www.bookyourdata.com",
@@ -826,6 +876,7 @@
    "website": "https://www.bookyourdata.com"
   },
   "ca-1051": {
+   "deletion_requests": 7,
    "email": "privacy@ventiveiq.com",
    "name": "VentiveIQ LLC",
    "rights_url": "https://ventiveiq.com",
@@ -833,6 +884,7 @@
    "website": "ventiveiq.com"
   },
   "ca-1052": {
+   "deletion_requests": 1119,
    "email": "legal@lusha.com",
    "name": "Lusha Systems, Inc",
    "rights_url": "https://www.lusha.com/legal/privacy-notice/",
@@ -840,6 +892,7 @@
    "website": "www.lusha.com"
   },
   "ca-1053": {
+   "deletion_requests": 22357,
    "email": "privacy@analyticsiq.com",
    "name": "AnalyticsIQ Inc",
    "rights_url": "https://analytics-iq.com/privacy-policy/",
@@ -847,6 +900,7 @@
    "website": "analytics-iq.com"
   },
   "ca-1054": {
+   "deletion_requests": 187,
    "email": "privacy@triplelift.com",
    "name": "TripleLift, Inc.",
    "rights_url": "https://triplelift.com/user-rights-policy-and-opt-out/",
@@ -854,6 +908,7 @@
    "website": "triplelift.com"
   },
   "ca-1055": {
+   "deletion_requests": 254237,
    "email": "privacy@achcoop.com",
    "name": "ACH, Address Clearing House",
    "rights_url": "https://www.achcoop.com/",
@@ -861,6 +916,7 @@
    "website": "achcoop.com"
   },
   "ca-1056": {
+   "deletion_requests": 651,
    "email": "service@m1-data.com",
    "name": "M1 Data & Analytics, LLC",
    "rights_url": "https://m1-data.com/unsubscribe/",
@@ -868,6 +924,7 @@
    "website": "m1-data.com"
   },
   "ca-1057": {
+   "deletion_requests": 73023,
    "email": "compliance@alliantdata.com",
    "name": "Alliant Cooperative Data Solutions LLC",
    "rights_url": "https://alliantinsight.com/alliant-privacy-policy/",
@@ -875,6 +932,7 @@
    "website": "alliantinsight.com"
   },
   "ca-1058": {
+   "deletion_requests": 692,
    "email": "privacy@definitivehc.com",
    "name": "Definitive Healthcare LLC",
    "rights_url": "https://www.definitivehc.com/privacy-center",
@@ -882,6 +940,7 @@
    "website": "https://www.definitivehc.com"
   },
   "ca-1059": {
+   "deletion_requests": 63,
    "email": "info@datapartners.com",
    "name": "Data Partners, Inc.",
    "rights_url": "https://datapartners.com/donotsellmyinformation/",
@@ -889,6 +948,7 @@
    "website": "www.datapartners.com"
   },
   "ca-1060": {
+   "deletion_requests": 7074,
    "email": "privacy@statara.com",
    "name": "Statara Solutions LLC",
    "rights_url": "https://statara.com/privacy/",
@@ -896,6 +956,7 @@
    "website": "https://statara.com"
   },
   "ca-1061": {
+   "deletion_requests": 11,
    "email": "privacy@targetsmart.com",
    "name": "TargetSmart Communications LLC",
    "rights_url": "https://privacy.targetsmart.com/",
@@ -903,6 +964,7 @@
    "website": "https://targetsmart.com"
   },
   "ca-1062": {
+   "deletion_requests": 965924,
    "email": "privacy@focus-usa.com",
    "name": "Focus USA, Inc.",
    "rights_url": "https://www.focus-usa.com/your-privacy-choices/",
@@ -910,6 +972,7 @@
    "website": "focus-usa.com"
   },
   "ca-1063": {
+   "deletion_requests": 0,
    "email": "policy@upcell.io",
    "name": "upcell, LLC",
    "rights_url": "https://www.upcell.io/data-claim",
@@ -917,6 +980,7 @@
    "website": "www.upcell.io"
   },
   "ca-1064": {
+   "deletion_requests": 374,
    "email": "privacy@leadiq.com",
    "name": "LeadIQ, Inc",
    "rights_url": "https://leadiq.com/privacy-center",
@@ -924,6 +988,7 @@
    "website": "leadiq.com"
   },
   "ca-1065": {
+   "deletion_requests": 1849,
    "email": "privacy@6sense.com",
    "name": "6sense Insights, Inc.",
    "rights_url": "https://6sense.com/privacy-policy/;",
@@ -931,6 +996,7 @@
    "website": "https://6sense.com"
   },
   "ca-1066": {
+   "deletion_requests": 69,
    "email": "privacy@magnite.com",
    "name": "Magnite Inc",
    "rights_url": "https://www.magnite.com/legal/user-choice-portal/;",
@@ -938,6 +1004,7 @@
    "website": "www.magnite.com"
   },
   "ca-1067": {
+   "deletion_requests": 140020,
    "email": "privacyteam@catalina.com",
    "name": "Catalina Marketing Corporation",
    "rights_url": "www.catalina.com",
@@ -945,6 +1012,7 @@
    "website": "www.catalina.com"
   },
   "ca-1068": {
+   "deletion_requests": 1,
    "email": "privacy@simiocloud.com",
    "name": "Simio Cloud, LLC",
    "rights_url": "https://simiocloud.com/simiocloud-products-services-privacy-policy/",
@@ -952,6 +1020,7 @@
    "website": "www.simiocloud.com"
   },
   "ca-1069": {
+   "deletion_requests": 1496,
    "email": "legal@collectivedata.io",
    "name": "Collective Data Solutions, LLC",
    "rights_url": "collectivedata.io",
@@ -959,6 +1028,7 @@
    "website": "collectivedata.io"
   },
   "ca-1070": {
+   "deletion_requests": 500,
    "email": "support@decisionlinks.com",
    "name": "DecisionLinks LLC",
    "rights_url": "https://www.decisionlinks.com/legal-pages/your-privacy-choices;",
@@ -966,6 +1036,7 @@
    "website": "www.decisionlinks.com"
   },
   "ca-1071": {
+   "deletion_requests": 1425,
    "email": "privacy-requests@clearview.ai",
    "name": "Clearview AI, Inc.",
    "rights_url": "https://www.clearview.ai/privacy-and-requests",
@@ -973,6 +1044,7 @@
    "website": "https://www.clearview.ai"
   },
   "ca-1072": {
+   "deletion_requests": 14576,
    "email": "privacy@seamlessleads.com",
    "name": "Seamless Contacts, Inc.",
    "rights_url": "https://preferences.seamless.ai/",
@@ -980,6 +1052,7 @@
    "website": "https://www.seamless.ai"
   },
   "ca-1073": {
+   "deletion_requests": 13,
    "email": "databroker@quad.com",
    "name": "Quad Graphics, Inc.",
    "rights_url": "https://www.quad.com/legal/privacy-policy",
@@ -987,6 +1060,7 @@
    "website": "www.quad.com"
   },
   "ca-1074": {
+   "deletion_requests": 2175,
    "email": "privacy@hubspot.com",
    "name": "HubSpot, Inc.",
    "rights_url": "https://legal.hubspot.com/privacy-policy;",
@@ -994,6 +1068,7 @@
    "website": "https://www.hubspot.com; https://clearbit.com"
   },
   "ca-1075": {
+   "deletion_requests": 286952,
    "email": "privacy@pacificeast.com",
    "name": "Pacific East Research Inc",
    "rights_url": "www.pacificeast.com",
@@ -1001,6 +1076,7 @@
    "website": "www.pacificeast.com"
   },
   "ca-1076": {
+   "deletion_requests": 45852,
    "email": "legal@hightouch.com",
    "name": "Carry Technologies Inc.",
    "rights_url": "preferences.hightouch.com;",
@@ -1008,6 +1084,7 @@
    "website": "hightouch.com"
   },
   "ca-1077": {
+   "deletion_requests": 0,
    "email": "privacyinfo@lightboxre.com",
    "name": "LightBox Parent, L.P.",
    "rights_url": "https://www.lightboxre.com/privacy-policy/;",
@@ -1015,6 +1092,7 @@
    "website": "lightboxre.com"
   },
   "ca-1078": {
+   "deletion_requests": 38,
    "email": "data-broker-ca@datonics.com",
    "name": "Datonics LLC",
    "rights_url": "https://datonics.com/",
@@ -1022,6 +1100,7 @@
    "website": "https://www.datonics.com"
   },
   "ca-1079": {
+   "deletion_requests": 423,
    "email": "legal@crunchbase.com",
    "name": "Crunchbase, Inc.",
    "rights_url": "https://about.crunchbase.com/terms-of-service/privacy-policy",
@@ -1029,6 +1108,7 @@
    "website": "crunchbase.com"
   },
   "ca-1080": {
+   "deletion_requests": 87252,
    "email": "tgonzalez@maxmind.com",
    "name": "MaxMind, Inc.",
    "rights_url": "https://www.maxmind.com/en/privacy-policy",
@@ -1036,6 +1116,7 @@
    "website": "https://www.maxmind.com"
   },
   "ca-1081": {
+   "deletion_requests": 78,
    "email": "daniel@multimedialists.com",
    "name": "MULTIMEDIA LISTS, INC.",
    "rights_url": "www.multimedialists.com",
@@ -1043,6 +1124,7 @@
    "website": "www.multimedialists.com"
   },
   "ca-1082": {
+   "deletion_requests": 0,
    "email": "privacy@enrichlayer.com",
    "name": "Vertical Int, Inc.",
    "rights_url": "https://enrichlayer.com/privacy-policy",
@@ -1050,6 +1132,7 @@
    "website": "www.enrichlayer.com"
   },
   "ca-1083": {
+   "deletion_requests": 21622,
    "email": "albert@contactout.io",
    "name": "ContactOut Limited",
    "rights_url": "https://contactout.com/privacy_data_subjects",
@@ -1057,6 +1140,7 @@
    "website": "https://contactout.com"
   },
   "ca-1084": {
+   "deletion_requests": 0,
    "email": "privacy@prospectbase.com",
    "name": "ProspectBase UK Limited",
    "rights_url": "https://www.prospectbase.com;",
@@ -1064,6 +1148,7 @@
    "website": "www.prospectbase.com"
   },
   "ca-1085": {
+   "deletion_requests": 543,
    "email": "privacy@techtarget.com",
    "name": "TechTarget, Inc",
    "rights_url": "https://techtarget.zendesk.com/hc/en-us/requests/new?ticket_form_id=360004852434",
@@ -1071,6 +1156,7 @@
    "website": "www.informatechtarget.com; https://www.techtarget.com"
   },
   "ca-1086": {
+   "deletion_requests": 46,
    "email": "privacy@anteriad.com",
    "name": "Anteriad, LLC",
    "rights_url": "https://anteriad.com/;",
@@ -1078,6 +1164,7 @@
    "website": "www.anteriad.com"
   },
   "ca-1087": {
+   "deletion_requests": 0,
    "email": "privacy+california@iwave.com",
    "name": "iWave Information Systems",
    "rights_url": "https://kindsight.io/privacy-policy/#iwave;",
@@ -1085,6 +1172,7 @@
    "website": "https://www.kindsight.io"
   },
   "ca-1088": {
+   "deletion_requests": 18610,
    "email": "dpo@apollo.io",
    "name": "Zenleads, Inc.",
    "rights_url": "https://www.apollo.io/;",
@@ -1092,6 +1180,7 @@
    "website": "https://www.apollo.io"
   },
   "ca-1089": {
+   "deletion_requests": 132,
    "email": "consumercare@liveramp.com",
    "name": "LiveRamp Holdings, Inc.",
    "rights_url": "www.liveramp.com",
@@ -1099,6 +1188,7 @@
    "website": "www.liveramp.com"
   },
   "ca-1090": {
+   "deletion_requests": 8281,
    "email": "legal@amplemarket.com",
    "name": "Tagis Inc",
    "rights_url": "https://portal.usepylon.com/amplemarket/forms/privacy-request-form;",
@@ -1106,6 +1196,7 @@
    "website": "amplemarket.com"
   },
   "ca-1091": {
+   "deletion_requests": 0,
    "email": "privacy@yobi.ai",
    "name": "Yobi Ventures, Inc.",
    "rights_url": "https://www.yobi.ai/opt-out",
@@ -1113,6 +1204,7 @@
    "website": "www.yobi.ai"
   },
   "ca-1092": {
+   "deletion_requests": 667,
    "email": "info@meettie.com",
    "name": "Revenue Roll Inc.",
    "rights_url": "meettie.com",
@@ -1120,6 +1212,7 @@
    "website": "meettie.com"
   },
   "ca-1093": {
+   "deletion_requests": 0,
    "email": "charlesg@sg360.com",
    "name": "The Segerdahl LLC",
    "rights_url": "https://sg360.com/do-not-sell-my-info/",
@@ -1127,6 +1220,7 @@
    "website": "www.sg360.com"
   },
   "ca-1094": {
+   "deletion_requests": 794,
    "email": "ca_drop_fsd@experian.com",
    "name": "Experian Information Solutions, Inc",
    "rights_url": "https://www.experian.com/privacy/us-consumer-data-privacy-policy;",
@@ -1134,6 +1228,7 @@
    "website": "https://www.experian.com"
   },
   "ca-1095": {
+   "deletion_requests": 47,
    "email": "privacy@outlogic.io",
    "name": "Outlogic, LLC",
    "rights_url": "https://outlogic.io/opt-out-form/;",
@@ -1141,6 +1236,7 @@
    "website": "outlogic.io"
   },
   "ca-1096": {
+   "deletion_requests": 37132,
    "email": "dpelland@altairci.com",
    "name": "Altair Data Resources, Inc",
    "rights_url": "https://www.altairdata.com/consumer-info",
@@ -1148,6 +1244,7 @@
    "website": "https://www.altairdata.com"
   },
   "ca-1097": {
+   "deletion_requests": 47,
    "email": "privacy@matchbookdata.com",
    "name": "Matchbook Data, LLC",
    "rights_url": "https://www.matchbookdata.com/privacy-policy/;",
@@ -1155,6 +1252,7 @@
    "website": "https://www.matchbookdata.com"
   },
   "ca-1098": {
+   "deletion_requests": 0,
    "email": "privacy@healthlinkdimensions.com",
    "name": "HealthLink Dimensions",
    "rights_url": "https://healthlinkdimensions.com/consumerprivacyrights",
@@ -1162,6 +1260,7 @@
    "website": "healthlinkdimensions.com"
   },
   "ca-1099": {
+   "deletion_requests": 0,
    "email": "privacy@omginc.xyz",
    "name": "Online Media Group Inc.",
    "rights_url": "www.omginc.xyz",
@@ -1169,6 +1268,7 @@
    "website": "www.omginc.xyz; www.mixrank.com"
   },
   "ca-1100": {
+   "deletion_requests": 32,
    "email": "privacy@predactiv.com",
    "name": "Predactiv",
    "rights_url": "www.predactiv.cm;",
@@ -1176,6 +1276,7 @@
    "website": "www.predactiv.com"
   },
   "ca-1101": {
+   "deletion_requests": 0,
    "email": "privacy@bdo-gci.com",
    "name": "BDO GCI, LLC",
    "rights_url": "www.bdo.com",
@@ -1183,6 +1284,7 @@
    "website": "https://www.bdo.com"
   },
   "ca-1102": {
+   "deletion_requests": 31,
    "email": "legal@altrata.com",
    "name": "Altrata, Inc.",
    "rights_url": "https://altrata.com/privacy-policy",
@@ -1190,6 +1292,7 @@
    "website": "www.altrata.com"
   },
   "ca-1103": {
+   "deletion_requests": 24,
    "email": "accounting@onspotdata.com",
    "name": "Mobile Technology Corporation",
    "rights_url": "https://www.onspotdata.com/privacy-policy/",
@@ -1197,6 +1300,7 @@
    "website": "www.onspotdata.com"
   },
   "ca-1104": {
+   "deletion_requests": 280939,
    "email": "privacyteam@anchorcomputer.com",
    "name": "Anchor Computer Inc.",
    "rights_url": "https://www.anchorcomputer.com/privacy-policy/",
@@ -1204,6 +1308,7 @@
    "website": "https://www.anchorcomputer.com"
   },
   "ca-1105": {
+   "deletion_requests": 31758,
    "email": "info@stirista.com",
    "name": "Stirista, LLC",
    "rights_url": "https://www.stirista.com/privacy-policy/;",
@@ -1211,6 +1316,7 @@
    "website": "www.stirista.com; www.lbdigitaldata.com; www.mediasourcesolutions.com; ameribase.com; www.lighthouselist.com; www.andrewswharton.com; www.listconnection.net; www.magnetik.com"
   },
   "ca-1106": {
+   "deletion_requests": 194,
    "email": "itops@illumin.com",
    "name": "illumin Inc.",
    "rights_url": "https://illumin.com/legalcenter/;",
@@ -1218,6 +1324,7 @@
    "website": "http://www.illumin.com"
   },
   "ca-1107": {
+   "deletion_requests": 1577,
    "email": "californiadrop@possiblenowmarketing.com",
    "name": "PossibleNOW, Inc.",
    "rights_url": "https://www.possiblenow.com/privacy-statement-california;",
@@ -1225,6 +1332,7 @@
    "website": "possiblenow.com"
   },
   "ca-1108": {
+   "deletion_requests": 1602,
    "email": "californiadrop@fourthwall.tv",
    "name": "FourthWall Media, Inc.",
    "rights_url": "https://www.fourthwall.tv/privacy-fourthwall;",
@@ -1232,6 +1340,7 @@
    "website": "www.fourthwall.tv"
   },
   "ca-1109": {
+   "deletion_requests": 62010,
    "email": "privacy@firstdirectmarketing.com",
    "name": "First Direct, Inc.",
    "rights_url": "https://compliance.firstdirectmarketing.com/",
@@ -1239,6 +1348,7 @@
    "website": "firstdirectmarketing.com; nationallistcounts.com"
   },
   "ca-1110": {
+   "deletion_requests": 0,
    "email": "legal@optable.co",
    "name": "Optable Technologies US Inc.",
    "rights_url": "https://terms.optable.co/privacy/privacy-policies/products-and-services",
@@ -1246,6 +1356,7 @@
    "website": "www.optable.co"
   },
   "ca-1111": {
+   "deletion_requests": 2625,
    "email": "privacy@sheerid.com",
    "name": "SheerID, Inc.",
    "rights_url": "https://www.sheerid.com/global-privacy-policy/;",
@@ -1253,6 +1364,7 @@
    "website": "https://www.sheerid.com"
   },
   "ca-1112": {
+   "deletion_requests": 590,
    "email": "privacy.enquiries@thomsonreuters.com",
    "name": "West Publishing Corp",
    "rights_url": "https://www.thomsonreuters.com/en/privacy-statement",
@@ -1260,6 +1372,7 @@
    "website": "https://www.thomsonreuters.com"
   },
   "ca-1113": {
+   "deletion_requests": 21,
    "email": "legal@nextroll.com",
    "name": "NextRoll, Inc.",
    "rights_url": "www.nextroll.com/privacy",
@@ -1267,6 +1380,7 @@
    "website": "www.nextroll.com"
   },
   "ca-1114": {
+   "deletion_requests": 0,
    "email": "privacy@health-union.com",
    "name": "Health Union, LLC",
    "rights_url": "https://privacyportal.onetrust.com/webform/c402d2db-7536-4212-a23d-ed4a33c1b3b2/e3aec736-7c0a-4313-a3e7-132ff601397a;",
@@ -1274,6 +1388,7 @@
    "website": "health-union.com"
   },
   "ca-1115": {
+   "deletion_requests": 0,
    "email": "privacy@neptuneops.com",
    "name": "Neptune Ops LLC",
    "rights_url": "https://neptuneaii.com/legal/privacy-policy",
@@ -1281,6 +1396,7 @@
    "website": "https://neptuneops.com"
   },
   "ca-1117": {
+   "deletion_requests": 5,
    "email": "privacy@stackadapt.com",
    "name": "StackAdapt Inc.",
    "rights_url": "stackadapt.com",
@@ -1288,6 +1404,7 @@
    "website": "stackadapt.com"
   },
   "ca-1118": {
+   "deletion_requests": 921,
    "email": "info@semasio.com",
    "name": "Semasio GmbH",
    "rights_url": "https://www.semasio.com/legal/semasio-privacy-policy",
@@ -1295,6 +1412,7 @@
    "website": "www.semasio.com"
   },
   "ca-1119": {
+   "deletion_requests": 343121,
    "email": "legalnotices@cardlytics.com",
    "name": "Bridg, a division of Cardlytics, Inc.",
    "rights_url": "https://www.bridg.com/privacy-policy",
@@ -1302,6 +1420,7 @@
    "website": "www.bridg.com"
   },
   "ca-1120": {
+   "deletion_requests": 13,
    "email": "support@retention.com",
    "name": "GETEMAILS LLC",
    "rights_url": "www.retention.com;",
@@ -1309,6 +1428,7 @@
    "website": "www.retention.com; www.rb2b.com"
   },
   "ca-1121": {
+   "deletion_requests": 76651,
    "email": "privacy@usdatacorporation.com",
    "name": "US Data Corporation",
    "rights_url": "https://www.usdatacorporation.com/do-not-sell-my-info/?utm_source=google_ads&utm_medium=ppc&utm_term=us&gclid=undefined;",
@@ -1316,6 +1436,7 @@
    "website": "www.usdatacorporation.com"
   },
   "ca-1122": {
+   "deletion_requests": 1888,
    "email": "privacy@madhive.com",
    "name": "Madhive, Inc.",
    "rights_url": "https://www.madhive.com/legal/privacy-policy",
@@ -1323,6 +1444,7 @@
    "website": "https://www.madhive.com"
   },
   "ca-1123": {
+   "deletion_requests": 14,
    "email": "info@endgame.io",
    "name": "Endgame Labs, Inc.",
    "rights_url": "https://docs.endgame.io/trust/privacy",
@@ -1330,6 +1452,7 @@
    "website": "endgame.io"
   },
   "ca-1124": {
+   "deletion_requests": 18,
    "email": "privacy@fraiser.org",
    "name": "Fraiser LLC",
    "rights_url": "fraiser.org",
@@ -1337,6 +1460,7 @@
    "website": "fraiser.org"
   },
   "ca-1125": {
+   "deletion_requests": 812,
    "email": "privacy@vrtcal.com",
    "name": "VRTCAL Markets Inc.",
    "rights_url": "https://www.vrtcal.com/docs/PrivacyPolicy-Advertising.pdf;",
@@ -1344,6 +1468,7 @@
    "website": "www.vrtcal.com"
   },
   "ca-1126": {
+   "deletion_requests": 635,
    "email": "dpo@aristotle.com",
    "name": "Aristotle International, Inc.",
    "rights_url": "https://www.aristotle.com/privacy/addendum-for-california-residents/",
@@ -1351,6 +1476,7 @@
    "website": "www.aristotle.com"
   },
   "ca-1127": {
+   "deletion_requests": 391,
    "email": "americas.dpo@dentsu.com",
    "name": "Merkle Inc.",
    "rights_url": "https://www.merkle.com/en/privacy-policy.html",
@@ -1358,6 +1484,7 @@
    "website": "Merkle.com"
   },
   "ca-1128": {
+   "deletion_requests": 16,
    "email": "dataprivacy@zs.com",
    "name": "ZS Associates, Inc.",
    "rights_url": "www.zs.com",
@@ -1365,6 +1492,7 @@
    "website": "www.zs.com"
   },
   "ca-1129": {
+   "deletion_requests": 76321,
    "email": "privacyteam@foursquare.com",
    "name": "Foursquare Labs, Inc.",
    "rights_url": "https://foursquare.com",
@@ -1372,6 +1500,7 @@
    "website": "https://foursquare.com"
   },
   "ca-1130": {
+   "deletion_requests": 9322,
    "email": "dataprivacy@liftbasedata.com",
    "name": "Blue Hill Marketing Solutions, Inc",
    "rights_url": "https://www.liftbasedata.com/request-to-know/",
@@ -1379,6 +1508,7 @@
    "website": "www.liftbasedata.com; www.liftengine.com; www.launchpadltv.com"
   },
   "ca-1131": {
+   "deletion_requests": 13337,
    "email": "privacy@hireez.com",
    "name": "HireTeamMate, Inc.",
    "rights_url": "https://app.hireez.com/ownyourdata",
@@ -1386,6 +1516,7 @@
    "website": "https://www.hireez.com"
   },
   "ca-1132": {
+   "deletion_requests": 182,
    "email": "mandeep@modfxlabs.com",
    "name": "ModFx Labs Pvt Ltd",
    "rights_url": "https://modfxlabs.com/privacy",
@@ -1393,6 +1524,7 @@
    "website": "www.modfxlabs.com"
   },
   "ca-1133": {
+   "deletion_requests": 5229,
    "email": "privacy@instantly.ai",
    "name": "Foo Monk, LLC",
    "rights_url": "https://app.instantly.ai/privacy/info;",
@@ -1400,6 +1532,7 @@
    "website": "instantly.ai"
   },
   "ca-1134": {
+   "deletion_requests": 400410,
    "email": "privacy@carneydirect.com",
    "name": "Guidestar Direct, Corp.",
    "rights_url": "https://www.carneydirect.com/privacy-policy/",
@@ -1407,6 +1540,7 @@
    "website": "www.carneydirect.com"
   },
   "ca-1135": {
+   "deletion_requests": 326818,
    "email": "legal@alescodata.com",
    "name": "The Alesco Group LLC",
    "rights_url": "www.alescodata.com",
@@ -1414,6 +1548,7 @@
    "website": "www.alescodata.com"
   },
   "ca-1136": {
+   "deletion_requests": 157,
    "email": "privacy@forager.ai",
    "name": "Forager.ai, LLC",
    "rights_url": "https://app.forager.ai/privacy;",
@@ -1421,6 +1556,7 @@
    "website": "forager.ai"
   },
   "ca-1137": {
+   "deletion_requests": 10874,
    "email": "privacy@zoominfo.com",
    "name": "ZoomInfo Technologies, LLC",
    "rights_url": "https://www.zoominfo.com/trust-center/your-privacy",
@@ -1428,6 +1564,7 @@
    "website": "www.zoominfo.com"
   },
   "ca-1138": {
+   "deletion_requests": 9,
    "email": "legal@groundtruth.com",
    "name": "xAd, Inc.",
    "rights_url": "https://www.groundtruth.com/privacy-policy/",
@@ -1435,6 +1572,7 @@
    "website": "www.groundtruth.com"
   },
   "ca-1139": {
+   "deletion_requests": 949,
    "email": "legal@pitchbook.com",
    "name": "PitchBook Data Inc",
    "rights_url": "https://pitchbook.com/privacy-policy",
@@ -1442,6 +1580,7 @@
    "website": "www.pitchbook.com"
   },
   "ca-1140": {
+   "deletion_requests": 328828,
    "email": "privacy@allantgroup.com",
    "name": "Allant Group, LLC",
    "rights_url": "https://allantgroup.com/privacy-policy",
@@ -1449,6 +1588,7 @@
    "website": "https://allantgroup.com"
   },
   "ca-1141": {
+   "deletion_requests": 0,
    "email": "safety@cameo.com",
    "name": "Baron App, Inc.",
    "rights_url": "https://legal.cameo.com/privacypolicy",
@@ -1456,6 +1596,7 @@
    "website": "candl.app; cameo.com"
   },
   "ca-1142": {
+   "deletion_requests": 0,
    "email": "privacy@consumercanvas.net",
    "name": "Consumer Canvas, LLC",
    "rights_url": "https://www.consumercanvas.net/privacy/",
@@ -1463,6 +1604,7 @@
    "website": "www.consumercanvas.net"
   },
   "ca-1143": {
+   "deletion_requests": 835,
    "email": "usprivacyquestions@deloitte.com",
    "name": "Deloitte Consulting LLP",
    "rights_url": "https://datasubject.deloitte.com/",
@@ -1470,6 +1612,7 @@
    "website": "www.deloitte.com; https://healthprism.ai; https://peopleprism.ai; https://giveprism.ai"
   },
   "ca-1144": {
+   "deletion_requests": 835,
    "email": "usprivacyquestions@deloitte.com",
    "name": "Deloitte Financial Advisory Services LLP",
    "rights_url": "https://datasubject.deloitte.com",
@@ -1477,6 +1620,7 @@
    "website": "www.deloitte.com"
   },
   "ca-1145": {
+   "deletion_requests": 0,
    "email": "privacy@redmob.io",
    "name": "Redmob LLC",
    "rights_url": "https://redmob.io/",
@@ -1484,6 +1628,7 @@
    "website": "www.redmob.io"
   },
   "ca-1147": {
+   "deletion_requests": 630,
    "email": "privacy@intentiq.com",
    "name": "Intent IQ LLC",
    "rights_url": "https://www.intentiq.com/opt-out/;",
@@ -1491,6 +1636,7 @@
    "website": "www.intentiq.com"
   },
   "ca-1148": {
+   "deletion_requests": 4490,
    "email": "privacy@raycdp.com",
    "name": "Ray CDP, Inc.",
    "rights_url": "www.rayinsights.com",
@@ -1498,6 +1644,7 @@
    "website": "www.rayinsights.com; www.raycdp.com"
   },
   "ca-1149": {
+   "deletion_requests": 448,
    "email": "privacy@blackbaud.com",
    "name": "Blackbaud, Inc",
    "rights_url": "https://www.blackbaud.com/;",
@@ -1505,6 +1652,7 @@
    "website": "https://www.blackbaud.com"
   },
   "ca-1150": {
+   "deletion_requests": 233662,
    "email": "dataprivacy@siteimpact.com",
    "name": "Site Impact LLC",
    "rights_url": "https://www.siteimpact.com/privacypolicy.php",
@@ -1512,6 +1660,7 @@
    "website": "www.siteimpact.com"
   },
   "ca-1151": {
+   "deletion_requests": 385112,
    "email": "accounting@speedeondata.com",
    "name": "Speedeon Data LLC",
    "rights_url": "www.speedeondata.com",
@@ -1519,6 +1668,7 @@
    "website": "https://speedeondata.com"
   },
   "ca-1152": {
+   "deletion_requests": 2611,
    "email": "privacy@spycloud.com",
    "name": "SpyCloud Inc.",
    "rights_url": "https://spycloud.com/legal/privacy-policy/;",
@@ -1526,6 +1676,7 @@
    "website": "www.spycloud.com"
   },
   "ca-1153": {
+   "deletion_requests": 309072,
    "email": "amanda@leadpost.com",
    "name": "LeadPost LLC",
    "rights_url": "https://leadpost.com/privacy-policy/",
@@ -1533,6 +1684,7 @@
    "website": "https://leadpost.com"
   },
   "ca-1154": {
+   "deletion_requests": 263,
    "email": "privacy@infutor.com",
    "name": "Lead Intelligence Inc.",
    "rights_url": "https://infutor.com/privacy-center/",
@@ -1540,6 +1692,7 @@
    "website": "https://infutor.com"
   },
   "ca-1155": {
+   "deletion_requests": 10,
    "email": "privacy@meltwater.com",
    "name": "Meltwater News US, Inc.",
    "rights_url": "meltwater.com/privacy",
@@ -1547,6 +1700,7 @@
    "website": "www.meltwater.com"
   },
   "ca-1156": {
+   "deletion_requests": 15,
    "email": "privacy@pipl.com",
    "name": "Pipl, Inc.",
    "rights_url": "https://pipl.com",
@@ -1554,6 +1708,7 @@
    "website": "https://pipl.com"
   },
   "ca-1157": {
+   "deletion_requests": 2,
    "email": "privacy@rorpartners.com",
    "name": "ROR Partners, LLC",
    "rights_url": "https://rorpartners.com/privacy-policy",
@@ -1561,6 +1716,7 @@
    "website": "rorpartners.com"
   },
   "ca-1158": {
+   "deletion_requests": 267082,
    "email": "privacy@usmarketinggrp.com",
    "name": "BH Marketing Group LLC",
    "rights_url": "https://usmarketinggrp.com/privacy-policy",
@@ -1568,6 +1724,7 @@
    "website": "https://usmarketinggrp.com"
   },
   "ca-1159": {
+   "deletion_requests": 0,
    "email": "anita@truthed.com",
    "name": "Truthed, Inc",
    "rights_url": "https://www.truthed.com/optout",
@@ -1575,6 +1732,7 @@
    "website": "https://www.truthed.com"
   },
   "ca-1160": {
+   "deletion_requests": 892395,
    "email": "privacy-team@sharelocalmedia.com",
    "name": "Share Local Media, Inc.",
    "rights_url": "https://www.sharelocalmedia.com/privacy-policy",
@@ -1582,6 +1740,7 @@
    "website": "https://www.sharelocalmedia.com"
   },
   "ca-1161": {
+   "deletion_requests": 15040,
    "email": "requests@apollointeractive.com",
    "name": "Apollo Interactive, LLC",
    "rights_url": "https://www.apollointeractive.com/privacy-policy.php",
@@ -1589,6 +1748,7 @@
    "website": "apollointeractive.com; http://mortgageratespro.com; http://online-mortgage-loans.com; http://final-expense-quotes.com; http://greatlifeinsurancegroup.com; http://lifeinsurancepro.org; http://nationalhomequotes.com; http://bestautoinsurance.com; http://blueskycoverage.com; http://nationalautoquotes.c"
   },
   "ca-1162": {
+   "deletion_requests": 10478,
    "email": "privacy@33across.com",
    "name": "33Across, Inc.",
    "rights_url": "www.33across.com",
@@ -1596,6 +1756,7 @@
    "website": "www.33across.com"
   },
   "ca-1163": {
+   "deletion_requests": 2,
    "email": "infosec@propensity.com",
    "name": "Addapptation, Inc.",
    "rights_url": "https://www.propensity.com/",
@@ -1603,6 +1764,7 @@
    "website": "https://www.propensity.com"
   },
   "ca-1164": {
+   "deletion_requests": 61800,
    "email": "ca-drop@resonate.com",
    "name": "Resonate",
    "rights_url": "https://www.resonate.com/privacy-policy/",
@@ -1610,6 +1772,7 @@
    "website": "www.resonate.com"
   },
   "ca-1165": {
+   "deletion_requests": 130,
    "email": "privacy.inquiries@lexisnexis.com",
    "name": "RELX Inc.",
    "rights_url": "https://www.lexisnexis.com/global/privacy/en/privacy-center-us.page",
@@ -1617,6 +1780,7 @@
    "website": "www.lexisnexis.com"
   },
   "ca-1166": {
+   "deletion_requests": 44,
    "email": "ca_drop_audigent@experian.com",
    "name": "Predictive Pop, Inc.",
    "rights_url": "https://audigent.com/privacy-center",
@@ -1624,6 +1788,7 @@
    "website": "https://www.audigent.com"
   },
   "ca-1167": {
+   "deletion_requests": 5,
    "email": "privacy@datadecisionsgroup.com",
    "name": "Data Decisions Group",
    "rights_url": "https://datadecisionsgroup.com/privacy-policy/",
@@ -1631,6 +1796,7 @@
    "website": "www.datadecisionsgroup.com"
   },
   "ca-1168": {
+   "deletion_requests": 27,
    "email": "placeiq.privacy@precisely.com",
    "name": "PlaceIQ, Inc.",
    "rights_url": "https://www.precisely.com/legal/placeiq-california-notice-at-collection-and-privacy-notice",
@@ -1638,6 +1804,7 @@
    "website": "www.precisely.com"
   },
   "ca-1169": {
+   "deletion_requests": 45865,
    "email": "support@livedatatechnologies.com",
    "name": "Live Data Technologies, Inc.",
    "rights_url": "https://www.livedatatechnologies.com/opt-out",
@@ -1645,6 +1812,7 @@
    "website": "livedatatechnologies.com"
   },
   "ca-1170": {
+   "deletion_requests": 5879,
    "email": "legal@whitepages.com",
    "name": "Whitepages, Inc",
    "rights_url": "https://www.whitepages.com/privacy;",
@@ -1652,6 +1820,7 @@
    "website": "https://www.whitepages.com"
   },
   "ca-1171": {
+   "deletion_requests": 3,
    "email": "groupdpo@informa.com",
    "name": "Informa Group Limited",
    "rights_url": "https://privacy.informa.com/policies/en/",
@@ -1659,6 +1828,7 @@
    "website": "https://www.informa.com"
   },
   "ca-1172": {
+   "deletion_requests": 32,
    "email": "legal@bombora.com",
    "name": "Bombora, Inc.",
    "rights_url": "https://www.bombora.com",
@@ -1666,6 +1836,7 @@
    "website": "www.Bombora.com"
   },
   "ca-1173": {
+   "deletion_requests": 8592,
    "email": "privacyoffice@winrdata.com",
    "name": "WINR Data Pty Ltd",
    "rights_url": "https://www.winrdata.com/privacy-policy-us/",
@@ -1673,6 +1844,7 @@
    "website": "https://www.winrdata.com"
   },
   "ca-1174": {
+   "deletion_requests": 207,
    "email": "privacy@hivestack.com",
    "name": "Hivestack Technologies Inc.",
    "rights_url": "www.perion.com",
@@ -1680,6 +1852,7 @@
    "website": "www.perion.com"
   },
   "ca-1175": {
+   "deletion_requests": 58416,
    "email": "askprivacy@acxiom.com",
    "name": "Acxiom LLC",
    "rights_url": "www.acxiom.com/privacy",
@@ -1687,6 +1860,7 @@
    "website": "www.acxiom.com"
   },
   "ca-1176": {
+   "deletion_requests": 17683,
    "email": "compliance@ctam.com",
    "name": "CTAM LeadShare Corp.",
    "rights_url": "https://www.smartmove.us/company/privacy;",
@@ -1694,6 +1868,7 @@
    "website": "www.smartmove.us"
   },
   "ca-1177": {
+   "deletion_requests": 6218,
    "email": "legal@dtn.com",
    "name": "DTN, LLC",
    "rights_url": "www.dtn.com",
@@ -1701,6 +1876,7 @@
    "website": "www.dtn.com"
   },
   "ca-1178": {
+   "deletion_requests": 5887,
    "email": "privacy@rocketreach.co",
    "name": "RocketReach LLC",
    "rights_url": "https://rocketreach.co/privacy",
@@ -1708,6 +1884,7 @@
    "website": "https://rocketreach.co"
   },
   "ca-1179": {
+   "deletion_requests": 2257,
    "email": "privacy@digitalvikingmedia.com",
    "name": "Digital Viking Media Inc",
    "rights_url": "https://www.digitalvikingmedia.com/privacy-policy",
@@ -1715,6 +1892,7 @@
    "website": "www.digitalvikingmedia.com"
   },
   "ca-1180": {
+   "deletion_requests": 389,
    "email": "customercare@peoplefinders.com",
    "name": "Peoplefinders, LLC",
    "rights_url": "https://www.peoplefinders.com/about/privacy;",
@@ -1722,6 +1900,7 @@
    "website": "peoplefinders.com; findaneighborhood.com; studordud.com"
   },
   "ca-1181": {
+   "deletion_requests": 92,
    "email": "privacy@i-360.com",
    "name": "i360, LLC",
    "rights_url": "https://www.i-360.com/ccpa",
@@ -1729,6 +1908,7 @@
    "website": "https://www.i-360.com"
   },
   "ca-1182": {
+   "deletion_requests": 1,
    "email": "privacy@nationalopinioninstitute.com",
    "name": "National Opinion Institute, LLC",
    "rights_url": "https://nationalopinioninstitute.com/ca-privacy",
@@ -1736,6 +1916,7 @@
    "website": "https://nationalopinioninstitute.com"
   },
   "ca-1183": {
+   "deletion_requests": 0,
    "email": "privacy@rushmorelabs.com",
    "name": "Rushmore Labs, LLC",
    "rights_url": "https://rushmorelabs.com/california-privacy-notice;",
@@ -1743,6 +1924,7 @@
    "website": "https://rushmorelabs.com; https://www.censaianalytics.com"
   },
   "ca-1184": {
+   "deletion_requests": 0,
    "email": "dylan@ripple-fx.com",
    "name": "Ripple Effect Strategies",
    "rights_url": "https://www.ripple-roi.com/privacy-policy",
@@ -1750,6 +1932,7 @@
    "website": "ripple-fx.com; ripple-roi.com"
   },
   "ca-1185": {
+   "deletion_requests": 4473,
    "email": "privacy@realsourcedata.com",
    "name": "RealSource, Inc",
    "rights_url": "https://www.realsourcedata.com/privacy-policy;",
@@ -1757,6 +1940,7 @@
    "website": "www.realsourcedata.com"
   },
   "ca-1186": {
+   "deletion_requests": 6,
    "email": "privacy@connatix.com",
    "name": "Connatix Native Exchange Inc.",
    "rights_url": "www.jwx.com;",
@@ -1764,6 +1948,7 @@
    "website": "www.jwx.com"
   },
   "ca-1187": {
+   "deletion_requests": 3526,
    "email": "privacy@rampedup.io",
    "name": "RampedUp",
    "rights_url": "https://basic.rampedup.io/app/donotsell",
@@ -1771,6 +1956,7 @@
    "website": "rampedup.io"
   },
   "ca-1188": {
+   "deletion_requests": 348,
    "email": "legal@webbula.com",
    "name": "Webbula, LLC",
    "rights_url": "https://webbula.com/privacy-center/",
@@ -1778,6 +1964,7 @@
    "website": "www.webbula.com"
   },
   "ca-1189": {
+   "deletion_requests": 65134,
    "email": "privacy@salutarydata.com",
    "name": "Salutary Data LLC.",
    "rights_url": "https://salutarydata.com",
@@ -1785,6 +1972,7 @@
    "website": "https://salutarydata.com"
   },
   "ca-1190": {
+   "deletion_requests": 1474,
    "email": "roger.abbott@slashdotmedia.com",
    "name": "Slashdot Media, LLC",
    "rights_url": "https://slashdotmedia.com/privacy-statement/",
@@ -1792,6 +1980,7 @@
    "website": "www.slashdotmedia.com; www.sourceforge.net; www.slashdot.org; www.voipreview.org; www.linuxjournal.com; www.myrateplan.com; Wirefly.com"
   },
   "ca-1191": {
+   "deletion_requests": 0,
    "email": "global@ocean.io",
    "name": "Ocean Global Inc",
    "rights_url": "https://www.ocean.io/privacy",
@@ -1799,6 +1988,7 @@
    "website": "ocean.io"
   },
   "ca-1192": {
+   "deletion_requests": 0,
    "email": "legal@similarweb.com",
    "name": "Similarweb Ltd.",
    "rights_url": "https://similarweb.com/",
@@ -1806,6 +1996,7 @@
    "website": "www.similarweb.com"
   },
   "ca-1193": {
+   "deletion_requests": 52,
    "email": "jhenson@thedatagroup.com",
    "name": "The Data Group, LLC",
    "rights_url": "https://thedatagroup.com/california-consumer-privacy-act/",
@@ -1813,6 +2004,7 @@
    "website": "thedatagroup.com"
   },
   "ca-1194": {
+   "deletion_requests": 0,
    "email": "matt@hunter.io",
    "name": "Hunter Web Services, Inc",
    "rights_url": "https://hunter.io/dashboard",
@@ -1820,6 +2012,7 @@
    "website": "hunter.io"
   },
   "ca-1195": {
+   "deletion_requests": 56,
    "email": "privacy@clickagy.com",
    "name": "Clickagy LLC",
    "rights_url": "https://www.clickagy.com/privacy-center/",
@@ -1827,6 +2020,7 @@
    "website": "Clickagy.com"
   },
   "ca-1196": {
+   "deletion_requests": 0,
    "email": "privacy@boam.com",
    "name": "Gigabite Inc",
    "rights_url": "https://boam.ai/",
@@ -1834,6 +2028,7 @@
    "website": "https://boam.ai"
   },
   "ca-1197": {
+   "deletion_requests": 23773,
    "email": "dataprotectionmail@civisanalytics.com",
    "name": "Civis Analytics, Inc.",
    "rights_url": "https://www.civisanalytics.com/legal-pages/supplemental-privacy-notice",
@@ -1841,6 +2036,7 @@
    "website": "www.civisanalytics.com"
   },
   "ca-1198": {
+   "deletion_requests": 331,
    "email": "privacy@marriott.com",
    "name": "Marriott International, Inc.",
    "rights_url": "https://www.marriott.com/about/privacy.mi",
@@ -1848,6 +2044,7 @@
    "website": "marriott.com"
   },
   "ca-1199": {
+   "deletion_requests": 5125,
    "email": "dpo@fideo.ai",
    "name": "Fideo Intelligence, Inc.",
    "rights_url": "https://app.fideo.ai/your-privacy-choices",
@@ -1855,6 +2052,7 @@
    "website": "www.fideo.ai"
   },
   "ca-1200": {
+   "deletion_requests": 12034,
    "email": "privacy@datanyze.com",
    "name": "Datanyze LLC",
    "rights_url": "https://www.datanyze.com/privacy-center",
@@ -1862,6 +2060,7 @@
    "website": "www.datanyze.com"
   },
   "ca-1201": {
+   "deletion_requests": 685,
    "email": "usprivacy@equifax.com",
    "name": "Austin Consolidated Holdings, Inc.",
    "rights_url": "https://www.equifax.com/personal/my-privacy/",
@@ -1869,6 +2068,7 @@
    "website": "https://www.equifax.com"
   },
   "ca-1202": {
+   "deletion_requests": 953753,
    "email": "privacy@fourleafdata.com",
    "name": "Fourleaf LLC",
    "rights_url": "https://www.fourleafdata.com/",
@@ -1876,6 +2076,7 @@
    "website": "www.fourleafdata.com"
   },
   "ca-1204": {
+   "deletion_requests": 3,
    "email": "privacy@cbinsights.com",
    "name": "CB Information Services, Inc.",
    "rights_url": "www.cbinsights.com/privacy-policy",
@@ -1883,6 +2084,7 @@
    "website": "www.cbinsights.com"
   },
   "ca-1205": {
+   "deletion_requests": 0,
    "email": "privacy@subgraph.tech",
    "name": "Subgraph, Inc",
    "rights_url": "https://subgraph.tech/privacy-rights",
@@ -1890,6 +2092,7 @@
    "website": "https://subgraph.tech"
   },
   "ca-1206": {
+   "deletion_requests": 411,
    "email": "compliance@propertyreach.com",
    "name": "Property Reach, L.P.",
    "rights_url": "https://www.propertyreach.com/privacy;",
@@ -1897,6 +2100,7 @@
    "website": "propertyreach.com; leadsherpa.com"
   },
   "ca-1207": {
+   "deletion_requests": 2355,
    "email": "privacy@evorra.com",
    "name": "Evorra Ltd",
    "rights_url": "https://evorra.com/privacy-data-policies/product-privacy-policy/",
@@ -1904,6 +2108,7 @@
    "website": "www.evorra.com"
   },
   "ca-1208": {
+   "deletion_requests": 212,
    "email": "privacy@blackpearl.com",
    "name": "Black Pearl Group Limited",
    "rights_url": "https://www.blackpearl.com/your-privacy-choices",
@@ -1911,6 +2116,7 @@
    "website": "https://blackpearl.com"
   },
   "ca-1209": {
+   "deletion_requests": 312,
    "email": "datagovernance@choreograph.com",
    "name": "Choreograph LLC",
    "rights_url": "https://www.choreograph.com",
@@ -1918,6 +2124,7 @@
    "website": "https://www.choreograph.com"
   },
   "ca-1210": {
+   "deletion_requests": 4063777,
    "email": "techteam@uplead.com",
    "name": "Uplead LLC",
    "rights_url": "https://www.uplead.com/opt-out/",
@@ -1925,6 +2132,7 @@
    "website": "www.uplead.com"
   },
   "ca-1211": {
+   "deletion_requests": 65891,
    "email": "lauren.pembo@l2political.com",
    "name": "Labels & Lists, Inc",
    "rights_url": "https://www.l2-data.com/wp-content/uploads/2025/08/L2-Privacy-Notice-19Aug25v3.pdf",
@@ -1932,6 +2140,7 @@
    "website": "https://www.l2-data.com"
   },
   "ca-1212": {
+   "deletion_requests": 453710,
    "email": "support@dice.com",
    "name": "Dice Career Solutions, Inc.",
    "rights_url": "https://www.dice.com/about/ccpa;",
@@ -1939,6 +2148,7 @@
    "website": "https://www.dice.com"
   },
   "ca-1213": {
+   "deletion_requests": 16153,
    "email": "privacy@cognism.com",
    "name": "Cognism",
    "rights_url": "www.cognism.com",
@@ -1946,6 +2156,7 @@
    "website": "www.cognism.com"
   },
   "ca-1214": {
+   "deletion_requests": 12,
    "email": "upscprivacyinfosec@ups.com",
    "name": "UPS Capital Corporation",
    "rights_url": "upscapital.com;",
@@ -1953,6 +2164,7 @@
    "website": "upscapital.com; insureshield.com"
   },
   "ca-1215": {
+   "deletion_requests": 0,
    "email": "privacy.inbox@lob.com",
    "name": "Lob.com, Inc.",
    "rights_url": "https://www.lob.com/privacy",
@@ -1960,6 +2172,7 @@
    "website": "lob.com"
   },
   "ca-1217": {
+   "deletion_requests": 0,
    "email": "privacy@blueprintaudiences.com",
    "name": "Blueprint Audiences",
    "rights_url": "https://blueprintaudiences.com",
@@ -1967,6 +2180,7 @@
    "website": "https://blueprintaudiences.com"
   },
   "ca-1218": {
+   "deletion_requests": 80,
    "email": "unsubscribe@mailinglists.com",
    "name": "Infinite Media Concepts, Inc.",
    "rights_url": "https://mailinglists.com/about/privacy-policy",
@@ -1974,6 +2188,7 @@
    "website": "mailinglists.com"
   },
   "ca-1219": {
+   "deletion_requests": 1245,
    "email": "privacy@minerva.io",
    "name": "Minerva BI Inc",
    "rights_url": "https://preferences.minerva.io/",
@@ -1981,6 +2196,7 @@
    "website": "www.minerva.io"
   },
   "ca-1220": {
+   "deletion_requests": 0,
    "email": "compliancedept@dmsgroup.com",
    "name": "Digital Media Solutions, LLC",
    "rights_url": "dmsunsub.io",
@@ -1988,6 +2204,7 @@
    "website": "digitalmediasolutions.com"
   },
   "ca-1221": {
+   "deletion_requests": 1,
    "email": "privacy@affinity.co",
    "name": "Project Affinity, Inc.",
    "rights_url": "https://www.affinity.co/legal/privacy-policy",
@@ -1995,6 +2212,7 @@
    "website": "affinity.co"
   },
   "ca-1222": {
+   "deletion_requests": 513,
    "email": "privacy@wiland.com",
    "name": "Wiland, Inc.",
    "rights_url": "https://wiland.com/privacy-choices/",
@@ -2002,6 +2220,7 @@
    "website": "www.wiland.com"
   },
   "ca-1223": {
+   "deletion_requests": 8,
    "email": "legal@clientcommand.com",
    "name": "Summit Resources, LLC",
    "rights_url": "https://clientcommand.com/client-command-privacy-notice/",
@@ -2009,6 +2228,7 @@
    "website": "clientcommand.com"
   },
   "ca-1224": {
+   "deletion_requests": 0,
    "email": "privacy@dspolitical.com",
    "name": "DSPolitical, LLC",
    "rights_url": "https://www.dspolitical.com/privacy-policy/",
@@ -2016,6 +2236,7 @@
    "website": "https://www.dspolitical.com"
   },
   "ca-1225": {
+   "deletion_requests": 43,
    "email": "customerservice@edvisors.com",
    "name": "Edvisors Network, Inc.",
    "rights_url": "https://www.edvisors.com/your-privacy-choices/",
@@ -2023,6 +2244,7 @@
    "website": "www.edvisors.com"
   },
   "ca-1226": {
+   "deletion_requests": 0,
    "email": "finance@reklaimyours.com",
    "name": "Reklaim Ltd.",
    "rights_url": "https://www.reklaimyours.com/privacy-policy",
@@ -2030,6 +2252,7 @@
    "website": "www.reklaimyours.com"
   },
   "ca-1227": {
+   "deletion_requests": 387,
    "email": "privacy@windfall.com",
    "name": "Windfall Data, Inc.",
    "rights_url": "https://www.windfall.com/your-privacy-choices",
@@ -2037,6 +2260,7 @@
    "website": "www.windfall.com"
   },
   "ca-1228": {
+   "deletion_requests": 276,
    "email": "privacy@datadelivers.com",
    "name": "DataDelivers, LLC",
    "rights_url": "datadelivers.com",
@@ -2044,6 +2268,7 @@
    "website": "datadelivers.com"
   },
   "ca-1229": {
+   "deletion_requests": 7730,
    "email": "compliance_privacy@leadspace.com",
    "name": "Leadspace Inc",
    "rights_url": "https://www.leadspace.com/do-not-sell-form",
@@ -2051,6 +2276,7 @@
    "website": "https://www.leadspace.com"
   },
   "ca-1230": {
+   "deletion_requests": 0,
    "email": "support@usadata.com",
    "name": "USADATA, Inc",
    "rights_url": "https://www.usadata.com/ccpa",
@@ -2058,6 +2284,7 @@
    "website": "https://www.usadata.com"
   },
   "ca-1231": {
+   "deletion_requests": 258,
    "email": "privacy@persistent.id",
    "name": "Command Precision Inc.",
    "rights_url": "https://persistent.id/privacy-policy",
@@ -2065,6 +2292,7 @@
    "website": "Persistent.id"
   },
   "ca-1232": {
+   "deletion_requests": 12,
    "email": "ccparequest@kargo.com",
    "name": "Kargo Global LLC",
    "rights_url": "https://kargo.com",
@@ -2072,6 +2300,7 @@
    "website": "https://www.kargo.com"
   },
   "ca-1233": {
+   "deletion_requests": 56150,
    "email": "privacy@mediawallah.com",
    "name": "MediaWallah Inc",
    "rights_url": "www.mediawallah.com",
@@ -2079,6 +2308,7 @@
    "website": "www.mediawallah.com"
   },
   "ca-1234": {
+   "deletion_requests": 234,
    "email": "tsg@finthrive.com",
    "name": "TSG Holdco, LLC",
    "rights_url": "www.finthrive.com",
@@ -2086,6 +2316,7 @@
    "website": "www.finthrive.com"
   },
   "ca-1235": {
+   "deletion_requests": 58307,
    "email": "dataprivacyteam@sms-inc.com",
    "name": "Specialists Marketing Services, Inc.",
    "rights_url": "https://sms-inc.com/privacy-notice/;",
@@ -2093,6 +2324,7 @@
    "website": "www.sms-inc.com"
   },
   "ca-1236": {
+   "deletion_requests": 234,
    "email": "tuhc@finthrive.com",
    "name": "FinThrive Healthcare, Inc.",
    "rights_url": "https://finthrive.com/privacy-policy-overview",
@@ -2100,6 +2332,7 @@
    "website": "www.finthrive.com"
   },
   "ca-1237": {
+   "deletion_requests": 300,
    "email": "compliance@intermedia.team",
    "name": "Intermedia Ventures, LLC",
    "rights_url": "https://staterecords.org/optout;",
@@ -2107,6 +2340,7 @@
    "website": "staterecords.org; courtrecords.us; californiacourtrecords.us"
   },
   "ca-1238": {
+   "deletion_requests": 112,
    "email": "info@exactcustomer.com",
    "name": "Exact Opco, LLC",
    "rights_url": "www.exactcustomer.com",
@@ -2114,6 +2348,7 @@
    "website": "www.exactcustomer.com"
   },
   "ca-1239": {
+   "deletion_requests": 0,
    "email": "hello@adttribution.com",
    "name": "Adttribution Inc",
    "rights_url": "https://adttribution.com/privacy-policy.php",
@@ -2121,6 +2356,7 @@
    "website": "www.adttribution.com"
   },
   "ca-1241": {
+   "deletion_requests": 61672,
    "email": "legal@peopleconnect.us",
    "name": "TruthFinder, LLC",
    "rights_url": "https://www.truthfinder.com/privacy-center/",
@@ -2128,6 +2364,7 @@
    "website": "www.truthfinder.com; www.courthousedirectory.us; www.getfullreport.com; www.unitedstatesbackgroundchecks.com; www.courtlocations.com; www.locaterecord.net; www.recordlocator.net; www.backgroundchecks.us"
   },
   "ca-1242": {
+   "deletion_requests": 32339,
    "email": "legal@intelius.com",
    "name": "Intelius, LLC",
    "rights_url": "www.intelius.com/privacy-center",
@@ -2135,6 +2372,7 @@
    "website": "www.intelius.com; www.ussearch.com; www.pro.ussearch.com; www.arrestrecordsearch.com; www.criminalrecords.com; www.peoplefinder.com; www.peoplefind.com; www.telephonenumberlookups.com; www.reversephonelookup.com; www.brbpub.com; www.callercomplaints.com; www.courtreference.com; www.easybackgroundche"
   },
   "ca-1243": {
+   "deletion_requests": 24499,
    "email": "tara.buck@peopleconnect.us",
    "name": "Instant Checkmate LLC",
    "rights_url": "www.instantcheckmate.com/privacy-center",
@@ -2142,6 +2380,7 @@
    "website": "www.instantcheckmate.com; www.cellphonedirectory.com; www.cheaterslie.com; www.freepeople-search.com"
   },
   "ca-1244": {
+   "deletion_requests": 0,
    "email": "privacy@ziffdavis.com",
    "name": "J2 Global Canada Inc.",
    "rights_url": "https://www.campaigner.com/legal/privacy-policy;",
@@ -2149,6 +2388,7 @@
    "website": "https://www.campaigner.com; https://www.smtp.com"
   },
   "ca-1245": {
+   "deletion_requests": 80683,
    "email": "support@enformion.com",
    "name": "Enformion, LLC",
    "rights_url": "https://www.enformion.com/privacy-policy/;",
@@ -2156,6 +2396,7 @@
    "website": "enformion.com; tracers.com; go.enformion.com"
   },
   "ca-1246": {
+   "deletion_requests": 7390,
    "email": "privacy@sterling.ai",
    "name": "Sterling Data Company LLC",
    "rights_url": "sterling.ai",
@@ -2163,6 +2404,7 @@
    "website": "sterling.ai"
   },
   "ca-1247": {
+   "deletion_requests": 53223,
    "email": "shawn@accurateappend.com",
    "name": "Accurate Append Inc.",
    "rights_url": "https://accurateappend.com/privacy-policy/",
@@ -2170,6 +2412,7 @@
    "website": "www.accurateappend.com"
   },
   "ca-1248": {
+   "deletion_requests": 55981,
    "email": "jknapp@inmarket.com",
    "name": "InMarket Media, LLC",
    "rights_url": "preferences.inmarket.com;",
@@ -2177,6 +2420,7 @@
    "website": "www.inmarket.com"
   },
   "ca-1249": {
+   "deletion_requests": 376,
    "email": "privacy@clay.com",
    "name": "Clay Labs, Inc.",
    "rights_url": "https://privacy.clay.com/policies",
@@ -2184,6 +2428,7 @@
    "website": "clay.com"
   },
   "ca-1250": {
+   "deletion_requests": 529,
    "email": "aregsakanyan@gmail.com",
    "name": "Globicom Inc",
    "rights_url": "https://recordsfinder.com/optout/",
@@ -2191,6 +2436,7 @@
    "website": "https://recordsfinder.com; https://peoplepublicrecords.org"
   },
   "ca-1251": {
+   "deletion_requests": 0,
    "email": "scott@huntclub.com",
    "name": "Hunt Club Inc",
    "rights_url": "https://www.huntclub.com/privacy",
@@ -2198,6 +2444,7 @@
    "website": "https://app.exploreatlas.io"
   },
   "ca-1252": {
+   "deletion_requests": 29660,
    "email": "privacy@realeflow.com",
    "name": "Realeflow LLC",
    "rights_url": "www.realeflow.com;",
@@ -2205,6 +2452,7 @@
    "website": "www.realeflow.com; www.leadflow.com"
   },
   "ca-1253": {
+   "deletion_requests": 107,
    "email": "legal@demandscience.com",
    "name": "Demand Science US, LLC",
    "rights_url": "https://demandscience.com/",
@@ -2212,6 +2460,7 @@
    "website": "demandscience.com"
   },
   "ca-1254": {
+   "deletion_requests": 10,
    "email": "security@healthcare.com",
    "name": "Healthcare Inc",
    "rights_url": "https://www.healthcare.com/privacy-policy",
@@ -2219,6 +2468,7 @@
    "website": "https://www.healthcare.com; https://www.pivothealth.com"
   },
   "ca-1255": {
+   "deletion_requests": 0,
    "email": "privacy@statsocial.com",
    "name": "StatSocial",
    "rights_url": "https://www.statsocial.com/privacy-policy",
@@ -2226,6 +2476,7 @@
    "website": "statsocial.com"
   },
   "ca-1257": {
+   "deletion_requests": 358017,
    "email": "compliance@allgoodmediagroup.com",
    "name": "Attribits",
    "rights_url": "https://www.attribits.com/privacy-policy",
@@ -2233,6 +2484,7 @@
    "website": "attribits.com"
   },
   "ca-1258": {
+   "deletion_requests": 0,
    "email": "privacyrights@swoop.com",
    "name": "Swoop.com Inc",
    "rights_url": "https://swoop.com/your-privacy-choices/",
@@ -2240,6 +2492,7 @@
    "website": "https://swoop.com"
   },
   "ca-1259": {
+   "deletion_requests": 16,
    "email": "privacy@lightcast.io",
    "name": "Lightcast, LLC",
    "rights_url": "https://privacyportal.onetrust.com/webform/0f61f895-d08d-410f-b96d-ecfd34fd42e3/8d4dfe0d-998d-4c1d-ab6d-4357670fa8e9",
@@ -2247,6 +2500,7 @@
    "website": "lightcast.io; rhetorik.com"
   },
   "ca-1260": {
+   "deletion_requests": 2583,
    "email": "privacy.officer@adstradata.com",
    "name": "Adstra LLC",
    "rights_url": "https://www.adstradata.com/privacy-policy/",
@@ -2254,6 +2508,7 @@
    "website": "www.adstradata.com"
   },
   "ca-1261": {
+   "deletion_requests": 279,
    "email": "legal@deepsync.com",
    "name": "Accudata Integrated Marketing, LLC",
    "rights_url": "https://deepsync.com/accudata/",
@@ -2261,6 +2516,7 @@
    "website": "https://www.acculeads.com; https://deepsync.com"
   },
   "ca-1262": {
+   "deletion_requests": 1609,
    "email": "cwolfe@socialgist.com",
    "name": "Effyis, Inc.",
    "rights_url": "https://www.socialgist.ai/privacy-and-terms",
@@ -2268,6 +2524,7 @@
    "website": "www.socialgist.ai"
   },
   "ca-1263": {
+   "deletion_requests": 0,
    "email": "privacy@sportsilab.com",
    "name": "Sports Innovation Lab, inc.",
    "rights_url": "https://www.sportsilab.com/privacy-choices",
@@ -2275,6 +2532,7 @@
    "website": "https://www.sportsilab.com"
   },
   "ca-1264": {
+   "deletion_requests": 0,
    "email": "info@helixcampaigns.com",
    "name": "Helix Campaigns LLC",
    "rights_url": "https://www.helixcampaigns.com/privacy",
@@ -2282,6 +2540,7 @@
    "website": "helixcampaigns.com"
   },
   "ca-1265": {
+   "deletion_requests": 0,
    "email": "admin@datalane.com",
    "name": "Task Genie, Inc.",
    "rights_url": "www.datalane.com",
@@ -2289,6 +2548,7 @@
    "website": "datalane.com"
   },
   "ca-1266": {
+   "deletion_requests": 766,
    "email": "privacyofficer@iqvia.com",
    "name": "IQVIA Digital Inc.",
    "rights_url": "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f",
@@ -2296,6 +2556,7 @@
    "website": "https://www.iqviadigital.com; https://www.iqvia.com"
   },
   "ca-1267": {
+   "deletion_requests": 3,
    "email": "consumerprivacy@buxtonco.com",
    "name": "Buxton Company, LLC",
    "rights_url": "https://www.buxtonco.com/privacy",
@@ -2303,6 +2564,7 @@
    "website": "www.buxtonco.com"
   },
   "ca-1268": {
+   "deletion_requests": 1,
    "email": "privacy@quadrant.io",
    "name": "Quadrant Global Pte. Ltd.",
    "rights_url": "https://www.quadrant.io/manage-my-data;",
@@ -2310,6 +2572,7 @@
    "website": "https://www.quadrant.io"
   },
   "ca-1269": {
+   "deletion_requests": 105609,
    "email": "lchiodo@porchgroupmedia.com",
    "name": "Datamentors LLC",
    "rights_url": "www.porchgroupmedia.com",
@@ -2317,6 +2580,7 @@
    "website": "www.porchgroupmedia.com"
   },
   "ca-1270": {
+   "deletion_requests": 0,
    "email": "privacy@circana.com",
    "name": "Circana, LLC",
    "rights_url": "https://www.circana.com/the-circana-group-global-privacy-policy-and-notice",
@@ -2324,6 +2588,7 @@
    "website": "https://www.circana.com"
   },
   "ca-1271": {
+   "deletion_requests": 0,
    "email": "privacy-inbox@semantiqhealth.com",
    "name": "SEMANTIQ INC",
    "rights_url": "https://semantiqhealth.com/privacy-policy",
@@ -2331,6 +2596,7 @@
    "website": "https://semantiqhealth.com"
   },
   "ca-1272": {
+   "deletion_requests": 11541,
    "email": "privacy@dealerx.com",
    "name": "DealerX Partners LLC",
    "rights_url": "https://dealerx.com/privacy-options/",
@@ -2338,6 +2604,7 @@
    "website": "https://www.dealerx.com"
   },
   "ca-1273": {
+   "deletion_requests": 11541,
    "email": "privacy@marketops.com",
    "name": "MarketOps LLC",
    "rights_url": "https://marketops.com/privacy-options/",
@@ -2345,6 +2612,7 @@
    "website": "https://www.marketops.com"
   },
   "ca-1274": {
+   "deletion_requests": 187,
    "email": "consumer@n-focus.com",
    "name": "NFocus Consulting, Inc.",
    "rights_url": "https://www.n-focus.com/privacy-policy/",
@@ -2352,6 +2620,7 @@
    "website": "www.n-focus.com"
   },
   "ca-1276": {
+   "deletion_requests": 19898,
    "email": "privacy@mrss.com",
    "name": "M&R Strategic Services, Inc.",
    "rights_url": "https://www.mrss.com;",
@@ -2359,6 +2628,7 @@
    "website": "www.mrss.com"
   },
   "ca-1277": {
+   "deletion_requests": 452535,
    "email": "privacy@zetaglobal.com",
    "name": "LiveIntent",
    "rights_url": "https://www.liveintent.com/privacy-policy/",
@@ -2366,6 +2636,7 @@
    "website": "www.liveintent.com"
   },
   "ca-1278": {
+   "deletion_requests": 52,
    "email": "privacy@getrev.ai",
    "name": "LeadCrunch",
    "rights_url": "getrev.ai;",
@@ -2373,6 +2644,7 @@
    "website": "getrev.ai"
   },
   "ca-1279": {
+   "deletion_requests": 0,
    "email": "privacy@markarch.com",
    "name": "Marketing Architects, Inc.",
    "rights_url": "https://www.marketingarchitects.com/privacy-policy-ProductAndService",
@@ -2380,6 +2652,7 @@
    "website": "https://www.marketingarchitects.com"
   },
   "ca-1280": {
+   "deletion_requests": 37175,
    "email": "privacy.officer@datalinedata.com",
    "name": "Dataline, Inc.",
    "rights_url": "https://datalinedata.com/privacy-portal/",
@@ -2387,6 +2660,7 @@
    "website": "www.datalinedata.com"
   },
   "ca-1281": {
+   "deletion_requests": 932924,
    "email": "jgreer@semcasting.com",
    "name": "Semcasting, Inc.",
    "rights_url": "https://privacychoice.com/",
@@ -2394,6 +2668,7 @@
    "website": "www.semcasting.com"
   },
   "ca-1283": {
+   "deletion_requests": 77676,
    "email": "ccpa@faraday.io",
    "name": "Faraday, Inc.",
    "rights_url": "https://faraday.ai/privacy-options",
@@ -2401,6 +2676,7 @@
    "website": "faraday.ai"
   },
   "ca-1284": {
+   "deletion_requests": 127,
    "email": "chrissy@jdmlistservices.com",
    "name": "JDM LIST SERVICES",
    "rights_url": "https://jdmlistservices.com/privacy-policy",
@@ -2408,6 +2684,7 @@
    "website": "www.jdmlistservices.com"
   },
   "ca-1285": {
+   "deletion_requests": 0,
    "email": "compliance@exa.ai",
    "name": "Exa Labs Inc.",
    "rights_url": "exa.ai",
@@ -2415,6 +2692,7 @@
    "website": "exa.ai"
   },
   "ca-1286": {
+   "deletion_requests": 318244,
    "email": "privacy@findem.ai",
    "name": "Findem, Inc.",
    "rights_url": "https://www.findem.ai/privacy-policy-platform;",
@@ -2422,6 +2700,7 @@
    "website": "www.findem.ai"
   },
   "ca-1287": {
+   "deletion_requests": 6879,
    "email": "privacy@oan.pl",
    "name": "Online Advertising Network sp. z o.o.",
    "rights_url": "https://oan.pl/do-not-sell-my-personal-info/",
@@ -2429,6 +2708,7 @@
    "website": "https://www.oan.pl; https://ai.oan.pl"
   },
   "ca-1288": {
+   "deletion_requests": 40,
    "email": "privacy@media.net",
    "name": "Media.net Advertising FZ, LLC",
    "rights_url": "https://www.media.net/privacy-policy/",
@@ -2436,6 +2716,7 @@
    "website": "https://www.media.net"
   },
   "ca-1289": {
+   "deletion_requests": 768,
    "email": "privacy@warmly.ai",
    "name": "Warmly, Inc.",
    "rights_url": "https://www.warmly.ai/p/privacy-policy",
@@ -2443,6 +2724,7 @@
    "website": "warmly.ai"
   },
   "ca-1290": {
+   "deletion_requests": 27278,
    "email": "dataprivacy@affinityanswers.com",
    "name": "Affinity Answers Corporation",
    "rights_url": "https://www.affinityanswers.com/your-privacy-choices/",
@@ -2450,6 +2732,7 @@
    "website": "affinityanswers.com"
   },
   "ca-1291": {
+   "deletion_requests": 0,
    "email": "privacy@irys.us",
    "name": "Irys, Inc",
    "rights_url": "https://irys.us/do-not-sell-ccpa",
@@ -2457,6 +2740,7 @@
    "website": "irys.us"
   },
   "ca-1292": {
+   "deletion_requests": 0,
    "email": "ncoa@responseamerica.net",
    "name": "Response America, Inc.",
    "rights_url": "https://responseamerica.net/privacy_dec.html",
@@ -2464,6 +2748,7 @@
    "website": "ResponseAmerica.net"
   },
   "ca-1293": {
+   "deletion_requests": 211740,
    "email": "contact@swordfish.ai",
    "name": "Swordfish AI Inc",
    "rights_url": "https://swordfish.ai/policy;",
@@ -2471,6 +2756,7 @@
    "website": "www.swordfish.ai"
   },
   "ca-1294": {
+   "deletion_requests": 917,
    "email": "contact@heartbeat.ai",
    "name": "Heartbeat.AI Inc",
    "rights_url": "https://heartbeat.ai/policy;",
@@ -2478,6 +2764,7 @@
    "website": "www.heartbeat.ai"
   },
   "ca-1295": {
+   "deletion_requests": 67,
    "email": "compliance@nexxen.com",
    "name": "Nexxen Inc",
    "rights_url": "nexxen.com",
@@ -2485,6 +2772,7 @@
    "website": "nexxen.com"
   },
   "ca-1296": {
+   "deletion_requests": 1533,
    "email": "privacy@moodys.com",
    "name": "Moody's Corporation",
    "rights_url": "https://www.moodys.com/web/en/us/legal/privacy-policy.html",
@@ -2492,6 +2780,7 @@
    "website": "www.moodys.com"
   },
   "ca-1297": {
+   "deletion_requests": 17,
    "email": "legalnotices@freewheel.com",
    "name": "FreeWheel Media Inc",
    "rights_url": "www.freewheel.com",
@@ -2499,6 +2788,7 @@
    "website": "https://www.freewheel.com"
   },
   "ca-1298": {
+   "deletion_requests": 0,
    "email": "privacy@beeswax.com",
    "name": "Beeswax",
    "rights_url": "www.beeswax.com",
@@ -2506,6 +2796,7 @@
    "website": "https://www.beeswax.com"
   },
   "ca-1299": {
+   "deletion_requests": 0,
    "email": "california-opt-out@telesign.com",
    "name": "Telesign Corporation",
    "rights_url": "www.telesign.com/privacy-requests",
@@ -2513,6 +2804,7 @@
    "website": "www.telesign.com"
   },
   "ca-1300": {
+   "deletion_requests": 2091,
    "email": "privacy@grayhairsoftware.com",
    "name": "GrayHair Software LLC",
    "rights_url": "https://grayhairsoftware.com/privacy-policy/",
@@ -2520,6 +2812,7 @@
    "website": "https://grayhairsoftware.com"
   },
   "ca-1301": {
+   "deletion_requests": 0,
    "email": "privacy@tl1mkt.com",
    "name": "THE LINEA 1 MKT SL",
    "rights_url": "Www.tl1mkt.com",
@@ -2527,6 +2820,7 @@
    "website": "https://www.tl1mkt.com"
   },
   "ca-1302": {
+   "deletion_requests": 11,
    "email": "lgold@fushiamedia.com",
    "name": "Fushia Media, LLC",
    "rights_url": "https://www.fushiamedia.com/request-delete",
@@ -2534,6 +2828,7 @@
    "website": "www.fushiamedia.com"
   },
   "ca-1304": {
+   "deletion_requests": 0,
    "email": "privacy@biointelli.net",
    "name": "Biointelli Corporation",
    "rights_url": "www.biointelli.com",
@@ -2541,6 +2836,7 @@
    "website": "www.biointelli.com"
   },
   "ca-1305": {
+   "deletion_requests": 164,
    "email": "tburnell@completemedicallists.com",
    "name": "Complete Medical Lists, Inc.",
    "rights_url": "https://www.completemedicallists.com/privacy.php;",
@@ -2548,6 +2844,7 @@
    "website": "completemedicallists.com"
   },
   "ca-1306": {
+   "deletion_requests": 0,
    "email": "privacy@nordicdataresources.com",
    "name": "Nordic Data Resources AS",
    "rights_url": "https://www.nordicdataresources.com/netprivacypolicy;",
@@ -2555,6 +2852,7 @@
    "website": "www.nordicdataresources.com"
   },
   "ca-1307": {
+   "deletion_requests": 56,
    "email": "drop@rgrmarketing.com",
    "name": "ReallyGreatRate, Inc",
    "rights_url": "https://www.rgrmarketing.com/",
@@ -2562,6 +2860,7 @@
    "website": "www.rgrmarketing.com"
   },
   "ca-1308": {
+   "deletion_requests": 14,
    "email": "info@revealmobile.com",
    "name": "Reveal Mobile, Inc.",
    "rights_url": "https://revealmobile.com/privacy/",
@@ -2569,6 +2868,7 @@
    "website": "https://www.revealmobile.com"
   },
   "ca-1309": {
+   "deletion_requests": 0,
    "email": "privacy@cashmereai.com",
    "name": "Pludo Inc",
    "rights_url": "cashmereai.com",
@@ -2576,6 +2876,7 @@
    "website": "cashmereai.com"
   },
   "ca-1310": {
+   "deletion_requests": 0,
    "email": "privacy@indexexchange.com",
    "name": "Index Exchange Inc.",
    "rights_url": "https://www.indexexchange.com/privacy/exchange-platform-privacy-policy/;",
@@ -2583,6 +2884,7 @@
    "website": "https://www.indexexchange.com"
   },
   "ca-1311": {
+   "deletion_requests": 42,
    "email": "privacy@propertyradar.com",
    "name": "PropertyRadar, Inc.",
    "rights_url": "https://www.propertyradar.com/privacy-policy;",
@@ -2590,6 +2892,7 @@
    "website": "www.propertyradar.com"
   },
   "ca-1312": {
+   "deletion_requests": 300,
    "email": "privacy@famousbirthdays.com",
    "name": "Famous Birthdays LLC",
    "rights_url": "https://www.famousbirthdays.com/privacy/",
@@ -2597,6 +2900,7 @@
    "website": "famousbirthdays.com; https://pro.famousbirthdays.com"
   },
   "ca-1313": {
+   "deletion_requests": 49024,
    "email": "privacy@audienceacuity.com",
    "name": "Audience Acuity LLC",
    "rights_url": "https://audienceacuity.com/",
@@ -2604,6 +2908,7 @@
    "website": "audienceacuity.com"
   },
   "ca-1314": {
+   "deletion_requests": 617950,
    "email": "privacy@redidata.com",
    "name": "Redi-Data Inc",
    "rights_url": "https://www.redidata.com/privacy-policy/",
@@ -2611,6 +2916,7 @@
    "website": "www.redidata.com"
   },
   "ca-1315": {
+   "deletion_requests": 105,
    "email": "privacy@eltoro.com",
    "name": "El Toro.com, LLC",
    "rights_url": "https://eltoro.com/your-privacy-choices/;",
@@ -2618,6 +2924,7 @@
    "website": "www.eltoro.com"
   },
   "ca-1316": {
+   "deletion_requests": 1057,
    "email": "privacy@transunion.com",
    "name": "Trans Union LLC",
    "rights_url": "www.transunion.com",
@@ -2625,6 +2932,7 @@
    "website": "www.transunion.com"
   },
   "ca-1317": {
+   "deletion_requests": 12,
    "email": "info@thedatatrust.com",
    "name": "DT Client Services, LLC",
    "rights_url": "https://thedatatrust.com/do-not-sell-my-personal-information/",
@@ -2632,6 +2940,7 @@
    "website": "www.thedatatrust.com"
   },
   "ca-1318": {
+   "deletion_requests": 0,
    "email": "dpo@teads.com",
    "name": "Teads Inc",
    "rights_url": "https://privacy-policy.teads.com",
@@ -2639,6 +2948,7 @@
    "website": "https://www.teads.com"
   },
   "ca-1319": {
+   "deletion_requests": 26,
    "email": "privacy@teads.com",
    "name": "Teads Holding Co",
    "rights_url": "https://www.outbrain.com/privacy/user-policy",
@@ -2646,6 +2956,7 @@
    "website": "https://www.outbrain.com"
   },
   "ca-1320": {
+   "deletion_requests": 75,
    "email": "harrison@wiza.com",
    "name": "Wiza, Inc.",
    "rights_url": "www.wiza.co",
@@ -2653,6 +2964,7 @@
    "website": "www.wiza.com"
   },
   "ca-1321": {
+   "deletion_requests": 12,
    "email": "trust-and-safety@komodohealth.com",
    "name": "Komodo Health, Inc.",
    "rights_url": "https://www.komodohealth.com/",
@@ -2660,6 +2972,7 @@
    "website": "https://www.komodohealth.com"
   },
   "ca-1322": {
+   "deletion_requests": 31905,
    "email": "privacy@beenverified.com",
    "name": "BeenVerified, LLC and its subsidiaries and affiliates",
    "rights_url": "https://www.beenverified.com/svc/optout/search/comprehensive_optouts",
@@ -2667,6 +2980,7 @@
    "website": "https://www.beenverified.com; https://www.peoplelooker.com; https://www.numberguru.com; https://www.ownerly.com; https://www.neighborwho.com; https://www.peoplesmart.com; https://www.bumper.com; https://www.freephonetracer.com; https://www.emailfinder.com; https://www.moneybot5000.com; https://www.r"
   },
   "ca-1323": {
+   "deletion_requests": 60,
    "email": "privacy@revoptimal.com",
    "name": "RevOptimal, LLC",
    "rights_url": "https://revoptimal.com/privacy/",
@@ -2674,6 +2988,7 @@
    "website": "revoptimal.com"
   },
   "ca-1324": {
+   "deletion_requests": 28464,
    "email": "snichols@firstorion.com",
    "name": "First Orion Corp",
    "rights_url": "www.firstorion.com",
@@ -2681,6 +2996,7 @@
    "website": "firstorion.com"
   },
   "ca-1325": {
+   "deletion_requests": 0,
    "email": "privacy@rbarrel.com",
    "name": "Rainbarrel USA LLC",
    "rights_url": "https://www.rbarrel.com/opt-out",
@@ -2688,6 +3004,7 @@
    "website": "knowertech.com"
   },
   "ca-1326": {
+   "deletion_requests": 55116,
    "email": "legal@wunderkind.co",
    "name": "Wunderkind Corporation",
    "rights_url": "https://www.wunderkind.co/privacy/",
@@ -2695,6 +3012,7 @@
    "website": "www.wunderkind.co"
   },
   "ca-1327": {
+   "deletion_requests": 1641,
    "email": "info@sbfe.org",
    "name": "SBFE, LLC",
    "rights_url": "https://www.sbfe.org/connect/ccpa",
@@ -2702,6 +3020,7 @@
    "website": "sbfe.org"
   },
   "ca-1328": {
+   "deletion_requests": 24,
    "email": "dataprivacy@connectedinvestors.com",
    "name": "Connected Investors, LLC",
    "rights_url": "https://connectedinvestors.com/privacy-policy;",
@@ -2709,6 +3028,7 @@
    "website": "www.connectedinvestors.com"
   },
   "ca-1329": {
+   "deletion_requests": 279,
    "email": "legal@deepsync.com",
    "name": "ASL Marketing",
    "rights_url": "https://deepsync.com",
@@ -2716,6 +3036,7 @@
    "website": "https://deepsync.com"
   },
   "ca-1330": {
+   "deletion_requests": 200,
    "email": "privacy@gm.com",
    "name": "General Motors LLC",
    "rights_url": "https://www.gm.com/consumer-privacy",
@@ -2723,6 +3044,7 @@
    "website": "www.gm.com"
   },
   "ca-1331": {
+   "deletion_requests": 4767,
    "email": "legal@narvar.com",
    "name": "Narvar, Inc",
    "rights_url": "https://corp.narvar.com/legal/privacy-policy",
@@ -2730,6 +3052,7 @@
    "website": "https://corp.narvar.com"
   },
   "ca-1332": {
+   "deletion_requests": 120,
    "email": "privacy@outwardmedia.com",
    "name": "Outward Media Inc.",
    "rights_url": "https://outwardmedia.com/privacypolicy",
@@ -2737,6 +3060,7 @@
    "website": "https://outwardmedia.com"
   },
   "ca-1333": {
+   "deletion_requests": 0,
    "email": "privacy@getelevar.com",
    "name": "Elevar, LLC",
    "rights_url": "getelevar.com",
@@ -2744,6 +3068,7 @@
    "website": "getelevar.com"
   },
   "ca-1334": {
+   "deletion_requests": 0,
    "email": "privacy@experience.com",
    "name": "BuyersRoad, Inc",
    "rights_url": "https://www.experience.com/privacy-notice",
@@ -2751,6 +3076,7 @@
    "website": "experience.com"
   },
   "ca-1335": {
+   "deletion_requests": 794,
    "email": "ca_drop_ems@experian.com",
    "name": "Experian Marketing Solutions, LLC",
    "rights_url": "https://consumerprivacy.experian.com;",
@@ -2758,6 +3084,7 @@
    "website": "https://www.experian.com"
   },
   "ca-1336": {
+   "deletion_requests": 0,
    "email": "privacy@hugelegaltech.com",
    "name": "Huge Legal Technology Company, Inc",
    "rights_url": "https://trustandwill.com/security/privacy-policy",
@@ -2765,6 +3092,7 @@
    "website": "www.trustandwill.com"
   },
   "ca-1337": {
+   "deletion_requests": 127,
    "email": "privacy@salesbot.io",
    "name": "RecruitBot",
    "rights_url": "https://recruitbot.com/ccpa/",
@@ -2772,6 +3100,7 @@
    "website": "www.recruitbot.com"
   },
   "ca-1338": {
+   "deletion_requests": 106,
    "email": "dpo_hybridtheory@azerion.com",
    "name": "Azerion US Inc.",
    "rights_url": "https://www.hybridtheory.com/privacy-notice/",
@@ -2779,6 +3108,7 @@
    "website": "https://azerion.com"
   },
   "ca-1339": {
+   "deletion_requests": 250,
    "email": "privacyinfo@path2response.com",
    "name": "Path2Response, LLC",
    "rights_url": "https://privacyportal-cdn.onetrust.com/dsarwebform/2de26f06-de6f-45a7-8e1d-7d1148a3f301/draft/7a5dc7d1-cc7e-43a8-9f24-702807deb65b.html",
@@ -2786,6 +3116,7 @@
    "website": "www.path2response.com"
   },
   "ca-1340": {
+   "deletion_requests": 794,
    "email": "ca_drop_tapad@experian.com",
    "name": "Tapad",
    "rights_url": "https://tapad.com/global-privacy-notice",
@@ -2793,6 +3124,7 @@
    "website": "www.experian.com"
   },
   "ca-1341": {
+   "deletion_requests": 0,
    "email": "privacy@datadesk.io",
    "name": "Datadesk Inc.",
    "rights_url": "https://datadesk.io/help/do-not-sell-my-personal-info",
@@ -2800,6 +3132,7 @@
    "website": "www.datadesk.io"
   },
   "ca-1342": {
+   "deletion_requests": 0,
    "email": "ian@growinglibraries.com",
    "name": "Growing Libraries, LLC",
    "rights_url": "www.growinglibraries.com",
@@ -2807,6 +3140,7 @@
    "website": "www.growinglibraries.com"
   },
   "ca-1343": {
+   "deletion_requests": 141,
    "email": "dataprotectionofficer@issgovernance.com",
    "name": "Institutional Shareholder Services Inc.",
    "rights_url": "https://www.issgovernance.com/privacy-legal/ccpa/",
@@ -2814,6 +3148,7 @@
    "website": "https://www.issgovernance.com"
   },
   "ca-1344": {
+   "deletion_requests": 198,
    "email": "privacy@catalist.us",
    "name": "Catalist LLC",
    "rights_url": "catalist.us/privacy-policy",
@@ -2821,6 +3156,7 @@
    "website": "http://catalist.us"
   },
   "ca-1346": {
+   "deletion_requests": 0,
    "email": "privacy@truepeoplesearch.com",
    "name": "Free Data Services, LLC",
    "rights_url": "https://www.truepeoplesearch.com/privacy;",
@@ -2828,6 +3164,7 @@
    "website": "truepeoplesearch.com"
   },
   "ca-1347": {
+   "deletion_requests": 631,
    "email": "privacy@familytreenow.com",
    "name": "Family Tree Now, LLC",
    "rights_url": "https://www.familytreenow.com/privacy;",
@@ -2835,6 +3172,7 @@
    "website": "familytreenow.com"
   },
   "ca-1348": {
+   "deletion_requests": 1179,
    "email": "privacy.officer@belardiwong.com",
    "name": "Belardi Ostroy, ALC, LLC",
    "rights_url": "https://belardiwong.com/",
@@ -2842,6 +3180,7 @@
    "website": "belardiwong.com"
   },
   "ca-1349": {
+   "deletion_requests": 141,
    "email": "dataprotectionofficer@iss-stoxx.com",
    "name": "Asset International, Inc.",
    "rights_url": "https://www.issgovernance.com/privacy-legal/ccpa/",
@@ -2849,6 +3188,7 @@
    "website": "https://www.issmarketintelligence.com"
   },
   "ca-1350": {
+   "deletion_requests": 321,
    "email": "privacy@pubmatic.com",
    "name": "PubMatic Inc.",
    "rights_url": "https://pubmatic.com/",
@@ -2856,6 +3196,7 @@
    "website": "https://pubmatic.com"
   },
   "ca-1351": {
+   "deletion_requests": 9355,
    "email": "privacy_support@atdata.com",
    "name": "AtData, LLC",
    "rights_url": "https://www.atdata.com",
@@ -2863,6 +3204,7 @@
    "website": "https://atdata.com"
   },
   "ca-1352": {
+   "deletion_requests": 340,
    "email": "privacy@onaudience.com",
    "name": "ONAUDIENCE LTD",
    "rights_url": "https://onaudience.com/do-not-sell-my-personal-info/",
@@ -2870,6 +3212,7 @@
    "website": "www.onaudience.com"
   },
   "ca-1353": {
+   "deletion_requests": 1057,
    "email": "privacy@transunion.com",
    "name": "TransUnion Risk and Alternative Data Solutions, Inc.",
    "rights_url": "www.transunion.com",
@@ -2877,6 +3220,7 @@
    "website": "www.transunion.com"
   },
   "ca-1354": {
+   "deletion_requests": 2310,
    "email": "privacy@taboola.com",
    "name": "Taboola, Inc.",
    "rights_url": "https://www.taboola.com/",
@@ -2884,6 +3228,7 @@
    "website": "www.taboola.com"
   },
   "ca-1355": {
+   "deletion_requests": 3,
    "email": "databroker@fusion92.com",
    "name": "Virtual Marketing LLC",
    "rights_url": "https://www.fusion92.com/privacy-policy",
@@ -2891,6 +3236,7 @@
    "website": "https://www.fusion92.com"
   },
   "ca-1356": {
+   "deletion_requests": 16,
    "email": "legal@buildertrend.com",
    "name": "Buildertrend Solutions, Inc.",
    "rights_url": "https://buildertrend.com/privacy-notice/",
@@ -2898,6 +3244,7 @@
    "website": "https://buildertrend.com; https://toolbeltdata.com"
   },
   "ca-1357": {
+   "deletion_requests": 0,
    "email": "legalteam@arccorp.com",
    "name": "Airlines Reporting Corporation",
    "rights_url": "https://www2.arccorp.com/site-privacy-policy/",
@@ -2905,6 +3252,7 @@
    "website": "arccorp.com"
   },
   "ca-1358": {
+   "deletion_requests": 188,
    "email": "privacy@dstillery.com",
    "name": "Dstillery, Inc.",
    "rights_url": "dstillery.com",
@@ -2912,6 +3260,7 @@
    "website": "dstillery.com"
   },
   "ca-1359": {
+   "deletion_requests": 0,
    "email": "privacy@adept-id.com",
    "name": "AdeptID, Inc.",
    "rights_url": "https://www.adept-id.com/opt-out-preferences/",
@@ -2919,6 +3268,7 @@
    "website": "www.adept-id.com"
   },
   "ca-1360": {
+   "deletion_requests": 16,
    "email": "privacy@clearcompany.com",
    "name": "ClearCompany, LLC",
    "rights_url": "https://www.clearcompany.com/privacy-policy/",
@@ -2926,6 +3276,7 @@
    "website": "clearcompany.com"
   },
   "ca-1361": {
+   "deletion_requests": 8,
    "email": "jmatthes@spokeo.com",
    "name": "Spokeo, Inc.",
    "rights_url": "https://www.spokeo.com/privacy-policy;",
@@ -2933,6 +3284,7 @@
    "website": "www.spokeo.com; www.freepeopledirectory.com; www.thatsthem.com; www.peoplewin.com; www.anywho.com; www.family.me"
   },
   "ca-1362": {
+   "deletion_requests": 13,
    "email": "contact@roq.ad",
    "name": "Roq.ad Inc.",
    "rights_url": "https://www.roq.ad/white-papers/#optout",
@@ -2940,6 +3292,7 @@
    "website": "www.roq.ad"
   },
   "ca-1363": {
+   "deletion_requests": 0,
    "email": "privacy@bdex.com",
    "name": "BDEX, LLC",
    "rights_url": "https://www.bdex.com/privacy-policy/",
@@ -2947,6 +3300,7 @@
    "website": "www.bdex.com"
   },
   "ca-1364": {
+   "deletion_requests": 561,
    "email": "privacy@unacast.com",
    "name": "Unacast, Inc.",
    "rights_url": "https://www.unacast.com/privacy-policy",
@@ -2954,6 +3308,7 @@
    "website": "www.unacast.com"
   },
   "ca-1365": {
+   "deletion_requests": 0,
    "email": "opt-out@datafy.com",
    "name": "Datafy, LLC",
    "rights_url": "https://www.datafy.com/opt-out",
@@ -2961,6 +3316,7 @@
    "website": "https://datafy.com"
   },
   "ca-1366": {
+   "deletion_requests": 0,
    "email": "privacy@mtalley.zendesk.com",
    "name": "Mississippi Tornado Alley, LLC",
    "rights_url": "https://www.advancedbackgroundchecks.com/privacy;",
@@ -2968,6 +3324,7 @@
    "website": "AdvancedBackgroundChecks.com; CyberBackgroundChecks.com; FastBackgroundCheck.com; FastPeopleSearch.com; PeopleSearchNow.com; Phonebooks.com; SearchPeopleFree.com; SmartBackgroundChecks.com; USA-People-Search.com; USPhoneBook.com"
   },
   "ca-1367": {
+   "deletion_requests": 295873,
    "email": "privacy@versium.com",
    "name": "Versar Data Solutions Inc",
    "rights_url": "https://versium.com/california-privacy-policy/",
@@ -2975,6 +3332,7 @@
    "website": "www.versium.com; www.datafinder.com"
   },
   "ca-1368": {
+   "deletion_requests": 210,
    "email": "privacy_requests@nextwavemarketingstrategies.com",
    "name": "NEXT WAVE MARKETING STRATEGIES, INC",
    "rights_url": "agedleadstore.com;",
@@ -2982,6 +3340,7 @@
    "website": "agedleadstore.com; nextwavemarketingstrategies.com"
   },
   "ca-1369": {
+   "deletion_requests": 21,
    "email": "privacy@kloudend.com",
    "name": "Kloudend, Inc.",
    "rights_url": "https://ipapi.co/donotsell/",
@@ -2989,6 +3348,7 @@
    "website": "ipapi.co"
   },
   "ca-1370": {
+   "deletion_requests": 171,
    "email": "statebasedprivacy@ididata.com",
    "name": "Interactive Data, LLC",
    "rights_url": "https://www.ididata.com/idis-privacy-statement/",
@@ -2996,6 +3356,7 @@
    "website": "https://www.ididata.com"
   },
   "ca-1371": {
+   "deletion_requests": 395,
    "email": "bryce@peoplefindersdaas.com",
    "name": "PeoplefindersDaaS",
    "rights_url": "www.peoplefindersdaas.com",
@@ -3003,6 +3364,7 @@
    "website": "www.peoplefindersdaas.com"
   },
   "ca-1373": {
+   "deletion_requests": 0,
    "email": "privacy@fetch.com",
    "name": "Fetch Rewards, LLC",
    "rights_url": "https://fetch.com/privacy-policy.;",
@@ -3010,6 +3372,7 @@
    "website": "https://fetch.com"
   },
   "ca-1374": {
+   "deletion_requests": 13,
    "email": "privacy@openx.com",
    "name": "OpenX Technologies, Inc.",
    "rights_url": "https://www.openx.com/privacy-center/",
@@ -3017,6 +3380,7 @@
    "website": "https://www.openx.com"
   },
   "ca-1375": {
+   "deletion_requests": 54,
    "email": "privacy@blis.com",
    "name": "Blis Global Ltd",
    "rights_url": "https://www.blis.com",
@@ -3024,6 +3388,7 @@
    "website": "https://www.blis.com"
   },
   "ca-1376": {
+   "deletion_requests": 255,
    "email": "privacy@comscore.com",
    "name": "Comscore, Inc",
    "rights_url": "https://www.comscore.com/About/Privacy-Policy",
@@ -3031,6 +3396,7 @@
    "website": "www.comscore.com"
   },
   "ca-1377": {
+   "deletion_requests": 7606,
    "email": "privacy@erepublic.com",
    "name": "e.Republic, LLC",
    "rights_url": "https://erepublic.my.salesforce-sites.com/PrivacyRequest/",
@@ -3038,6 +3404,7 @@
    "website": "erepublic.com; govtech.com; governing.com; marketing.governmentnavigator.com; insider.govtech.com"
   },
   "ca-1378": {
+   "deletion_requests": 749588,
    "email": "ap@lionsharemarketing.com",
    "name": "LionShare Marketing, Inc",
    "rights_url": "www.lionsharemarketing.com",
@@ -3045,6 +3412,7 @@
    "website": "www.lionsharemarketing.com"
   },
   "ca-1379": {
+   "deletion_requests": 685,
    "email": "usprivacy@equifax.com",
    "name": "IXI Corporation",
    "rights_url": "https://www.equifax.com/personal/my-privacy/",
@@ -3052,6 +3420,7 @@
    "website": "equifax.com"
   },
   "ca-1380": {
+   "deletion_requests": 685,
    "email": "usprivacy@equifax.com",
    "name": "Knowledge Works, Inc.",
    "rights_url": "https://www.equifax.com/personal/my-privacy/",
@@ -3059,6 +3428,7 @@
    "website": "sbinsights.paynetonline.com"
   },
   "ca-1381": {
+   "deletion_requests": 685,
    "email": "usprivacy@equifax.com",
    "name": "Equifax Workforce Solutions LLC",
    "rights_url": "https://www.equifax.com/personal/my-privacy/",
@@ -3066,6 +3436,7 @@
    "website": "www.theworknumber.com"
   },
   "ca-1382": {
+   "deletion_requests": 194,
    "email": "privacy@venntel.com",
    "name": "Venntel, Inc.",
    "rights_url": "https://www.venntel.com/privacy-policy",
@@ -3073,6 +3444,7 @@
    "website": "www.venntel.com"
   },
   "ca-1383": {
+   "deletion_requests": 0,
    "email": "privacy@activimpact.ai",
    "name": "ActivImpact, LLC",
    "rights_url": "https://activimpact.ai/privacy-policy",
@@ -3080,6 +3452,7 @@
    "website": "activimpact.ai"
   },
   "ca-1384": {
+   "deletion_requests": 0,
    "email": "databroker@inmar.com",
    "name": "Inmar-OIQ, LLC",
    "rights_url": "https://www.inmar.com/about/privacy-policy/owneriq",
@@ -3087,6 +3460,7 @@
    "website": "www.inmar.com"
   },
   "ca-1385": {
+   "deletion_requests": 2569965,
    "email": "cyrus@peoplewhiz.com",
    "name": "Peoplewhiz, Inc",
    "rights_url": "https://www.peoplewhiz.com",
@@ -3094,6 +3468,7 @@
    "website": "https://www.peoplewhiz.com"
   },
   "ca-1386": {
+   "deletion_requests": 40091,
    "email": "legal@postie.com",
    "name": "Postie, Inc",
    "rights_url": "https://postie.com/your-privacy-choices/",
@@ -3101,6 +3476,7 @@
    "website": "https://postie.com"
   },
   "ca-1387": {
+   "deletion_requests": 37196,
    "email": "membersupport@mylife.com",
    "name": "Insightbridge LLC",
    "rights_url": "https://www.mylife.com",
@@ -3108,6 +3484,7 @@
    "website": "https://www.mylife.com"
   },
   "ca-1388": {
+   "deletion_requests": 34,
    "email": "remove@ileads.com",
    "name": "iLeads.com, LLC",
    "rights_url": "https://ileads.com/submitrequest/;",
@@ -3115,6 +3492,7 @@
    "website": "www.iLeads.com"
   },
   "ca-1389": {
+   "deletion_requests": 0,
    "email": "privacy@plungedigital.com",
    "name": "Plunge, LLC",
    "rights_url": "www.plungedigital.com",
@@ -3122,6 +3500,7 @@
    "website": "www.plungedigital.com"
   },
   "ca-1390": {
+   "deletion_requests": 5128,
    "email": "privacy@fullcontact.com",
    "name": "J2 Martech Corp",
    "rights_url": "https://platform.fullcontact.com/your-privacy-choices;",
@@ -3129,6 +3508,7 @@
    "website": "https://www.fullcontact.com"
   },
   "ca-1391": {
+   "deletion_requests": 139,
    "email": "onlineops@awl.com",
    "name": "AWL Holdings, LLC",
    "rights_url": "https://privacyportal-eu.onetrust.com/webform/031dc37f-2093-4055-9d04-22f83329fe9f/a4fb8ed6-8389-4a17-a3be-ca808c6b300e",
@@ -3136,6 +3516,7 @@
    "website": "allwebleads.com; insurancequotes.com; Usinsuranceonline.com; affordable-home-insurance.org; discount-car-insurance-rates.com; general-liability-insurance-rates.com; affordable-health-insurance-plans.org; affordable-life-insurance-rates.org"
   },
   "ca-1392": {
+   "deletion_requests": 0,
    "email": "privacy@trestleiq.com",
    "name": "Trestle Solutions, Inc.",
    "rights_url": "https://trestleiq.com/privacy-policy/",
@@ -3143,6 +3524,7 @@
    "website": "trestleiq.com"
   },
   "ca-1393": {
+   "deletion_requests": 0,
    "email": "info@spydialer.com",
    "name": "Spy Labs AdCo, LLC",
    "rights_url": "https://spydialer.com/privacy.aspx",
@@ -3150,6 +3532,7 @@
    "website": "spydialer.com"
   },
   "ca-1394": {
+   "deletion_requests": 16675,
    "email": "privacy@datasys.com",
    "name": "Datasys Group, Inc.",
    "rights_url": "https://datasys.com/privacy-policy",
@@ -3157,6 +3540,7 @@
    "website": "datasys.com"
   },
   "ca-1395": {
+   "deletion_requests": 4814,
    "email": "support@weinform.org",
    "name": "We Inform LLC",
    "rights_url": "www.weinform.org;",
@@ -3164,6 +3548,7 @@
    "website": "www.weinform.org; www.truthrecord.org"
   },
   "ca-1396": {
+   "deletion_requests": 7178,
    "email": "support@peoplesearcher.com",
    "name": "The People Searchers LLC",
    "rights_url": "http://peopesearcher.cm;",
@@ -3171,6 +3556,7 @@
    "website": "http://www.peoplesearcher.com; http://www.secretinfo.org"
   },
   "ca-1397": {
+   "deletion_requests": 3516,
    "email": "support@privatereports.com",
    "name": "Infomatics LLC",
    "rights_url": "privatereports.com;",
@@ -3178,6 +3564,7 @@
    "website": "privatereports.com; mugshotlook.com; publicsearcher.com"
   },
   "ca-1398": {
+   "deletion_requests": 5068,
    "email": "support@checksecrets.com",
    "name": "Truth Now LLC",
    "rights_url": "checksecrets.com;",
@@ -3185,6 +3572,7 @@
    "website": "checksecrets.com; peoplesearchUSA.org; inmatesearcher.com; sealedrecords.net"
   },
   "ca-1399": {
+   "deletion_requests": 7178,
    "email": "support@privaterecords.net",
    "name": "Private Records LLC",
    "rights_url": "https://www.privaterecords.net;",
@@ -3192,6 +3580,7 @@
    "website": "https://www.privaterecords.net; peoplesearch123.com; backgroundcheckers.net; personsearchers.com"
   },
   "ca-1400": {
+   "deletion_requests": 22,
    "email": "privacy@exlservice.com",
    "name": "ExlService.com, LLC",
    "rights_url": "www.exlservice.com/privacy-policy",
@@ -3199,6 +3588,7 @@
    "website": "exlservice.com"
   },
   "ca-1401": {
+   "deletion_requests": 2012,
    "email": "privacy@truedata.co",
    "name": "TrueData Solutions, Inc.",
    "rights_url": "https://www.truedata.co/wp-content/uploads/2026/01/TD-Privacy-Policy-effective-16-Jan-2026.pdf",
@@ -3206,6 +3596,7 @@
    "website": "https://www.truedata.co"
   },
   "ca-1402": {
+   "deletion_requests": 0,
    "email": "privacy@placeexchange.com",
    "name": "Place Exchange, Inc.",
    "rights_url": "https://www.placeexchange.com/privacy",
@@ -3213,6 +3604,7 @@
    "website": "https://www.placeexchange.com"
   },
   "ca-1403": {
+   "deletion_requests": 0,
    "email": "phil@dresdendirect.com",
    "name": "Dresden Direct inc.",
    "rights_url": "http://dresdendirect.com",
@@ -3220,6 +3612,7 @@
    "website": "http://dresdendirect.com"
   },
   "ca-1405": {
+   "deletion_requests": 380900,
    "email": "privacy@bigdbm.com",
    "name": "BIGDBM",
    "rights_url": "https://optout.bigdbm.com/;",
@@ -3227,6 +3620,7 @@
    "website": "https://bigdbm.com; https://optout.bigdbm.com"
   },
   "ca-1406": {
+   "deletion_requests": 818,
    "email": "privacy@visualvisitor.com",
    "name": "Visual Visitor L.L.C.",
    "rights_url": "https://www.visualvisitor.com/legal-agreements/",
@@ -3234,6 +3628,7 @@
    "website": "visualvisitor.com"
   },
   "ca-1407": {
+   "deletion_requests": 2,
    "email": "michael.belsky@idmap.ai",
    "name": "IDMAP Inc",
    "rights_url": "https://idmap.ai/privacy-policy.html",
@@ -3241,6 +3636,7 @@
    "website": "idmap.ai"
   },
   "ca-1408": {
+   "deletion_requests": 1057,
    "email": "privacy@transunion.com",
    "name": "TransUnion Digital LLC",
    "rights_url": "www.transunion.com",
@@ -3248,6 +3644,7 @@
    "website": "www.transunion.com"
   },
   "ca-1409": {
+   "deletion_requests": 1057,
    "email": "privacy@transunion.com",
    "name": "TransUnion Interactive, Inc.",
    "rights_url": "www.transunion.com",
@@ -3255,6 +3652,7 @@
    "website": "www.transunion.com"
   },
   "ca-1410": {
+   "deletion_requests": 0,
    "email": "info@commercesignals.com",
    "name": "Commerce Signals, Inc.",
    "rights_url": "www.commercesignals.com",
@@ -3262,6 +3660,7 @@
    "website": "www.commercesignals.com"
   },
   "ca-1411": {
+   "deletion_requests": 0,
    "email": "privacy@transunion.com",
    "name": "iovation Inc.",
    "rights_url": "www.transunion.com",
@@ -3269,6 +3668,7 @@
    "website": "www.transunion.com"
   },
   "ca-1412": {
+   "deletion_requests": 0,
    "email": "privacy@transunion.com",
    "name": "Drivers History Information Sales, LLC",
    "rights_url": "www.transunion.com",
@@ -3276,6 +3676,7 @@
    "website": "www.transunion.com"
   },
   "ca-1413": {
+   "deletion_requests": 0,
    "email": "privacy@transunion.com",
    "name": "Datalink Services, Inc",
    "rights_url": "www.transunion.com",
@@ -3283,6 +3684,7 @@
    "website": "www.transunion.com"
   },
   "ca-1414": {
+   "deletion_requests": 2352,
    "email": "operations@postpilot.com",
    "name": "PostPilot, Inc.",
    "rights_url": "https://www.postpilot.com/privacy-policy",
@@ -3290,6 +3692,7 @@
    "website": "www.postpilot.com"
   },
   "ca-1415": {
+   "deletion_requests": 19,
    "email": "v.budkevych@snov.io",
    "name": "Snovio Inc",
    "rights_url": "https://snov.io/do-not-sell-my-personal-information;",
@@ -3297,6 +3700,7 @@
    "website": "snov.io"
   },
   "ca-1416": {
+   "deletion_requests": 0,
    "email": "dpo@criteo.com",
    "name": "Criteo Corp.",
    "rights_url": "https://www.criteo.com/privacy/",
@@ -3304,6 +3708,7 @@
    "website": "https://www.criteo.com"
   },
   "ca-1417": {
+   "deletion_requests": 0,
    "email": "preqin.dp@blackrock.com",
    "name": "Preqin Ltd",
    "rights_url": "www.preqin.com",
@@ -3311,6 +3716,7 @@
    "website": "www.preqin.com"
   },
   "ca-1418": {
+   "deletion_requests": 693,
    "email": "mmp-privacy@t-mobile.com",
    "name": "T-Mobile USA, Inc.",
    "rights_url": "https://www.t-mobile.com/advertising-solutions",
@@ -3318,6 +3724,7 @@
    "website": "https://www.t-mobile.com"
   },
   "ca-1419": {
+   "deletion_requests": 0,
    "email": "privacy@disconetwork.com",
    "name": "Disco Technology Inc",
    "rights_url": "disconetwork.com",
@@ -3325,6 +3732,7 @@
    "website": "www.disconetwork.com"
   },
   "ca-1420": {
+   "deletion_requests": 77,
    "email": "legal@popacta.com",
    "name": "Pop Acta Media, LLC",
    "rights_url": "https://popacta.com/privacy-policy/",
@@ -3332,6 +3740,7 @@
    "website": "www.popacta.com"
   },
   "ca-1421": {
+   "deletion_requests": 73,
    "email": "justin@idatabasesolutions.com",
    "name": "Innovative Database Solutions, Inc.",
    "rights_url": "https://idatabasesolutions.com/personal-information-request-all-other-states/;",
@@ -3339,6 +3748,7 @@
    "website": "www.idatabasesolutions.com"
   },
   "ca-1422": {
+   "deletion_requests": 933375,
    "email": "privacy@cybba.com",
    "name": "Cybba Inc.",
    "rights_url": "https://cybba.com",
@@ -3346,6 +3756,7 @@
    "website": "https://cybba.com"
   },
   "ca-1423": {
+   "deletion_requests": 100,
    "email": "hannah@reveliolabs.com",
    "name": "Revelio Labs, Inc.",
    "rights_url": "https://www.reveliolabs.com/privacy/",
@@ -3353,6 +3764,7 @@
    "website": "www.reveliolabs.com"
   },
   "ca-1424": {
+   "deletion_requests": 685,
    "email": "usprivacy@equifax.com",
    "name": "Equifax Information Services LLC",
    "rights_url": "https://www.equifax.com/personal/my-privacy/",
@@ -3360,6 +3772,7 @@
    "website": "https://www.equifax.com"
   },
   "ca-1425": {
+   "deletion_requests": 41,
    "email": "privacy@rbarrel.com",
    "name": "Cross Pixel Media, Inc.",
    "rights_url": "https://privacy.crsspxl.com/;",
@@ -3367,6 +3780,7 @@
    "website": "crosspixel.net"
   },
   "ca-1426": {
+   "deletion_requests": 21,
    "email": "privacy@wealthfeed.com",
    "name": "WealthFeed, Inc.",
    "rights_url": "www.wealthfeed.com",
@@ -3374,6 +3788,7 @@
    "website": "www.wealthfeed.com"
   },
   "ca-1427": {
+   "deletion_requests": 12769,
    "email": "consumer.documents@lexisnexisrisk.com",
    "name": "LexisNexis Risk Solutions FL Inc.",
    "rights_url": "https://risk.lexisnexis.com/state-privacy-act-notice;",
@@ -3381,6 +3796,7 @@
    "website": "https://risk.lexisnexis.com"
   },
   "ca-1428": {
+   "deletion_requests": 0,
    "email": "jdpowerprivacy@jdpa.com",
    "name": "Autodata Solutions, Inc.",
    "rights_url": "https://www.jdpower.com/privacy/california",
@@ -3388,6 +3804,7 @@
    "website": "https://www.jdpower.com"
   },
   "ca-1429": {
+   "deletion_requests": 6554,
    "email": "privacy@decide.co",
    "name": "Decide Technologies Inc.",
    "rights_url": "https://decide.co/privacy",
@@ -3395,6 +3812,7 @@
    "website": "https://decide.co"
   },
   "ca-1430": {
+   "deletion_requests": 0,
    "email": "privacy@babelstreet.com",
    "name": "Babel Street, Inc.",
    "rights_url": "https://www.babelstreet.com/privacy",
@@ -3402,6 +3820,7 @@
    "website": "https://www.babelstreet.com"
   },
   "ca-1431": {
+   "deletion_requests": 82,
    "email": "privacy@infillion.com",
    "name": "PaeDae, Inc.",
    "rights_url": "https://infillion.com/privacy-policy/",
@@ -3409,6 +3828,7 @@
    "website": "www.infillion.com"
   },
   "ca-1432": {
+   "deletion_requests": 239,
    "email": "privacy@videoamp.com",
    "name": "VideoAmp, Inc.",
    "rights_url": "www.videoamp.com",
@@ -3416,6 +3836,7 @@
    "website": "www.videoamp.com"
   },
   "ca-1433": {
+   "deletion_requests": 20,
    "email": "melodyrongstad@bbdirect.com",
    "name": "BB Direct Inc",
    "rights_url": "https://www.bbdirect.com/about/privacy-compliance.html",
@@ -3423,6 +3844,7 @@
    "website": "https://www.bbdirect.com"
   },
   "ca-1434": {
+   "deletion_requests": 0,
    "email": "privacy@alikeaudience.com",
    "name": "AlikeAudience Inc",
    "rights_url": "https://www.alikeaudience.com/",
@@ -3430,6 +3852,7 @@
    "website": "alikeaudience.com"
   },
   "ca-1436": {
+   "deletion_requests": 155,
    "email": "optout@loopme.com",
    "name": "LoopMe Ltd",
    "rights_url": "loopme.com",
@@ -3437,6 +3860,7 @@
    "website": "loopme.com"
   },
   "ca-1438": {
+   "deletion_requests": 12,
    "email": "dataprotection@sharethrough.com",
    "name": "Sharethrough",
    "rights_url": "https://www.sharethrough.com/",
@@ -3444,6 +3868,7 @@
    "website": "https://www.sharethrough.com"
   },
   "ca-1439": {
+   "deletion_requests": 6141,
    "email": "consumerprivacy@qualfon.com",
    "name": "Qualfon",
    "rights_url": "https://www.qualfon.com/privacy-policy/consumer-privacy-choices/",
@@ -3451,6 +3876,7 @@
    "website": "www.qualfon.com"
   },
   "ca-1440": {
+   "deletion_requests": 27,
    "email": "security@vector.co",
    "name": "GetVector, Inc.",
    "rights_url": "https://www.vector.co/opt-out",
@@ -3458,6 +3884,7 @@
    "website": "vector.co"
   },
   "ca-1441": {
+   "deletion_requests": 0,
    "email": "privacy@fusable.com",
    "name": "Randall-Reilly, LLC",
    "rights_url": "https://fusable.com/legal/website-terms-and-privacy-notice/",
@@ -3465,6 +3892,7 @@
    "website": "fusable.com"
   },
   "ca-1442": {
+   "deletion_requests": 137625,
    "email": "privacy@zetaglobal.com",
    "name": "Zeta Global",
    "rights_url": "www.zetaglobal.com",
@@ -3472,6 +3900,7 @@
    "website": "www.zetaglobal.com"
   },
   "ca-1443": {
+   "deletion_requests": 363368,
    "email": "james.dunay@visitiq.io",
    "name": "VisitIQ LLC",
    "rights_url": "https://visitiq.io/opt-out/",
@@ -3479,6 +3908,7 @@
    "website": "visitiq.io"
   },
   "ca-1444": {
+   "deletion_requests": 44784,
    "email": "nikki@giantpartners.com",
    "name": "Giant Partners, Inc.",
    "rights_url": "www.giantpartners.com;",
@@ -3486,6 +3916,7 @@
    "website": "www.giantpartners.com; www.listgiant.com"
   },
   "ca-1445": {
+   "deletion_requests": 160,
    "email": "ewoolf@completemailinglists.com",
    "name": "Complete Mailing Lists LLC",
    "rights_url": "https://completemailinglists.com/do-not-sell-my-information",
@@ -3493,6 +3924,7 @@
    "website": "www.completemailinglists.com"
   },
   "ca-1448": {
+   "deletion_requests": 0,
    "email": "privacy@audiencemix.net",
    "name": "Audience Mix LLC",
    "rights_url": "https://www.audiencemix.net/do-no-sell-or-share-my-personal-informat",
@@ -3500,6 +3932,7 @@
    "website": "audiencemix.net"
   },
   "ca-1450": {
+   "deletion_requests": 24389,
    "email": "accounting@milestonemarketingsolutions.com",
    "name": "Milestone Marketing Solutions",
    "rights_url": "https://www.milestonemarketingsolutions.com/privacy-policy",
@@ -3507,6 +3940,7 @@
    "website": "www.milestonemarketingsolutions.com"
   },
   "ca-1452": {
+   "deletion_requests": 2,
    "email": "dealersocketprivacy@solera.com",
    "name": "DealerSocket, LLC (US)",
    "rights_url": "https://dealersocket.com/privacy-policy/",
@@ -3514,6 +3948,7 @@
    "website": "www.dealersocket.com"
   },
   "ca-1453": {
+   "deletion_requests": 297,
    "email": "privacy@affinitysolutions.com",
    "name": "Affinity Solutions Inc.",
    "rights_url": "https://affinitysolutions-privacy.my.onetrust.com/webform/a564cfa1-53bf-4c10-bf95-cd907432d7e8/7e4e6bf3-6562-454e-8c73-6a7bd1f4b336",
@@ -3521,6 +3956,7 @@
    "website": "https://www.affinity.solutions"
   },
   "ca-1454": {
+   "deletion_requests": 0,
    "email": "privacy@penlink.com",
    "name": "Pen-Link, Ltd.",
    "rights_url": "https://www.penlink.com/privacy-policy/",
@@ -3528,6 +3964,7 @@
    "website": "www.penlink.com"
   },
   "ca-1455": {
+   "deletion_requests": 94071,
    "email": "hello@numlookup.com",
    "name": "NumLookup LLC.",
    "rights_url": "https://www.numlookup.com/privacy-policy",
@@ -3535,6 +3972,7 @@
    "website": "https://www.numlookup.com"
   },
   "ca-1456": {
+   "deletion_requests": 986,
    "email": "richard@evs7.com",
    "name": "Electronic Voice Services, Inc.",
    "rights_url": "https://www.telephonelists.biz/privacy-notice-for-residents-of-california;",
@@ -3542,6 +3980,7 @@
    "website": "https://www.telephonelists.biz"
   },
   "ca-1457": {
+   "deletion_requests": 56,
    "email": "privacy@cadent.tv",
    "name": "Cadent LLC",
    "rights_url": "www.cadent.tv",
@@ -3549,6 +3988,7 @@
    "website": "www.cadent.tv"
   },
   "ca-1458": {
+   "deletion_requests": 152,
    "email": "ben@vendelux.com",
    "name": "Vendelux, Inc.",
    "rights_url": "https://vendelux.com/privacy-center/",
@@ -3556,6 +3996,7 @@
    "website": "www.vendelux.com"
   },
   "ca-1459": {
+   "deletion_requests": 321,
    "email": "legal@roundsky.com",
    "name": "Round Sky, Inc.",
    "rights_url": "https://www.roundsky.com/supplemental-privacy-notice/",
@@ -3563,6 +4004,7 @@
    "website": "www.roundsky.com"
   },
   "ca-1460": {
+   "deletion_requests": 0,
    "email": "ops@equimine.com",
    "name": "EquiMine Inc.",
    "rights_url": "www.batchleads.io",
@@ -3570,6 +4012,7 @@
    "website": "www.batchleads.io"
   },
   "ca-1461": {
+   "deletion_requests": 62584,
    "email": "operations@ignitevisibility.com",
    "name": "33 Mile Radius LLC",
    "rights_url": "www.33mileradius.com",
@@ -3577,6 +4020,7 @@
    "website": "www.33mileradius.com"
   },
   "ca-1462": {
+   "deletion_requests": 228,
    "email": "jon@jmr-media.com",
    "name": "JMR Media Consulting, Inc.",
    "rights_url": "https://jmr-media.com/privacy-notice",
@@ -3584,6 +4028,7 @@
    "website": "https://www.jmr-media.com"
   },
   "ca-1464": {
+   "deletion_requests": 0,
    "email": "privacy@id5.io",
    "name": "ID5 Technology Ltd",
    "rights_url": "https://id5.io",
@@ -3591,6 +4036,7 @@
    "website": "https://id5.io"
   },
   "ca-1465": {
+   "deletion_requests": 56,
    "email": "dj.merino@supplier.io",
    "name": "Qurium Solutions, Inc.",
    "rights_url": "https://supplier.io/privacy-policy",
@@ -3598,6 +4044,7 @@
    "website": "www.supplier.io"
   },
   "ca-1466": {
+   "deletion_requests": 0,
    "email": "info@relpro.com",
    "name": "RelPro, Inc.",
    "rights_url": "https://relpro.com/privacy-policy",
@@ -3605,6 +4052,7 @@
    "website": "https://www.relpro.com"
   },
   "ca-1467": {
+   "deletion_requests": 0,
    "email": "privacy@sourcepathdigital.com",
    "name": "Source Path Digital",
    "rights_url": "sourcepathdigital.com",
@@ -3612,6 +4060,7 @@
    "website": "sourcepathdigital.com"
   },
   "ca-1468": {
+   "deletion_requests": 1340,
    "email": "privacy@complementics.com",
    "name": "eContext.ai LLC",
    "rights_url": "https://www.complementics.com/optout-donotsell",
@@ -3619,6 +4068,7 @@
    "website": "https://complementics.com"
   },
   "ca-1469": {
+   "deletion_requests": 455,
    "email": "operations@growbots.com",
    "name": "Bushwick Growbots LLC",
    "rights_url": "growbots.com",
@@ -3626,6 +4076,7 @@
    "website": "growbots.com"
   },
   "ca-1470": {
+   "deletion_requests": 0,
    "email": "sourcing@tauxbe.com",
    "name": "Tauxbe Data Inc.",
    "rights_url": "https://www.tauxbe.com/privacy-policy",
@@ -3633,6 +4084,7 @@
    "website": "www.tauxbe.com; www.natcrim.com"
   },
   "ca-1471": {
+   "deletion_requests": 48963,
    "email": "privacy@inboundinsight.com",
    "name": "Inbound Insight, LLC",
    "rights_url": "https://inboundinsight.com/ccpa;",
@@ -3640,6 +4092,7 @@
    "website": "inboundinsight.com"
   },
   "ca-1472": {
+   "deletion_requests": 373,
    "email": "privacy@internetbrands.com",
    "name": "MH Sub I, LLC",
    "rights_url": "www.internetbrands.com",
@@ -3647,6 +4100,7 @@
    "website": "www.internetbrands.com"
   },
   "ca-1473": {
+   "deletion_requests": 378,
    "email": "dataprivacy@pulsepoint.com",
    "name": "PulsePoint, Inc.",
    "rights_url": "https://www.pulsepoint.com/legal/platform-privacy-policy",
@@ -3654,6 +4108,7 @@
    "website": "www.pulsepoint.com"
   },
   "ca-1474": {
+   "deletion_requests": 0,
    "email": "legal@intentsify.io",
    "name": "Intentsify, LLC",
    "rights_url": "https://intentsify.io/privacy-policy/consumer-data-privacy-policy/;",
@@ -3661,6 +4116,7 @@
    "website": "https://www.intentsify.io"
   },
   "ca-1475": {
+   "deletion_requests": 123378,
    "email": "contact@join5x5.com",
    "name": "5x5 US, LLC",
    "rights_url": "https://privacy.5x5data.com/5x5/opt-out;",
@@ -3668,6 +4124,7 @@
    "website": "https://5x5data.com"
   },
   "ca-1476": {
+   "deletion_requests": 152,
    "email": "tom@lead411.io",
    "name": "Lead411 Corporation",
    "rights_url": "https://www.lead411.com/your-privacy-choices/",
@@ -3675,6 +4132,7 @@
    "website": "lead411.com; growjo.com; quickenrich.io"
   },
   "ca-1477": {
+   "deletion_requests": 0,
    "email": "datarequest@exactmatch.io",
    "name": "Exact Match Marketing Inc",
    "rights_url": "https://exactmatchmarketing.com/privacy-policy",
@@ -3682,6 +4140,7 @@
    "website": "exactmatchmarketing.com; app.exactmatchmarketing.com; exactmatch.io"
   },
   "ca-1478": {
+   "deletion_requests": 891,
    "email": "info@blueaction.io",
    "name": "Blue Action Inc.",
    "rights_url": "https://blueaction.io/do-not-sell/",
@@ -3689,6 +4148,7 @@
    "website": "blueaction.io"
   },
   "ca-1480": {
+   "deletion_requests": 0,
    "email": "dataprivacy@pmg.com",
    "name": "PMG Worldwide, LLC",
    "rights_url": "https://www.pmg.com",
@@ -3696,6 +4156,7 @@
    "website": "https://www.pmg.com"
   },
   "ca-1481": {
+   "deletion_requests": 0,
    "email": "dataprivacy@koddi.com",
    "name": "Koddi, Inc",
    "rights_url": "https://koddi.com",
@@ -3703,6 +4164,7 @@
    "website": "http://www.koddi.com"
   },
   "ca-1482": {
+   "deletion_requests": 10400,
    "email": "m.curtis@sdintelligence.com",
    "name": "Strategic Data Intelligence, LLC",
    "rights_url": "www.strategicdataintelligence.com",
@@ -3710,6 +4172,7 @@
    "website": "strategicdataintelligence.com"
   },
   "ca-1483": {
+   "deletion_requests": 15,
    "email": "privacy@leidos.com",
    "name": "Leidos Digital Solutions, Inc.",
    "rights_url": "www.leidosiq.com",
@@ -3717,6 +4180,7 @@
    "website": "www.leidosiq.com"
   },
   "ca-1484": {
+   "deletion_requests": 254,
    "email": "jeff@richmediallc.com",
    "name": "Rich Media LLC",
    "rights_url": "https://richmediallc.com/privacy-policy/;",
@@ -3724,6 +4188,7 @@
    "website": "www.richmediallc.com"
   },
   "ca-1486": {
+   "deletion_requests": 3,
    "email": "privacy@evertrue.com",
    "name": "EverView HoldCo, Inc",
    "rights_url": "https://www.evertrue.com/privacy-policy/;",
@@ -3731,6 +4196,7 @@
    "website": "www.evertrue.com"
   },
   "ca-1487": {
+   "deletion_requests": 3,
    "email": "privacy@proxima.ai",
    "name": "Innovation Brands Corp",
    "rights_url": "www.proxima.ai",
@@ -3738,6 +4204,7 @@
    "website": "www.proxima.ai"
   },
   "ca-1488": {
+   "deletion_requests": 38,
    "email": "drgdsr@clarivate.com",
    "name": "Clarivate",
    "rights_url": "https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/draft/8651c266-68d4-43a8-b7ca-7bd8398843d6;",
@@ -3745,6 +4212,7 @@
    "website": "www.clarivate.com"
   },
   "ca-1489": {
+   "deletion_requests": 696,
    "email": "info@malvernmedia.com",
    "name": "Malvern Media Inc.",
    "rights_url": "https://www.malvernmedia.com/privacy-policy",
@@ -3752,6 +4220,7 @@
    "website": "www.malvernmedia.com"
   },
   "ca-1490": {
+   "deletion_requests": 43,
    "email": "operations@ignitevisibility.com",
    "name": "Best Pick Reports, LLC",
    "rights_url": "www.bestpickreports.com",
@@ -3759,6 +4228,7 @@
    "website": "www.bestpickreports.com"
   },
   "ca-1491": {
+   "deletion_requests": 40,
    "email": "operations@ignitevisibility.com",
    "name": "Home Contractors Review, LLC",
    "rights_url": "https://www.fivestarrated.com",
@@ -3766,6 +4236,7 @@
    "website": "www.fivestarrated.com"
   },
   "ca-1492": {
+   "deletion_requests": 5201,
    "email": "operations@ignitevisibility.com",
    "name": "Keyword Connects LLC",
    "rights_url": "https://keywordconnects.com/",
@@ -3773,6 +4244,7 @@
    "website": "keywordconnects.com"
   },
   "ca-1493": {
+   "deletion_requests": 79,
    "email": "operations@ignitevisibility.com",
    "name": "Remodeling.com, LLC",
    "rights_url": "https://remodeling.com",
@@ -3780,6 +4252,7 @@
    "website": "www.remodeling.com"
   },
   "ca-1494": {
+   "deletion_requests": 0,
    "email": "ns_privacy@transunion.com",
    "name": "Neustar Information Services, Inc.",
    "rights_url": "www.transunion.com",
@@ -3787,6 +4260,7 @@
    "website": "www.transunion.com"
   },
   "ca-1495": {
+   "deletion_requests": 0,
    "email": "ns_privacy@transunion.com",
    "name": "TRUSTID, Inc.",
    "rights_url": "www.transunion.com",
@@ -3794,6 +4268,7 @@
    "website": "www.transunion.com"
   },
   "ca-1496": {
+   "deletion_requests": 0,
    "email": "ns_privacy@transunion.com",
    "name": "MarketShare Partners, LLC",
    "rights_url": "www.transunion.com",
@@ -3801,6 +4276,7 @@
    "website": "www.transunion.com"
   },
   "ca-1497": {
+   "deletion_requests": 0,
    "email": "ns_privacy@transunion.com",
    "name": "NEUSTAR IP INTELLIGENCE, INC.",
    "rights_url": "www.transunion.com",
@@ -3808,6 +4284,7 @@
    "website": "www.transunion.com"
   },
   "ca-1499": {
+   "deletion_requests": 103,
    "email": "privacy@360mediadirect.com",
    "name": "Subdirect LLC",
    "rights_url": "https://360-media-direct.privacy.saymine.io/360_Media_Direct",
@@ -3815,6 +4292,7 @@
    "website": "www360mediadirect.com"
   },
   "ca-1500": {
+   "deletion_requests": 330619,
    "email": "ccpa@idm.us.com",
    "name": "Integrated Direct Marketing, LLC",
    "rights_url": "https://www.idm.us.com/do-not-sell-my-personal-information/",
@@ -3822,6 +4300,7 @@
    "website": "idm.us.com"
   },
   "ca-1501": {
+   "deletion_requests": 0,
    "email": "personal_data_opt_out@agile-ed.com",
    "name": "Agile Education Marketing, LLC",
    "rights_url": "https://agile-ed.com/california-privacy-rights/;",
@@ -3829,6 +4308,7 @@
    "website": "agile-ed.com"
   },
   "ca-1502": {
+   "deletion_requests": 1475,
    "email": "privacy@disqus.com",
    "name": "Disqus",
    "rights_url": "www.Disqus.com",
@@ -3836,6 +4316,7 @@
    "website": "Disqus.com"
   },
   "ca-1503": {
+   "deletion_requests": 0,
    "email": "support@cinqdi.com",
    "name": "MV Digital Group, LLC",
    "rights_url": "https://www.cinqdi.com/privacy-policy/#section-rights",
@@ -3843,6 +4324,7 @@
    "website": "www.cinqdi.com"
   },
   "ca-1504": {
+   "deletion_requests": 34220,
    "email": "privacy@kalibrate.com",
    "name": "Intalytics, Inc.",
    "rights_url": "https://kalibrate.com/data-subject-access-request-form/",
@@ -3850,6 +4332,7 @@
    "website": "Intalytics.com"
   },
   "ca-1505": {
+   "deletion_requests": 52042,
    "email": "privacy@loopme.com",
    "name": "Chartboost, LLC",
    "rights_url": "https://loopme.ai/chartboost/",
@@ -3857,6 +4340,7 @@
    "website": "www.loopme.com"
   },
   "ca-1506": {
+   "deletion_requests": 8,
    "email": "privacy@revcontent.com",
    "name": "RevContent, LLC",
    "rights_url": "https://www.revcontent.com/policy/privacy-policy#your-privacy-rights-and-choices;",
@@ -3864,6 +4348,7 @@
    "website": "https://www.revcontent.com"
   },
   "ca-1507": {
+   "deletion_requests": 998,
    "email": "privacyofficer@dnb.com",
    "name": "Dun and Bradstreet Inc.",
    "rights_url": "https://www.dnb.com/en-us/why-dnb/data-transparency.html;",
@@ -3871,6 +4356,7 @@
    "website": "dnb.com"
   },
   "ca-1508": {
+   "deletion_requests": 0,
    "email": "privacy@convergemarketing.com",
    "name": "Converge Marketing LLC",
    "rights_url": "https://www.convergemarketing.com/privacy/",
@@ -3878,6 +4364,7 @@
    "website": "https://www.convergemarketing.com"
   },
   "ca-1509": {
+   "deletion_requests": 0,
    "email": "privacy@adprime.com",
    "name": "Adprime Media LLC",
    "rights_url": "https://www.adprime.com/privacy-policy",
@@ -3885,6 +4372,7 @@
    "website": "https://www.adprime.com"
   },
   "ca-1510": {
+   "deletion_requests": 13,
    "email": "ccpa@paramountdirectmarketing.com",
    "name": "Paramount Lists, Inc.",
    "rights_url": "https://www.paramountdirectmarketing.com/privacy-policy.php",
@@ -3892,6 +4380,7 @@
    "website": "www.paramountdirectmarketing.com"
   },
   "ca-1511": {
+   "deletion_requests": 0,
    "email": "devin@graze.social",
    "name": "Graze Social PBC",
    "rights_url": "https://www.graze.social/privacy-policy",
@@ -3899,6 +4388,7 @@
    "website": "www.graze.social"
   },
   "ca-1512": {
+   "deletion_requests": 1547,
    "email": "jclark@mobilewalla.com",
    "name": "Mobilewalla, Inc.",
    "rights_url": "https://www.mobilewalla.com/global-opt-out-request",
@@ -3906,6 +4396,7 @@
    "website": "www.mobilewalla.com"
   },
   "ca-1513": {
+   "deletion_requests": 7,
    "email": "ccpa@greatlakeslists.com",
    "name": "Great Lakes List, Inc.",
    "rights_url": "https://greatlakeslists.com/privacy-policy",
@@ -3913,6 +4404,7 @@
    "website": "www.greatlakeslists.com"
   },
   "ca-1514": {
+   "deletion_requests": 0,
    "email": "privacy@vi.co",
    "name": "Vi Technologies, Inc.",
    "rights_url": "www.vi.co",
@@ -3920,6 +4412,7 @@
    "website": "vi.co"
   },
   "ca-1515": {
+   "deletion_requests": 846141,
    "email": "info@agrmarketingsolutions.com",
    "name": "AGR Marketing Solutions LLC",
    "rights_url": "www.agrmarketingsolutions.com",
@@ -3927,6 +4420,7 @@
    "website": "www.agrmarketingsolutions.com"
   },
   "ca-1516": {
+   "deletion_requests": 91207,
    "email": "info@kbsynergy.com",
    "name": "KB Synergy Inc",
    "rights_url": "https://kbsynergy.com/privacy-policy-ccpa-do-not-sell-my-information/#do-not-sell",
@@ -3934,6 +4428,7 @@
    "website": "kbsynergy.com"
   },
   "ca-1517": {
+   "deletion_requests": 138,
    "email": "operations@grassrootsanalytics.com",
    "name": "Grassroots Analytics",
    "rights_url": "https://www.grassrootsanalytics.com/california-consumer-privacy-act-ccpa",
@@ -3941,6 +4436,7 @@
    "website": "https://www.grassrootsanalytics.com"
   },
   "ca-1518": {
+   "deletion_requests": 3,
    "email": "andre@listkit.io",
    "name": "ListKit LLC",
    "rights_url": "https://www.listkit.io/privacy;",
@@ -3948,6 +4444,7 @@
    "website": "www.listkit.io"
   },
   "ca-1519": {
+   "deletion_requests": 172,
    "email": "privacy@viantinc.com",
    "name": "Viant US LLC",
    "rights_url": "www.viantinc.com",
@@ -3955,6 +4452,7 @@
    "website": "www.viantinc.com"
   },
   "ca-1520": {
+   "deletion_requests": 7,
    "email": "privacy.department@nielsen.com",
    "name": "eXelate, Inc.",
    "rights_url": "www.nielsen.com",
@@ -3962,6 +4460,7 @@
    "website": "www.nielsen.com"
   },
   "ca-1522": {
+   "deletion_requests": 13957,
    "email": "privacyinfo@kidslivesafe.com",
    "name": "Scalable Commerce LLC",
    "rights_url": "https://www.kidslivesafe.com/help-center/privacy;",
@@ -3969,6 +4468,7 @@
    "website": "kidslivesafe.com; quickpublicrecords.com"
   },
   "ca-1523": {
+   "deletion_requests": 35214,
    "email": "support@convexlabs.io",
    "name": "Convex Labs LLC",
    "rights_url": "https://www.convex.com",
@@ -3976,6 +4476,7 @@
    "website": "www.convex.com"
   },
   "ca-1524": {
+   "deletion_requests": 46,
    "email": "privacyanddatacompliancereview@lizdev.com",
    "name": "LizDev,Inc",
    "rights_url": "https://lizdev.com/privacy-policy/",
@@ -3983,6 +4484,7 @@
    "website": "lizdev.com"
   },
   "ca-1525": {
+   "deletion_requests": 179,
    "email": "privacy@everleads.com",
    "name": "ListsOnline.com, Inc.",
    "rights_url": "https://www.everleads.com/privacy",
@@ -3990,6 +4492,7 @@
    "website": "https://www.everleads.com"
   },
   "ca-1526": {
+   "deletion_requests": 998,
    "email": "privacyofficer@dnb.com",
    "name": "NetWise Data, LLC",
    "rights_url": "https://www.netwisedata.com;",
@@ -3997,6 +4500,7 @@
    "website": "https://www.netwisedata.com"
   },
   "ca-1527": {
+   "deletion_requests": 55,
    "email": "privacy@eyeota.com",
    "name": "Eyeota Pte Ltd",
    "rights_url": "https://www.eyeota.com/;",
@@ -4004,6 +4508,7 @@
    "website": "https://www.eyeota.com"
   },
   "ca-1528": {
+   "deletion_requests": 217,
    "email": "legal@dealfront.com",
    "name": "Dealfront Group GmbH",
    "rights_url": "https://www.leadfeeder.com/privacy/privacy-notice/",
@@ -4011,6 +4516,7 @@
    "website": "https://www.leadfeeder.com"
   },
   "ca-1529": {
+   "deletion_requests": 217,
    "email": "dpo@leadfeeder.com",
    "name": "Dealfront Finland Oy",
    "rights_url": "https://www.leadfeeder.com/privacy/privacy-notice/",
@@ -4018,6 +4524,7 @@
    "website": "https://www.leadfeeder.com"
   },
   "ca-1530": {
+   "deletion_requests": 0,
    "email": "privacy@scileads.com",
    "name": "SciLeads Ltd",
    "rights_url": "https://scileads.com/privacy-policy/",
@@ -4025,6 +4532,7 @@
    "website": "https://scileads.com"
   },
   "ca-1531": {
+   "deletion_requests": 2,
    "email": "info@missionwired.com",
    "name": "Anne Lewis Strategies LLC",
    "rights_url": "https://info.missionwired.com/coop-optout",
@@ -4032,6 +4540,7 @@
    "website": "www.missionwired.com"
   },
   "ca-1532": {
+   "deletion_requests": 0,
    "email": "compliance@checkpeople.com",
    "name": "CHECKPEOPLE, LLC",
    "rights_url": "https://checkpeople.com/privacy-rights",
@@ -4039,6 +4548,7 @@
    "website": "checkpeople.com"
   },
   "ca-1533": {
+   "deletion_requests": 0,
    "email": "compliance@information.com",
    "name": "INFORMATION.COM, LLC",
    "rights_url": "https://information.com/privacy-rights/",
@@ -4046,6 +4556,7 @@
    "website": "information.com"
   },
   "ca-1534": {
+   "deletion_requests": 0,
    "email": "compliance@unmask.com",
    "name": "UNMASK, LLC",
    "rights_url": "https://unmask.com/privacy-rights/",
@@ -4053,6 +4564,7 @@
    "website": "unmask.com"
   },
   "ca-1535": {
+   "deletion_requests": 0,
    "email": "compliance@freepeoplesearch.com",
    "name": "FREEPEOPLESEARCH.COM, LLC",
    "rights_url": "https://freepeoplesearch.com/privacy-rights/",
@@ -4060,6 +4572,7 @@
    "website": "freepeoplesearch.com"
   },
   "ca-1536": {
+   "deletion_requests": 0,
    "email": "compliance@uspeoplesearch.com",
    "name": "USPeopleSearch.com, LLC",
    "rights_url": "https://uspeoplesearch.com/privacy-rights/",
@@ -4067,6 +4580,7 @@
    "website": "uspeoplesearch.com"
   },
   "ca-1537": {
+   "deletion_requests": 0,
    "email": "compliance@learnmore.com",
    "name": "LearnMore, LLC",
    "rights_url": "https://learnmore.com/privacy-rights/",
@@ -4074,6 +4588,7 @@
    "website": "learnmore.com"
   },
   "ca-1539": {
+   "deletion_requests": 0,
    "email": "ccpa@donorbureau.com",
    "name": "DonorBureau LLC",
    "rights_url": "https://donorbureau.com/california-privacy-rights-for-california-residents-only/",
@@ -4081,6 +4596,7 @@
    "website": "https://donorbureau.com"
   },
   "ca-1540": {
+   "deletion_requests": 100,
    "email": "john@fourcornerhome.com",
    "name": "Four Corner Media Corp",
    "rights_url": "https://fourcornerhome.com/data-privacy-form/;",
@@ -4088,6 +4604,7 @@
    "website": "https://fourcornerhome.com; https://jacksgutters.com; https://bennetandsons.com"
   },
   "ca-1542": {
+   "deletion_requests": 0,
    "email": "privacy_office@inmar.com",
    "name": "Inmar Brand Solutions, Inc.",
    "rights_url": "https://www.inmar.com/about/privacy-policy",
@@ -4095,6 +4612,7 @@
    "website": "inmar.com"
   },
   "ca-1543": {
+   "deletion_requests": 16055,
    "email": "privacyinfo@spyfly.com",
    "name": "Digital Safety Products, LLC",
    "rights_url": "https://www.spyfly.com/help-center/privacy;",
@@ -4102,6 +4620,7 @@
    "website": "spyfly.com; publicrecordreports.com"
   },
   "ca-1544": {
+   "deletion_requests": 684,
    "email": "ccpa@jungroup.com",
    "name": "Jun Group Productions, LLC",
    "rights_url": "jungroup.com",
@@ -4109,6 +4628,7 @@
    "website": "jungroup.com"
   },
   "ca-1545": {
+   "deletion_requests": 0,
    "email": "compliance@publicrecord.com",
    "name": "PublicRecordCom, LLC",
    "rights_url": "https://publicrecord.com/privacy-rights/",
@@ -4116,6 +4636,7 @@
    "website": "publicrecord.com"
   },
   "ca-1546": {
+   "deletion_requests": 0,
    "email": "ccpa-drop@adswizz.com",
    "name": "AdsWizz, Inc.",
    "rights_url": "www.adswizz.com",
@@ -4123,6 +4644,7 @@
    "website": "www.adswizz.com"
   },
   "ca-1548": {
+   "deletion_requests": 14915,
    "email": "privacyinfo@publicdatacheck.com",
    "name": "National Data Analytics, LLC",
    "rights_url": "publicdatacheck.com",
@@ -4130,6 +4652,7 @@
    "website": "publicdatacheck.com"
   },
   "ca-1549": {
+   "deletion_requests": 287,
    "email": "privacy@ispot.tv",
    "name": "iSpot.tv, Inc.",
    "rights_url": "https://www.ispot.tv/privacy",
@@ -4137,6 +4660,7 @@
    "website": "www.ispot.tv"
   },
   "ca-1551": {
+   "deletion_requests": 16824,
    "email": "privacyinfo@publicinfoservices.com",
    "name": "Information Data Resources, LLC",
    "rights_url": "https://www.publicinfoservices.com/help-center/privacy;",
@@ -4144,6 +4668,7 @@
    "website": "publicinfoservices.com"
   },
   "ca-1552": {
+   "deletion_requests": 7,
    "email": "nielsenprivacy@nielsen.com",
    "name": "The Nielsen Company, LLC",
    "rights_url": "www.nielsen.com",
@@ -4151,6 +4676,7 @@
    "website": "www.nielsen.com"
   },
   "ca-1553": {
+   "deletion_requests": 17117,
    "email": "privacyinfo@searchpublicrecords.com",
    "name": "Civil Data Research, LLC",
    "rights_url": "https://www.searchpublicrecords.com/help-center/privacy;",
@@ -4158,6 +4684,7 @@
    "website": "searchpublicrecords.com"
   },
   "ca-1554": {
+   "deletion_requests": 0,
    "email": "privacy@broadridge.com",
    "name": "AdvisorTarget, LLC",
    "rights_url": "https://www.finsum.com/what-we-do/your-privacy-choices",
@@ -4165,6 +4692,7 @@
    "website": "www.finsum.com"
   },
   "ca-1556": {
+   "deletion_requests": 3,
    "email": "legal-captify@verve.com",
    "name": "Captify Technologies",
    "rights_url": "https://www.captifytechnologies.com/data-subject-rights-request/",
@@ -4172,6 +4700,7 @@
    "website": "captifytechnologies.com"
   },
   "ca-1557": {
+   "deletion_requests": 12,
    "email": "tax@veraset.com",
    "name": "Veraset, LLC",
    "rights_url": "https://www.veraset.com/legal/do-not-sell-request#consumer-opt-out-do-not-sell-request",
@@ -4179,6 +4708,7 @@
    "website": "https://www.veraset.com"
   },
   "ca-1558": {
+   "deletion_requests": 1,
    "email": "info@date-detective.app",
    "name": "Date Detective Inc",
    "rights_url": "https://www.date-detective.app/agreements/privacy-policy",
@@ -4186,6 +4716,7 @@
    "website": "https://www.date-detective.app; https://www.date-detective.com"
   },
   "ca-1561": {
+   "deletion_requests": 0,
    "email": "privacy@getliminal.com",
    "name": "Nachal Inc.",
    "rights_url": "https://getliminal.com/privacypolicy;",
@@ -4193,6 +4724,7 @@
    "website": "www.getliminal.com"
   },
   "ca-1562": {
+   "deletion_requests": 0,
    "email": "amanda@connectionholdings.com",
    "name": "Connection Holdings",
    "rights_url": "Connectionholdings.com",
@@ -4200,6 +4732,7 @@
    "website": "connectionholdings.com"
   },
   "ca-1563": {
+   "deletion_requests": 0,
    "email": "bizdev@astoriacompany.com",
    "name": "Astoria Company",
    "rights_url": "https://astoriacompany.com",
@@ -4207,6 +4740,7 @@
    "website": "https://astoriacompany.com"
   },
   "ca-1564": {
+   "deletion_requests": 38,
    "email": "drgdsr@clarivate.com",
    "name": "DR Decision Resources, LLC",
    "rights_url": "https://privacyportal.onetrust.com/webform/7636e208-dda4-4218-8026-e1bc155873fc/draft/c3eedb35-4568-4772-87fb-4d8ae17ac233;",
@@ -4214,6 +4748,7 @@
    "website": "https://clarivate.com"
   },
   "ca-1565": {
+   "deletion_requests": 0,
    "email": "info@dealershiptoolkit.com",
    "name": "Coast Technology, LLC",
    "rights_url": "https://coasttechnology.com/;",
@@ -4221,6 +4756,7 @@
    "website": "www.coasttechnology.com"
   },
   "ca-1566": {
+   "deletion_requests": 83,
    "email": "privacy@abovedata.io",
    "name": "Above Data, Inc.",
    "rights_url": "https://www.abovedata.io/opt-out/;",
@@ -4228,6 +4764,7 @@
    "website": "abovedata.io"
   },
   "ca-1567": {
+   "deletion_requests": 0,
    "email": "barry.gold@thinkdatagroup.com",
    "name": "Think Data Group Inc",
    "rights_url": "thinkdatagroup.com",
@@ -4235,6 +4772,7 @@
    "website": "www.thinkdatagroup.com"
   },
   "ca-1569": {
+   "deletion_requests": 8,
    "email": "privacy@biscred.com",
    "name": "Biscred",
    "rights_url": "https://www.biscred.com/do-not-sell-my-information;",
@@ -4242,6 +4780,7 @@
    "website": "biscred.com"
   },
   "ca-1570": {
+   "deletion_requests": 35264,
    "email": "notice@tunnldata.com",
    "name": "Tunnl, LLC",
    "rights_url": "tunnldata.com",
@@ -4249,6 +4788,7 @@
    "website": "tunnldata.com"
   },
   "ca-1571": {
+   "deletion_requests": 35264,
    "email": "notice@deeprootanalytics.com",
    "name": "Deep Root Analytics, LLC",
    "rights_url": "deeprootanalytics.com",
@@ -4256,6 +4796,7 @@
    "website": "deeprootanalytics.com"
   },
   "ca-1572": {
+   "deletion_requests": 0,
    "email": "privacy@fi-navigator.com",
    "name": "FI Navigator Corporation",
    "rights_url": "https://www.fi-navigator.com/remove/",
@@ -4263,6 +4804,7 @@
    "website": "https://www.fi-navigator.com"
   },
   "ca-1573": {
+   "deletion_requests": 0,
    "email": "privacy@xcelerated.com",
    "name": "Xcelerated Data LLC",
    "rights_url": "xcelerated.com",
@@ -4270,6 +4812,7 @@
    "website": "xcelerated.com"
   },
   "ca-1574": {
+   "deletion_requests": 26285436,
    "email": "legal@cuebiq.com",
    "name": "Cuebiq Group, LLC",
    "rights_url": "https://cuebiq.com/privacy-request/",
@@ -4277,6 +4820,7 @@
    "website": "www.cuebiq.com"
   },
   "ca-1575": {
+   "deletion_requests": 31,
    "email": "jp.sardi@brightmountainmedia.com",
    "name": "BV Insights LLC",
    "rights_url": "https://big-village.com/privacy-policy/",
@@ -4284,6 +4828,7 @@
    "website": "www.big-village.com"
   },
   "ca-1576": {
+   "deletion_requests": 0,
    "email": "privacy@smarteprivacy.com",
    "name": "SMARTe Inc",
    "rights_url": "www.smarte.pro",
@@ -4291,6 +4836,7 @@
    "website": "www.smarte.pro"
   },
   "ca-1577": {
+   "deletion_requests": 1145868,
    "email": "privacy@fifty.io",
    "name": "Fifty Technology Ltd",
    "rights_url": "https://fifty.io/privacy-policy",
@@ -4298,6 +4844,7 @@
    "website": "https://fifty.io"
   },
   "ca-1578": {
+   "deletion_requests": 9,
    "email": "privacy@enigma.com",
    "name": "Enigma Technologies, Inc.",
    "rights_url": "https://enigma.com/company/privacy-policy",
@@ -4305,6 +4852,7 @@
    "website": "enigma.com"
   },
   "ca-1579": {
+   "deletion_requests": 17771,
    "email": "privacy@theorg.com",
    "name": "Orgio, Inc.",
    "rights_url": "https://theorg.com/do-not-sell",
@@ -4312,6 +4860,7 @@
    "website": "theorg.com"
   },
   "ca-1580": {
+   "deletion_requests": 10,
    "email": "privacy@steppingblocks.com",
    "name": "Steppingblocks, Inc.",
    "rights_url": "https://www.steppingblocks.com/privacy-ccpa",
@@ -4319,6 +4868,7 @@
    "website": "https://www.steppingblocks.com"
   },
   "ca-1581": {
+   "deletion_requests": 62217,
    "email": "privacy@sabio.inc",
    "name": "Sabio Inc",
    "rights_url": "https://www.sabioctv.com/",
@@ -4326,6 +4876,7 @@
    "website": "https://www.sabioctv.com"
   },
   "ca-1582": {
+   "deletion_requests": 583,
    "email": "reid@mogean.com",
    "name": "Mogean, Inc.",
    "rights_url": "mogean.com",
@@ -4333,6 +4884,7 @@
    "website": "mogean.com"
   },
   "ca-1583": {
+   "deletion_requests": 0,
    "email": "legal@traackr.com",
    "name": "Traackr, Inc.",
    "rights_url": "https://www.traackr.com/legal/privacy-policy;",
@@ -4340,6 +4892,7 @@
    "website": "https://www.traackr.com"
   },
   "ca-1584": {
+   "deletion_requests": 34,
    "email": "james.kinzer@cdk.com",
    "name": "CDK Global, LLC",
    "rights_url": "cdkglobal.com",
@@ -4347,6 +4900,7 @@
    "website": "cdkglobal.com"
   },
   "ca-1585": {
+   "deletion_requests": 3269,
    "email": "teri.ettelson@locatesmarter.com",
    "name": "LocateSmarter, LLC",
    "rights_url": "https://locatesmarter.com/;",
@@ -4354,6 +4908,7 @@
    "website": "https://locatesmarter.com"
   },
   "ca-1586": {
+   "deletion_requests": 0,
    "email": "californiaregistry@leadmemedia.com",
    "name": "Lead Me Media LLC",
    "rights_url": "leadmemedia.com",
@@ -4361,6 +4916,7 @@
    "website": "leadmemedia.com"
   },
   "ca-1587": {
+   "deletion_requests": 25,
    "email": "privacy1@crisil.com",
    "name": "Crisil Irvena US LLC",
    "rights_url": "https://www.crisil.com/content/crisilcom/en/home/crisil-privacy-notice.html",
@@ -4368,6 +4924,7 @@
    "website": "www.greenwich.com"
   },
   "ca-1588": {
+   "deletion_requests": 283,
    "email": "privacy@appscience.inc",
    "name": "App Science, Inc",
    "rights_url": "https://www.appscience.ai/",
@@ -4375,6 +4932,7 @@
    "website": "https://www.appscience.ai"
   },
   "ca-1589": {
+   "deletion_requests": 58,
    "email": "business@citydata.ai",
    "name": "CITYDATA Inc.",
    "rights_url": "https://www.citydata.ai/privacy",
@@ -4382,6 +4940,7 @@
    "website": "https://citydata.ai"
   },
   "ca-1594": {
+   "deletion_requests": 24,
    "email": "privacy@spglobal.com",
    "name": "S&P Global Inc",
    "rights_url": "https://www.spglobal.com/en",
@@ -4389,6 +4948,7 @@
    "website": "https://www.spglobal.com"
   },
   "ca-1595": {
+   "deletion_requests": 2565,
    "email": "inquiries@h1.co",
    "name": "H1 Insights, Inc.",
    "rights_url": "www.h1.co",
@@ -4396,6 +4956,7 @@
    "website": "www.h1.co"
   },
   "ca-1597": {
+   "deletion_requests": 0,
    "email": "blakehogan@plug-industries.com",
    "name": "Plug Chargers LLC",
    "rights_url": "www.plug-industries.com",
@@ -4403,6 +4964,7 @@
    "website": "www.plug-industries.com"
   },
   "ca-1598": {
+   "deletion_requests": 53,
    "email": "rhonda.rich@claritas.com",
    "name": "Claritas LLC",
    "rights_url": "www.claritas.com",
@@ -4410,6 +4972,7 @@
    "website": "www.claritas.com"
   },
   "ca-1599": {
+   "deletion_requests": 72,
    "email": "legal@seekout.com",
    "name": "ZipStorm, Inc.",
    "rights_url": "https://www.seekout.com/privacy/choices",
@@ -4417,6 +4980,7 @@
    "website": "www.seekout.com"
   },
   "ca-1605": {
+   "deletion_requests": 8,
    "email": "info@kontextdata.com",
    "name": "Kontext Data",
    "rights_url": "www.kontextdata.com",
@@ -4424,6 +4988,7 @@
    "website": "kontextdata.com"
   },
   "ca-1606": {
+   "deletion_requests": 1,
    "email": "privacy@elocal.com",
    "name": "eLocal USA, LLC",
    "rights_url": "www.elocal.com",
@@ -4431,6 +4996,7 @@
    "website": "elocal.com"
   },
   "ca-1607": {
+   "deletion_requests": 0,
    "email": "privacy@podscribe.com",
    "name": "Podible Inc",
    "rights_url": "https://podscribe.com/privacy",
@@ -4438,6 +5004,7 @@
    "website": "www.podscribe.com"
   },
   "ca-1616": {
+   "deletion_requests": 0,
    "email": "jen@aniline.io",
    "name": "Aniline, Inc.",
    "rights_url": "https://salesassistiq.ai/about",
@@ -4445,6 +5012,7 @@
    "website": "www.aniline.ai; www.salesassistiq.ai"
   },
   "ca-1618": {
+   "deletion_requests": 0,
    "email": "privacy@opensend.com",
    "name": "Opensend Inc",
    "rights_url": "opensend.com/privacy-polic",
@@ -4452,6 +5020,7 @@
    "website": "opensend.com"
   },
   "ca-1619": {
+   "deletion_requests": 0,
    "email": "privacy@skydeo.com",
    "name": "Skydeo Inc.",
    "rights_url": "skydeo.com",
@@ -4459,6 +5028,7 @@
    "website": "skydeo.com"
   },
   "ca-1622": {
+   "deletion_requests": 7,
    "email": "chirag@enlyft.com",
    "name": "Enlyft Inc.",
    "rights_url": "https://enlyft.com/tech/check-email;",
@@ -4466,6 +5036,7 @@
    "website": "https://enlyft.com"
   },
   "ca-1624": {
+   "deletion_requests": 838,
    "email": "tom.cushing@lgads.tv",
    "name": "Alphonso Inc.",
    "rights_url": "https://alphonso.tv/privacy/consumer",
@@ -4473,6 +5044,7 @@
    "website": "https://alphonso.tv"
   },
   "ca-1625": {
+   "deletion_requests": 0,
    "email": "privacy@eleris.com",
    "name": "New Mexico Data Insights",
    "rights_url": "newmexicodatainsights.com",
@@ -4480,6 +5052,7 @@
    "website": "newmexicodatainsights.com"
   },
   "ca-1627": {
+   "deletion_requests": 52136,
    "email": "legal@privco.com",
    "name": "PrivCo Holding Inc",
    "rights_url": "https://www.privco.com/privacy-policy",
@@ -4487,6 +5060,7 @@
    "website": "www.privco.com"
   },
   "ca-1629": {
+   "deletion_requests": 0,
    "email": "usdatabroker@urbanscience.com",
    "name": "Urban Science Applications, Inc.",
    "rights_url": "https://www.urbanscience.com/privacy/",
@@ -4494,6 +5068,7 @@
    "website": "https://www.urbanscience.com"
   },
   "ca-1631": {
+   "deletion_requests": 0,
    "email": "privacy@mobilefuse.com",
    "name": "MobileFuse LLC",
    "rights_url": "https://mobilefuse.com",
@@ -4501,6 +5076,7 @@
    "website": "https://mobilefuse.com"
   },
   "ca-1632": {
+   "deletion_requests": 0,
    "email": "privacy@yieldmo.com",
    "name": "Yieldmo, Inc.",
    "rights_url": "https://yieldmo.com",
@@ -4508,6 +5084,7 @@
    "website": "https://yieldmo.com"
   },
   "ca-1633": {
+   "deletion_requests": 0,
    "email": "jonathon@growthcode.io",
    "name": "GrowthCode, LLC",
    "rights_url": "https://growthcode.io/do-not-sell-or-share-my-personal-information",
@@ -4515,6 +5092,7 @@
    "website": "www.growthcode.io"
   },
   "ca-1643": {
+   "deletion_requests": 0,
    "email": "dale@datamangroup.com",
    "name": "Dataman Group Inc",
    "rights_url": "https://www.datamangroup.com/privacy/;",
@@ -4522,6 +5100,7 @@
    "website": "www.datamangroup.com"
   },
   "ca-1652": {
+   "deletion_requests": 0,
    "email": "legal@ogury.co",
    "name": "Ogury Ltd",
    "rights_url": "https://privacy.ogury.com/",
@@ -4529,6 +5108,7 @@
    "website": "https://ogury.com"
   },
   "ca-1653": {
+   "deletion_requests": 0,
    "email": "privacy@draup.com",
    "name": "Draup, Inc.",
    "rights_url": "https://www.draup.com",
@@ -4536,6 +5116,7 @@
    "website": "https://www.draup.com"
   },
   "ca-1659": {
+   "deletion_requests": 0,
    "email": "legal@zerotoone.ai",
    "name": "ZeroToOne.AI Inc.",
    "rights_url": "https://www.zerotoone.ai/privacy-policy",
@@ -4543,6 +5124,7 @@
    "website": "https://www.zerotoone.ai"
   },
   "ca-1660": {
+   "deletion_requests": 0,
    "email": "privacy@mobilityglobal.com",
    "name": "R.L. Polk & Co.",
    "rights_url": "www.mobiityglobal.com;",
@@ -4550,6 +5132,7 @@
    "website": "www.mobilityglobal.com; www.spglobal.com"
   },
   "ca-1664": {
+   "deletion_requests": 0,
    "email": "privacy@revenuebase.ai",
    "name": "RevenueBase, Inc",
    "rights_url": "https://revenuebase.ai/privacy-policy",
@@ -4557,6 +5140,7 @@
    "website": "revenuebase.ai"
   },
   "ca-1666": {
+   "deletion_requests": 0,
    "email": "ccpa@quorum.us",
    "name": "Quorum Analytics, LLC",
    "rights_url": "https://www.quorum.us/privacy-policy/",
@@ -4564,6 +5148,7 @@
    "website": "www.quorum.us"
   },
   "ca-1683": {
+   "deletion_requests": 0,
    "email": "privacy@fogdatascience.com",
    "name": "Fog Data Science LLC",
    "rights_url": "https://www.fogdatascience.com/opt-out;",
@@ -4571,6 +5156,7 @@
    "website": "https://www.fogdatascience.com"
   },
   "ca-1703": {
+   "deletion_requests": 7392,
    "email": "datarequests@applovin.com",
    "name": "AppLovin Corporation",
    "rights_url": "https://legal.applovin.com/privacy/;",
@@ -4578,6 +5164,7 @@
    "website": "www.applovin.com"
   },
   "ca-1710": {
+   "deletion_requests": 0,
    "email": "dpo@adagio.io",
    "name": "Onfocus SAS",
    "rights_url": "https://adagio.io",
@@ -4585,6 +5172,7 @@
    "website": "https://adagio.io"
   },
   "ca-1715": {
+   "deletion_requests": 0,
    "email": "chad.brown@benutech.com",
    "name": "Voxtur Data Services",
    "rights_url": "www.benutech.com",
@@ -4592,6 +5180,7 @@
    "website": "www.benutech.com"
   },
   "ca-1721": {
+   "deletion_requests": 0,
    "email": "privacy@networx.com",
    "name": "Networx Systems Inc.",
    "rights_url": "https://www.networx.com/privacy",
@@ -4599,6 +5188,7 @@
    "website": "www.networx.com"
   },
   "ca-1728": {
+   "deletion_requests": 692,
    "email": "populidrop@definitivehc.com",
    "name": "Populi LLC",
    "rights_url": "https://www.definitivehc.com",
@@ -4606,6 +5196,7 @@
    "website": "https://www.definitivehc.com"
   },
   "ca-1730": {
+   "deletion_requests": 692,
    "email": "monocldrop@definitivehc.com",
    "name": "Monocl AB",
    "rights_url": "account.monocl.com;",
@@ -4613,6 +5204,7 @@
    "website": "account.monocl.com; https://www.definitivehc.com"
   },
   "ca-1733": {
+   "deletion_requests": 3,
    "email": "dpo@sproutsocial.com",
    "name": "Sprout Social, Inc.",
    "rights_url": "https://sproutsocial.com/legal/privacy-policy/",
@@ -4620,6 +5212,7 @@
    "website": "www.sproutsocial.com"
   },
   "ca-1738": {
+   "deletion_requests": 0,
    "email": "sojernprivacy@sojern.com",
    "name": "Sojern, Inc",
    "rights_url": "https://www.sojern.com/privacy/privacy-policy;",
@@ -4627,6 +5220,7 @@
    "website": "https://www.sojern.com"
   },
   "ca-1744": {
+   "deletion_requests": 0,
    "email": "dataprotection@wurl.com",
    "name": "WURL, LLC",
    "rights_url": "https://www.wurl.com/;",
@@ -4634,6 +5228,7 @@
    "website": "https://www.wurl.com"
   },
   "ca-1746": {
+   "deletion_requests": 202,
    "email": "support@dealmachine.com",
    "name": "DealMachine Operations Inc.",
    "rights_url": "https://privacyrequest.dealmachine.com/remove;",
@@ -4641,6 +5236,7 @@
    "website": "dealmachine.com"
   },
   "ca-1751": {
+   "deletion_requests": 0,
    "email": "compliance@kindskiptracing.com",
    "name": "Kind Skiptracing, Inc",
    "rights_url": "https://kindskiptracing.com",
@@ -4648,6 +5244,7 @@
    "website": "https://kindskiptracing.com"
   },
   "ca-1752": {
+   "deletion_requests": 0,
    "email": "karl@quorum.inc",
    "name": "Quorum Data, Inc",
    "rights_url": "quorum.inc/privacy",
@@ -4655,6 +5252,7 @@
    "website": "www.quorum.inc; app.quorum.live"
   },
   "ca-1753": {
+   "deletion_requests": 107,
    "email": "consumer-privacy-ops@coxautoinc.com",
    "name": "Cox Automotive, Inc.",
    "rights_url": "https://www.coxautoinc.com/privacy-statement/;",
@@ -4662,6 +5260,7 @@
    "website": "www.coxautoinc.com; www.autotrader.com; www.fordblueadvantage.com; www.kbb.com"
   },
   "ca-1754": {
+   "deletion_requests": 7099,
    "email": "legal@ziffdavis.com",
    "name": "Ziff Davis LLC",
    "rights_url": "https://www.ziffdavis.com",
@@ -4669,6 +5268,7 @@
    "website": "https://www.ziffdavis.com"
   },
   "ca-1757": {
+   "deletion_requests": 0,
    "email": "info@lead-enhance.com",
    "name": "LEAD ENHANCE LLC",
    "rights_url": "https://bathroom-remodel-today.com/privacy/",
@@ -4676,6 +5276,7 @@
    "website": "www.lead-enhance.com"
   },
   "ca-1758": {
+   "deletion_requests": 0,
    "email": "privacy@vizio.com",
    "name": "VIZIO Services, LLC",
    "rights_url": "https://privacyportal-cdn.onetrust.com/dsarwebform/41aebd10-58ee-4c98-9dd5-aa66c9be664a/0099df9c-c0aa-4bf7-bd5f-7f4ff46768f6.html;",
@@ -4683,6 +5284,7 @@
    "website": "vizio.com; https://www.inscape.tv"
   },
   "ca-1762": {
+   "deletion_requests": 0,
    "email": "privacy@captiv8.io",
    "name": "Captiv8 Inc.",
    "rights_url": "https://captiv8.io/policy/;",
@@ -4697,6 +5299,7 @@
    "website": "bluefireleads.com; homeupgradepros.us; americanroofers.org; homeupgradepros.net; homeupgradeprofessionals.us; xpertroofers.com; homeupgradepros.org; homeupgradepros.io; homeupgradeprofessionals.net; kwikac.com; homeupgradeprofessionals.com; kwiksiding.com; kwik-kitchen.com; upgradepros.services; bet"
   },
   "ca-1766": {
+   "deletion_requests": 3330,
    "email": "privacyrequests@socialcatfish.com",
    "name": "Social Catfish, LLC",
    "rights_url": "https://socialcatfish.com",
@@ -4704,6 +5307,7 @@
    "website": "https://socialcatfish.com"
   },
   "ca-1775": {
+   "deletion_requests": 958,
    "email": "omer@start.io",
    "name": "Start.io Inc.",
    "rights_url": "https://www.start.io/policy/privacy-policy-site/",
@@ -4711,6 +5315,7 @@
    "website": "www.start.io"
   },
   "ca-1776": {
+   "deletion_requests": 0,
    "email": "hello@obrajobs.com",
    "name": "Obra, Inc.",
    "rights_url": "www.obra.co",
@@ -4718,6 +5323,7 @@
    "website": "www.obra.co"
   },
   "ca-1780": {
+   "deletion_requests": 0,
    "email": "ops@adswapper.co",
    "name": "AdSwapper Inc",
    "rights_url": "https://www.toptopleads.com/privacy-policy",
@@ -4725,6 +5331,7 @@
    "website": "https://www.toptopleads.com; https://www.toptopservices.com; https://www.roofremake.com; https://www.windowsrenew.com; https://www.betterbathquote.com; https://www.saveonautoplans.com"
   },
   "ca-1782": {
+   "deletion_requests": 0,
    "email": "gk@delivr.ai",
    "name": "Delivr.ai Inc.",
    "rights_url": "www.delivr.ai",
@@ -4732,6 +5339,7 @@
    "website": "https://delivr.ai"
   },
   "ca-1827": {
+   "deletion_requests": 0,
    "email": "valentin@findymail.com",
    "name": "Peanuts SaaS Studio SAS",
    "rights_url": "https://www.findymail.com/ccpa/",
@@ -4739,6 +5347,7 @@
    "website": "https://www.findymail.com"
   },
   "ca-1860": {
+   "deletion_requests": 0,
    "email": "marketingtechnology@upwork.com",
    "name": "Upwork, Inc.",
    "rights_url": "https://www.upwork.com/legal#privacy",
@@ -4746,6 +5355,7 @@
    "website": "https://www.upwork.com"
   },
   "ca-1861": {
+   "deletion_requests": 0,
    "email": "invoices@customers.ai",
    "name": "MobileMonkey, Inc",
    "rights_url": "https://customers.ai/privacy-policy;",
@@ -4753,6 +5363,7 @@
    "website": "customers.ai"
   },
   "ca-1864": {
+   "deletion_requests": 0,
    "email": "dnguyen@brightquery.com",
    "name": "Brightquery Inc",
    "rights_url": "https://brightquery.com/pages/privacy",
@@ -4760,6 +5371,7 @@
    "website": "www.brightquery.com"
   },
   "ca-1869": {
+   "deletion_requests": 50,
    "email": "privacy@lempire.co",
    "name": "Lempire SAS",
    "rights_url": "https://www.lemlist.com/legal/privacy-policy",
@@ -4767,6 +5379,7 @@
    "website": "www.lemlist.com"
   },
   "ca-1872": {
+   "deletion_requests": 0,
    "email": "privacy@mmslists.com",
    "name": "MMS Inc",
    "rights_url": "https://www.mmslists.com/privacy-policy",
@@ -4774,6 +5387,7 @@
    "website": "https://www.mmslists.com"
   },
   "ca-1874": {
+   "deletion_requests": 0,
    "email": "marc@logictree.com",
    "name": "LogicTree, Inc.",
    "rights_url": "https://www.data247.com/privacy",
@@ -4781,6 +5395,7 @@
    "website": "https://www.logictree.com; https://www.data247.com; https://www.ezcnam.com"
   },
   "ca-1879": {
+   "deletion_requests": 50,
    "email": "privacy@crexi.com",
    "name": "Commercial Real Estate Exchange, Inc.",
    "rights_url": "https://www.crexi.com;",
@@ -4788,6 +5403,7 @@
    "website": "www.crexi.com"
   },
   "ca-1880": {
+   "deletion_requests": 0,
    "email": "jack.marks@senioroi.com",
    "name": "SenioROI, LLC",
    "rights_url": "https://senioroi.com/privacy-request/;",
@@ -4795,6 +5411,7 @@
    "website": "https://senioroi.com"
   },
   "ca-1890": {
+   "deletion_requests": 0,
    "email": "compliance@commonroom.io",
    "name": "Common Room, Inc.",
    "rights_url": "https://www.commonroom.io/privacy-policy;",
@@ -4802,6 +5419,7 @@
    "website": "https://www.commonroom.io"
   },
   "ca-1894": {
+   "deletion_requests": 0,
    "email": "privacy@feedzai.com",
    "name": "Feedzai, Inc.",
    "rights_url": "https://www.feedzai.com/legal/privacy-policy",
@@ -4809,6 +5427,7 @@
    "website": "https://www.feedzai.com"
   },
   "ca-1907": {
+   "deletion_requests": 0,
    "email": "awilliams@haines.com",
    "name": "Haines & Co.",
    "rights_url": "www.haines.com",
@@ -4816,6 +5435,7 @@
    "website": "www.haines.com"
   },
   "ca-1923": {
+   "deletion_requests": 1,
    "email": "compliance@alpinedigitalgroup.com",
    "name": "Alpine Digital Group, Inc.",
    "rights_url": "https://alpinedigitalgroup.com/privacy-rights",
@@ -4823,6 +5443,7 @@
    "website": "alpinedigitalgroup.com; selectmypolicy.com; selecymyquotes.com; remodel-guru.com; selectyourinsurance.com"
   },
   "ca-1930": {
+   "deletion_requests": 0,
    "email": "privacy@biscience.com",
    "name": "B.I Science (2009) Ltd",
    "rights_url": "https://biscience.com/privacy-policy",
@@ -4830,6 +5451,7 @@
    "website": "https://biscience.com"
   },
   "ca-1931": {
+   "deletion_requests": 0,
    "email": "privacy@urban-vpn.com",
    "name": "Urban Cyber Security Inc.",
    "rights_url": "https://www.urban-vpn.com/about-us/privacy",
@@ -4837,6 +5459,7 @@
    "website": "https://www.urban-vpn.com"
   },
   "ca-1935": {
+   "deletion_requests": 15,
    "email": "srumsey@bulldogmedia.com",
    "name": "BMG Services, LLC",
    "rights_url": "www.bulldogmediagroup.com;",
@@ -4844,6 +5467,7 @@
    "website": "www.bulldogmediagroup.com"
   },
   "ca-1940": {
+   "deletion_requests": 0,
    "email": "compliance@tracerfy.com",
    "name": "Tracerfy LLC",
    "rights_url": "https://www.tracerfy.com",
@@ -12183,7 +12807,7 @@
  "sources": {
   "ca": {
    "brokers": 625,
-   "captured": "",
+   "captured": "2026-11-29",
    "etag": "\"54f9e-65f143efcbf40\"",
    "last_modified": "Fri, 30 Oct 2026 20:00:21 GMT",
    "name": "California Privacy Protection Agency data broker registry",
